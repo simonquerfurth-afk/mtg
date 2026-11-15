@@ -29,6 +29,7 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 ## Bilder, Preise, Kartentexte
 - Abgleich mit Scryfall und Cardmarket per Skill `deckkasten-sync` (Skript `tools/deckkasten/sync.py`). Läuft täglich automatisch als geplante Aufgabe und auf Zuruf („Bilder und Preise aktualisieren“).
 - Netz dafür: Umgebung „mtg“ (api.scryfall.com, data.scryfall.io, cards.scryfall.io, downloads.s3.cardmarket.com).
+- Die geplante Aufgabe hat keinen Repo-Zugriff: Sie liest Skript und Anleitung aus dem Artefakt selbst (`tools/sync.py.txt`, `tools/anleitung.md`). Nach jeder Änderung an `tools/deckkasten/sync.py` beide Dateien im Artefakt neu veröffentlichen.
 
 ## Repo
 - Die Textdateien im Repo sind nur noch **Sicherungen** aus dem Deckkasten (`sync.py backup`), nicht die Arbeitsquelle:
