@@ -2,29 +2,40 @@
 
 Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 
-## Ordnerstruktur
-- `sammlung/ManaBox_Collection.csv` – Sammlungsexport aus ManaBox = physischer Bestand (nur Originale)
-- `sammlung/Zugänge seit Export.txt` – Karten, die seit dem letzten Export dazugekommen sind
-- `commander/decks/` – fertige Commander-Decks (ManaBox-Exporte)
-- `commander/builds/` – unfertige, noch nicht gespielte Commander-Builds
-- `andere-formate/` – Nicht-Commander-Decks (Dandân, 60-Karten-Builds)
-- `cube/Cube.txt` – Cube-Liste
-- `notizen/projektnotizen.md` – bisherige Entscheidungen und Deck-Konzepte
+## Hauptquelle: Deckkasten
+- **Der Deckkasten ist die Hauptquelle für alle Decks, Builds, den Cube und die Sammlung:** https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C
+- ManaBox wird nicht mehr verwendet. Alte ManaBox-Exporte gelten nicht mehr.
+- Lesen und Ändern über das Tool `ArtifactData` (URL oben). Collections:
+  - `decks/<id>` – ein Dokument pro Deck: `name`, `category` (commander | build | andere | andere-build | cube), `target`, `notes`, `sections[]` mit `{name, cards[]}`; Karte = `{q, n, s, c, f, e, st}` (Anzahl, Name, Set, Nummer, Foil, Etched, Status).
+  - `collection/<buchstabe>` – Sammlung, `rows[]` mit `{q, n, s, c, f, e, b (Ordner), lang, sid, add}`, aufgeteilt nach Anfangsbuchstabe (`0` für Ziffern/Sonstiges).
+  - `history/<deck-id>` – Verlauf (schreibt die Seite selbst).
+  - `cardinfo`, `oracle`, `prints`, `images` – generierte Daten (Preise, Kartentexte, Editionen, Bilder). Nur über den Abgleich schreiben, nie von Hand.
+- Vor jeder Änderung das betroffene Dokument lesen und mit der gelesenen `version` als `if_version` schreiben.
 
-## Bestand & Listen
-- Hauptquelle für Sammlung und Decks ist ManaBox. Arbeitsstand sind die ManaBox-Exporte in diesem Repo.
-- Die jeweils neueste vollständig übermittelte Sammlungs-/Ordnerliste gilt als aktueller Bestand und ersetzt alle früheren Versionen.
-- Der Sammlungsexport ist der physische Bestand (nur Originale). Decks, die nur als Listen existieren, sind Planungslisten.
-- SIDEBOARD = fest geplante Includes; sie gelten im Ziel-Build bereits als gesetzt und sind für andere Decks nicht mehr frei verfügbar.
-- MAYBEBOARD = geplante Cuts; sie gelten im Ziel-Build bereits als entfernt.
+## Sektionen und Status
+- `COMMANDER`, optional `COMPANION`, frei benannte Sektionen (z. B. KREATUREN, RAMP), dann `SIDEBOARD` und `MAYBEBOARD`.
+- `SIDEBOARD` heißt in der Oberfläche **Geplante Includes** = fest geplante Includes; sie gelten im Ziel-Build bereits als gesetzt und sind für andere Decks nicht mehr frei.
+- `MAYBEBOARD` = geplante Cuts; sie gelten im Ziel-Build bereits als entfernt.
+- Ziel-Build = alle Sektionen außer Maybeboard. Ein Companion (Sektion COMPANION oder Karte mit Companion-Fähigkeit in COMMANDER) zählt extra: 100 + Companion ist korrekt.
+- Kartenstatus `st`: `o` Original, `p` Proxy, `m` fehlt. Ohne `st` gilt: in Geplante Includes = fehlt, sonst = Original.
+  - Proxy = spielbar, bleibt auf der Wantliste. Fehlt = steht auf der Proxy-Druckliste und der Wantliste.
+  - Ein Deck ist spielbereit, wenn im Ziel-Build nichts auf „fehlt“ steht.
 
-## Proxies
-- Karten in Decklisten, die nicht im Sammlungsexport vorkommen, sind Proxies bzw. noch nicht vorhanden.
+## Sammlung & Proxies
+- Die Sammlung im Deckkasten ist der physische Bestand (nur Originale), nach Ordnern (Binder „Simson“, Precon-Decks, Zugänge).
+- Neue Käufe trägt Simon im Deckkasten ein (Sammlung → „Zur Sammlung“) oder Claude auf Zuruf.
 - Proxies sind für unverhältnismäßig teure Einzelkarten okay.
 
-## Änderungen
-- Beschlossene Deckänderungen aktualisiert Claude direkt in der jeweiligen Textdatei hier im Repo (ManaBox-Importformat beibehalten) und committet sie mit einer kurzen Beschreibung der Änderung. Simon übernimmt sie in ManaBox.
-- Änderungen direkt in ManaBox exportiert Simon neu ins Repo; die neueste Datei gilt.
+## Bilder, Preise, Kartentexte
+- Abgleich mit Scryfall und Cardmarket per Skill `deckkasten-sync` (Skript `tools/deckkasten/sync.py`). Läuft täglich automatisch als geplante Aufgabe und auf Zuruf („Bilder und Preise aktualisieren“).
+- Netz dafür: Umgebung „mtg“ (api.scryfall.com, data.scryfall.io, cards.scryfall.io, downloads.s3.cardmarket.com).
+
+## Repo
+- Die Textdateien im Repo sind nur noch **Sicherungen** aus dem Deckkasten (`sync.py backup`), nicht die Arbeitsquelle:
+  - `commander/decks/`, `commander/builds/`, `andere-formate/`, `cube/Cube.txt` – Decklisten im Textformat des Deckkastens
+  - `sammlung/Sammlung.txt` – Sammlung
+  - `notizen/projektnotizen.md` – bisherige Entscheidungen und Deck-Konzepte
+- Beschlossene Deckänderungen macht Claude direkt im Deckkasten. Danach Sicherung ins Repo schreiben und mit kurzer Beschreibung committen.
 
 ## Deckbau
 - Ungewöhnliche, interaktive Konzepte mit relevanten Entscheidungen bevorzugen, keine monotonen Strategien.

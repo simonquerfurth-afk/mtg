@@ -44,7 +44,7 @@
 11 Plains
 9 Mountain
 
-[SIDEBOARD]
+[GEPLANTE INCLUDES]
 1 Rising Waters
 1 Frozen Aether
 1 Kismet

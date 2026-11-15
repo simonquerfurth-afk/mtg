@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Kibo, Uktabi Prince (J22) 40
 
+[DECK]
 1 Aggressive Mammoth (FDN) 551
 1 Anzrag's Rampage (PMKM) 111p
 1 Arcane Signet (ONC) 125

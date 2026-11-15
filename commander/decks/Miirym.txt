@@ -76,7 +76,7 @@
 1 Sulfur Falls (DOM) 247
 1 Yavimaya Coast (C20) 322
 
-[SIDEBOARD]
+[GEPLANTE INCLUDES]
 1 Astral Dragon (CLB) 664
 1 Atarka, World Render (TDC) 281
 1 Birds of Paradise (DMR) 151

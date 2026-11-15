@@ -105,7 +105,7 @@
 1 Vault of Whispers (MRD) 286
 1 Xander's Lounge (SNC) 260
 
-[SIDEBOARD]
+[GEPLANTE INCLUDES]
 1 Clock of Omens (5DN) 110
 1 Esoteric Duplicator (BIG) 5
 1 Karn, Legacy Reforged (MAT) 99

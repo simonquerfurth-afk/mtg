@@ -52,7 +52,7 @@
 1 Urza's Tower (8ED) 330
 31 Swamp (FRA) 285
 
-[SIDEBOARD]
+[GEPLANTE INCLUDES]
 1 Megrim
 1 Liliana's Caress
 1 Painful Quandary

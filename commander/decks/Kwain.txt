@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Kwain, Itinerant Meddler (PL23) 3 *F*
 
+[DECK]
 1 Adarkar Wastes (9ED) 317
 1 Alhammarret's Archive (C21) 233
 1 Alms Collector (CMM) 10 *F*
@@ -87,9 +88,9 @@
 1 Wedding Ring (VOC) 32
 1 Windfall (C16) 104
 
-// SIDEBOARD
+[GEPLANTE INCLUDES]
 1 Bilbo's Gambit (HOB)
 1 Gleaming Splendor (HOB) 239
 
-// MAYBEBOARD
+[MAYBEBOARD]
 1 Theft of Dreams (P02) 55

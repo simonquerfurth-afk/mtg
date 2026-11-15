@@ -359,7 +359,7 @@
 1 Tree of Tales (DSC) 319
 1 Vault of Whispers (DSC) 322
 
-[SIDEBOARD]
+[GEPLANTE INCLUDES]
 1 Adeline, Resplendent Cathar (MID) 1
 1 Alela, Artful Provocateur (SLD) 1197 *F*
 1 Ancient Grudge (TSR) 151
@@ -465,4 +465,3 @@
 1 Wedding Announcement (VOW) 45
 1 Welcoming Vampire (TDC) 140
 1 Woe Strider (SOC) 231
-

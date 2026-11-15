@@ -1,8 +1,9 @@
 // STATUS: BUILD – unfertig, noch nicht gespielt
 
-// COMMANDER
+[COMMANDER]
 1 Tom Bombadil (HOC) 38
 
+[DECK]
 1 Arcane Signet (LCC) 299
 1 Ash Barrens (CMM) 419 *F*
 1 Battle of Frost and Fire (KHM) 204
@@ -44,7 +45,7 @@
 1 Vandalblast (AFC) 148
 1 Yavimaya Coast (C20) 322
 
-// SIDEBOARD
+[GEPLANTE INCLUDES]
 1 Spirit of Resistance (INV) 38
 1 An Offer You Can't Refuse (FDN) 160
 1 Arcane Denial (DRC) 70
@@ -99,5 +100,5 @@
 1 Woodland Cemetery (SOC) 424
 1 Ziatora's Proving Ground (PSNC) 261p
 
-// MAYBEBOARD
+[MAYBEBOARD]
 1 Terramorphic Expanse (ONE) 261

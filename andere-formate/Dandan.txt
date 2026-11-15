@@ -23,7 +23,7 @@
 2 Remote Isle (SLD) 2162
 2 The Surgical Bay (ONE) 260 *F*
 
-[SIDEBOARD]
+[GEPLANTE INCLUDES]
 2 Capture of Jingzhou (SLD) 2149
 2 Control Magic (EMA) 42
 2 Crystal Spray (INV) 50

@@ -81,7 +81,7 @@
 [LÄNDER]
 1 War Room (MKC) 310
 
-[SIDEBOARD]
+[GEPLANTE INCLUDES]
 1 Castle Embereth (TDC) 347
 1 Dwarven Mine (ELD) 243
 1 Forgotten Cave (BLC) 305

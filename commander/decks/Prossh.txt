@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Prossh, Skyraider of Kher (SLD) 1717
 
+[DECK]
 1 Agate Instigator (BLC) 21
 1 Anger (AFC) 113
 1 Artifact Mutation (INV) 231
@@ -80,14 +81,14 @@
 1 Ziatora's Proving Ground (PSNC) 261p
 1 Zulaport Cutthroat (BFZ) 126
 
-// SIDEBOARD
+[GEPLANTE INCLUDES]
 1 Abrupt Decay (GK1) 57
 1 Chandra's Ignition (M3C) 209
 1 Three Visits (SOC) 289
 1 Warren Soultrader (MH3) 110
 1 Yawgmoth, Thran Physician (DMR) 110
 
-// MAYBEBOARD
+[MAYBEBOARD]
 1 Awakening Zone (2XM) 153
 1 Burgeoning (STH) 102
 1 Fires of Yavimaya (INV) 246
