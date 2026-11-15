@@ -1,0 +1,88 @@
+// COMMANDER
+1 Zur, Eternal Schemer (DMU) 228
+
+1 Alseid of Life's Bounty (PLST) THB-1
+1 Arcane Denial (PLST) OTC-89
+1 Arcane Sanctum (C18) 232
+1 Arcane Signet (LCC) 299
+1 Archetype of Imagination (C18) 81
+1 Azorius Signet (DIS) 159
+1 Banishing Light (KHC) 19
+1 Banishment (CLB) 8
+1 Bojuka Bog (ONC) 145
+1 Choked Estuary (MKC) 254
+1 Cleansing Meditation (TOR) 3
+1 Command Tower (CMA) 245
+1 Copy Enchantment (WOT) 16
+1 Court of Grace (ONC) 62
+1 Dance of the Manse (ELD) 377
+1 Detention Sphere (RTR) 155
+1 Dimir Signet (LCC) 302
+1 Doomwake Giant (CMM) 865
+1 Dovin's Veto (WAR) 193
+1 Exotic Orchard (MOC) 398
+1 Extinguish All Hope (CMM) 157
+1 Extravagant Replication (FDN) 154
+1 Ghostly Prison (CHK) 10
+1 Glacial Fortress (PIP) 266
+1 Grasp of Fate (WOT) 3 *F*
+1 Grim Guardian (JOU) 73
+1 Hall of Heliod's Generosity (MH1) 241
+1 Heliod, God of the Sun (CMM) 826
+1 Heliod, the Radiant Dawn (MOM) 17
+1 Inquisitive Glimmer (DSK) 217
+7 Island (MSH) 279
+1 Isolated Chapel (PIP) 269
+1 Mesa Enchantress (M12) 25
+1 Mirrormade (ELD) 55
+1 Mystic Remora (ICE) 87
+1 Opalescence (UDS) 13
+1 Orzhov Signet (GPT) 155
+1 Phyrexian Arena (CN2) 144
+3 Plains (ONE) 262
+5 Plains (MSH) 278
+1 Port Town (M3C) 364
+1 Propaganda (C13) 53
+1 Resurgent Belief (MH2) 385
+1 Rule of Law (MRD) 19
+1 Seal of Cleansing (MH2) 264
+1 Search for Azcanta (XLN) 74
+1 Shineshadow Snarl (SOC) 403
+1 Sigil of the Empty Throne (ORI) 31
+1 Soaring Lightbringer (DSC) 42
+1 Sphere of Safety (RTR) 24
+1 Spirited Companion (NEO) 38
+1 Starfield Mystic (WOC) 76
+1 Stenn, Paranoid Partisan (DMU) 320
+1 Sunken Hollow (BFZ) 249
+5 Swamp (MSH) 281
+1 Swords to Plowshares (LCC) 137
+1 Tainted Field (LCC) 356
+1 Talisman of Dominance (MRD) 253
+1 Talisman of Hierarchy (LCC) 315
+1 Talisman of Progress (M3C) 313
+1 Temple of Enlightenment (EOC) 186
+1 Temple of Silence (FDN) 704
+1 The Eldest Reborn (DSC) 139
+1 The Master of Keys (DSC) 4
+1 Vindicate (MH2) 294
+1 Zur the Enchanter (DMR) 206
+
+// SIDEBOARD
+1 Adarkar Wastes (DRC) 144
+1 Archon of Sun's Grace (SOC) 137
+1 Caves of Koilos (DMU) 244
+1 Clever Impersonator (C19) 82
+1 Court of Vantress (WOC) 22
+1 Enduring Curiosity (DSK) 388 *F*
+1 Enduring Tenacity (DSK) 390 *F*
+1 Entity Tracker (DSK) 53
+1 Estrid's Invocation (MH3) 269
+1 Hallowed Haunting (SPG) 64
+1 Karmic Justice (WOT) 7
+1 Mirror Room // Fractured Realm (DSK) 337
+1 Ondu Spiritdancer (DSC) 101
+1 Reconnaissance (SLD) 1575
+1 Silent Hallcreeper (DSK) 345
+1 Starfield of Nyx (CMM) 840
+1 Underground River (DRC) 181

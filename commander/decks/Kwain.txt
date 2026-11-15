@@ -1,0 +1,95 @@
+// COMMANDER
+1 Kwain, Itinerant Meddler (PL23) 3 *F*
+
+1 Adarkar Wastes (9ED) 317
+1 Alhammarret's Archive (C21) 233
+1 Alms Collector (CMM) 10 *F*
+1 Anvil of Bogardan (VIS) 141
+1 Approach of the Second Sun (AKH) 4
+1 Arcane Denial (DRC) 70
+1 Arcane Signet (LCC) 299
+1 Austere Command (LCC) 126
+1 Azorius Chancery (CMD) 265
+1 Azorius Signet (KHC) 97
+1 Brainstorm (5ED) 76
+1 Command Tower (LCC) 325
+1 Consecrated Sphinx (SLD) 165 *F*
+1 Counterspell (5ED) 77
+1 Deserted Beach (WHO) 270
+1 Dictate of Kruphix (C18) 86
+1 Dovin's Veto (FCA) 51
+1 Faerie Mastermind (MOM) 58
+1 Farewell (NEO) 13
+1 Flux (WTH) 39
+1 Force of Will (SOA) 19
+1 Fractured Identity (WHO) 236
+1 Frantic Search (ULG) 32
+1 Geier Reach Sanitarium (LCC) 335
+1 Generous Gift (LCC) 128
+1 Glacial Fortress (PIP) 266
+1 Grand Abolisher (CMM) 27 *F*
+1 Hall of Heliod's Generosity (WOC) 162
+1 Hallowed Fountain (ECL) 265
+1 Howling Mine (8ED) 303
+5 Island (4ED) 369
+4 Island (4ED) 367
+2 Island (4ED) 368
+1 Island (3ED) 295
+1 Jace's Archivist (M12) 59
+1 Jace, Wielder of Mysteries (WAR) 54
+1 Jin-Gitaxias (MOM) 65
+1 Kami of the Crescent Moon (SOK) 42
+1 Kor Haven (NEM) 141
+1 Laboratory Maniac (INR) 359
+1 Leveler (MRD) 195
+1 Leyline of Anticipation (M11) 61
+1 Maze of Ith (DMR) 250
+1 Mikokoro, Center of the Sea (A25) 241
+1 Mirror of Fate (M10) 215
+1 Mirrormade (ELD) 347
+1 Misdirection (CNS) 102
+1 Mystic Gate (2XM) 324
+1 Narset's Reversal (MAR) 58
+1 Nimbus Maze (AFC) 252
+1 Orim's Chant (MH3) 265
+1 Otawara, Soaring City (PNEO) 271p
+1 Pact of Negation (TSR) 77
+1 Path to Exile (CMM) 49
+1 Plains (6ED) 333
+6 Plains (6ED) 331
+1 Port Town (WHO) 294 *F*
+1 Prairie Stream (NEC) 175
+1 Prosperity (6ED) 89
+1 Reliquary Tower (LCC) 348
+1 Reprieve (SOA) 9
+1 Rhystic Study (PCY) 45
+1 Scrawling Crawler (FDN) 132
+1 Scroll Rack (CMR) 337
+1 Sea of Clouds (PLST) BBD-84
+1 Sensei's Divining Top (CHK) 268
+1 Silence (M10) 31
+1 Skyscribing (DIS) 32
+1 Smothering Tithe (RNA) 22
+1 Swan Song (THS) 65
+1 Swords to Plowshares (VOC) 99
+1 Talisman of Progress (TDC) 333
+1 Teferi's Ageless Insight (M21) 76
+1 Teferi's Protection (2X2) 343
+1 Teferi's Puzzle Box (8ED) 316
+1 Temple Bell (M11) 217
+1 Thassa's Oracle (THB) 73
+1 The Council of Four (CLB) 530 *E*
+1 Theft of Dreams (P02) 55
+1 Thought Vessel (MKC) 245
+1 Tolarian Winds (USG) 104
+1 Toothy, Imaginary Friend (BBD) 12
+1 Triskaidekaphile (MID) 81
+1 Wedding Ring (VOC) 32
+1 Windfall (C16) 104
+
+// SIDEBOARD
+1 Bilbo's Gambit (HOB)
+1 Gleaming Splendor (HOB) 239
+
+// MAYBEBOARD
+1 Theft of Dreams (P02) 55

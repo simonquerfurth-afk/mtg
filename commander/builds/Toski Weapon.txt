@@ -1,0 +1,79 @@
+// STATUS: BUILD – unfertig, noch nicht gespielt
+// Idee: monogrünes Equipment-Deck mit Toski als Träger; falls es nicht funktioniert, Strategie aufheben und anpassen
+
+// COMMANDER
+1 Toski, Bearer of Secrets (KHM) 197
+
+1 Avoid Fate (TSB) 73
+1 Basilisk Collar (FDN) 669
+1 Beast Within (ONC) 104
+1 Berserk (SOA) 50
+1 Bind (INV) 182
+1 Blackblade Reforged (DMC) 178
+1 Bloodforged Battle-Axe (MOC) 349
+1 Brass Squire (CMR) 460
+1 Buried Ruin (BRC) 177
+1 Dead-Iron Sledge (MRD) 162
+1 Elvish Mystic (M14) 169
+1 Eternal Witness (5DN) 86
+1 Fireshrieker (FDN) 674
+29 Forest (SOS) 280
+1 Hammer of Nazahn (CMM) 388
+1 Heroic Intervention (CMM) 295
+1 Hunter's Insight (CMM) 296
+1 Inventors' Fair (KLD) 247
+1 Krosan Grip (TSR) 214
+1 Kusari-Gama (CHK) 260
+1 Lure (IMA) 175
+1 Mithril Coat (LTR) 245
+1 Mosswort Bridge (C20) 291
+1 Nature's Lore (P02) 135
+1 Nature's Will (WOT) 57
+1 Nostalgic Dreams (TOR) 135
+1 Rampant Growth (TMP) 245
+1 Rancor (AFC) 167
+1 Reclamation Sage (CMR) 248
+1 Return of the Wildspeaker (M3C) 242
+1 Rogue's Passage (LCC) 349
+1 Saryth, the Viper's Fang (MKC) 185
+1 Scythe of the Wretched (MRD) 239
+1 Search for Tomorrow (TSP) 216
+1 Seedtime (MB2) 73
+1 Seeker of Skybreak (TMP) 254
+1 Shadowspear (PTHB) 236p
+1 Silent Arbiter (5DN) 150
+1 Staff of Titania (BRC) 27
+1 Swiftfoot Boots (LCC) 314
+1 Sword of Feast and Famine (2XM) 296
+1 Sword of Fire and Ice (2XM) 297
+1 Sword of Forge and Frontier (ONE) 244
+1 Sword of Hearth and Home (MH2) 238
+1 Sword of War and Peace (2XM) 300
+1 Sword of the Animist (E01) 89
+1 Three Visits (SOC) 289
+1 Trailblazer's Boots (ONC) 144
+1 Umezawa's Jitte (V16) 14 *F*
+1 Vigor (BBD) 215
+1 Wild Growth (MKC) 195
+1 Zopandrel, Hunger Dominus (ONE) 315
+
+// SIDEBOARD
+1 Bala Ged Recovery (ZNR) 180
+1 Bear Umbra (NEC) 113
+1 Boseiju, Who Endures (NEO) 266
+1 Green Slime (CLB) 680
+1 Infiltration Lens (SOM) 167
+1 Inquisitor's Flail (ISD) 227
+1 Legolas's Quick Reflexes (LTC) 493
+1 Nemesis Mask (DST) 134
+1 Ohran Frostfang (CMM) 309
+1 Pariah's Shield (RVR) 264
+1 Rust (LEG) 203
+1 Song of the Dryads (CMM) 324
+1 Swarmyard (BLC) 133
+1 Tamiyo's Safekeeping (NEO) 211
+1 Tyvar's Stand (SOC) 291
+1 Ulvenwald Tracker (MM3) 144
+1 Utopia Sprawl (PLST) DIS-99
+1 Veil of Summer (M20) 198
+1 Vines of Vastwood (MM2) 168

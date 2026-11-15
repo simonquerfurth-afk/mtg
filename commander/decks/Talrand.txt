@@ -1,0 +1,80 @@
+[COMMANDER]
+1 Talrand, Sky Summoner (CMM) 124
+
+[BLAU]
+1 Aetherize (ZNC) 23
+1 Arcane Denial (DRC) 70
+1 Archmage Emeritus (STX) 37
+1 Behold the Multiverse (KHM) 46
+1 Bident of Thassa (LCC) 146
+1 Blink of an Eye (DOM) 46
+1 Brainstorm (A25) 46
+1 Capsize (TMP) 55
+1 Counterspell (DMR) 45
+1 Curate (STX) 40
+1 Curse of the Swine (LCC) 150
+1 Day of the Dragons (KHC) 38
+1 Depart the Realm (KHM) 53
+1 Dig Through Time (SOC) 195
+1 Disdainful Stroke (KHM) 54
+1 Dream Fracture (CNS) 95
+1 Echoing Truth (DMC) 109
+1 Experimental Augury (ONE) 49
+1 Fact or Fiction (WOC) 90
+1 Favorable Winds (XLN) 56
+1 Foil (UMA) 55
+1 Forbid (EXO) 35
+1 Frantic Search (WOC) 93
+1 Gush (MMQ) 82
+1 Gust of Wind (IKO) 54
+1 Impulse (BBD) 119
+1 Into the Roil (CMR) 397
+1 Jace's Sanctum (C19) 88
+1 Junk Winder (MOC) 225
+1 Keep Safe (IKO) 56
+1 Mission Briefing (GRN) 44
+1 Mystic Reflection (KHM) 69
+1 Negate (M20) 69
+1 Octavia, Living Thesis (OTC) 103
+1 Opt (M21) 59
+1 Perilous Research (CMD) 54
+1 Ponder (NCC) 229
+1 Portent (C18) 97
+1 Preordain (NCC) 230
+1 Pull from Tomorrow (MOC) 230
+1 Rebuild (ULG) 40
+1 Reconnaissance Mission (WOC) 105
+1 Resculpt (CMM) 115
+1 Rewind (M21) 63
+1 Run Away Together (WOC) 108
+1 Serum Visions (CN2) 120
+1 Shore Up (DMU) 64
+1 Sleight of Hand (UMA) 70
+1 Snap (WOC) 110
+1 Stormtide Leviathan (CMR) 407
+1 Treasure Cruise (NCC) 237
+1 Winged Words (M20) 80
+
+[FARBLOS]
+1 Arcane Signet (LCC) 299
+1 Mind Stone (BLC) 280
+1 Sol Ring (LCC) 313
+1 Swiftfoot Boots (LCC) 314
+1 Thought Vessel (CMM) 414
+
+[NICHT-STANDARDLAND]
+1 Desert of the Mindful (C21) 287
+1 Lonely Sandbar (C21) 298
+1 Reliquary Tower (LCC) 348
+1 Remote Isle (USG) 324
+
+[STANDARDLAND]
+32 Island (DDO) 61
+
+[SIDEBOARD]
+1 Consider (TDC) 148
+1 Gitaxian Probe (NPH) 35
+1 Gravitational Shift (ROE) 69
+1 High Tide (FEM) 18c
+1 Thought Scour (2X2) 65
+1 Wash Away (VOW) 87

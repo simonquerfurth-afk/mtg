@@ -1,0 +1,39 @@
+[KREATUREN]
+1 Dandân (5ED) 79
+5 Dandân (CHR) 18
+
+[SPONTANZAUBER]
+2 Brainstorm (ICE) 61
+1 Memory Lapse (HML) 32b
+1 Memory Lapse (HML) 32a
+2 Narset's Reversal (TDC) 92
+2 Telling Time (SLD) 2157
+2 Unsubstantiate (M21) 82
+
+[HEXEREIEN]
+1 Chart a Course (JMP) 142
+1 Chart a Course (FDN) 586
+4 Take Inventory (EMN) 76
+
+[LÄNDER]
+1 Halimar Depths (DSC) 282
+2 Haunted Fengraf (SLD) 2160
+18 Island (CMM) 440
+2 Lonely Sandbar (C21) 298
+2 Remote Isle (SLD) 2162
+2 The Surgical Bay (ONE) 260 *F*
+
+[SIDEBOARD]
+2 Capture of Jingzhou (SLD) 2149
+2 Control Magic (EMA) 42
+2 Crystal Spray (INV) 50
+4 Dandân (RIN) 25
+2 Diminishing Returns (EMA) 46
+1 Halimar Depths (SLD) 2159
+2 Magical Hack (4ED) 83
+6 Memory Lapse (DDM) 24
+2 Metamorphose (SLD) 2155
+2 Mystic Sanctuary (TSR) 408
+2 Predict (PLST) C18-98
+2 Svyelunite Temple (SLD) 2164
+2 Thought Scour (PLST) IMA-76

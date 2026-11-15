@@ -1,0 +1,56 @@
+# Projektnotizen MtG
+
+Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ältere und neuere Aussagen widersprechen, gilt die neuere.
+
+## Sammlung & Organisation
+- Hauptquelle ist ManaBox. Als Sammlung sind nur der Binder „Simson“ und wenige Decks erfasst; die übrigen Decks existieren in ManaBox nur als Listen.
+- Der Sammlungsexport (ca. 2.900 Karten) ist der tatsächliche physische Bestand (ersetzt die frühere Angabe von ca. 6.000 Karten).
+- Wantlisten werden derzeit nicht verwaltet. Getrackt werden Sammlung, Decklisten, Cube und Ordnerliste.
+- Fast alle Karten einer Deckliste außerhalb des SIDEBOARD sind vorhanden, gesleevt und spielbereit.
+- ManaBox-Ordner „Pioneer“ = Küchentischdecks (eigene Session). Liste „proxy's“ = Druckliste für fehlende Proxies.
+- Dandân ist bisher das einzige Nicht-Commander-Deck. Unfertige Commander-Decks werden getrennt von fertigen geführt.
+
+## Allgemeine Deckbau-Vorlieben
+- Staples dürfen in mehreren Decks stehen. Einzigartige Karten oder gleicher Finisher/gleiche Strategie nicht mehrfach – gilt nur innerhalb einer Gruppe (Commander untereinander, 60-Karten-Decks untereinander). Zwischen Commander, 60-Karten-Decks und Cube spielen Doppelungen keine Rolle.
+- Zukauf für Binder-Decks ist ok; wichtig ist, teure oder ikonische Binder-Karten zu verwenden.
+- Zu viel Bibliothek-Durchsuchen nicht mehr gewünscht. Tutoren sind ok, nur nicht in den Einsteigerdecks.
+- Keine 3-Mana-Manasteine; Ramp möglichst nur für 2 Mana, außer in Ramp-Decks wie Arixmethes.
+- Sol Ring wurde in der Spielgruppe aus allen Decks entfernt (Ausnahme: starkes Deck oder außergewöhnliche Synergie) – nicht vorschlagen.
+- Universes Beyond eher nicht; Karten verschiedener Fremdwelten möglichst nicht im selben Deck mischen.
+- Krark-Clan Ironworks ist nicht grundsätzlich ausgeschlossen (frühere Aussage galt nur für einen Einzelfall).
+- Dragon Tribal vorerst verworfen; Gisela nicht gewünscht; kein zweites Prossh-Deck; Monarchy nicht doppelt umsetzen.
+- Mitspieler Marc spielt sehr gern mit Stax-Pieces.
+
+## Commander – fertige Decks
+- **Arixmethes** – Meeresbewohner, eines der wichtigsten Themendecks, Thema vor Effizienz.
+- **Kibo** – Dschungelbuch-Themendeck.
+- **Kwain** – Group-Hug-/Carddraw-Fassade als „Zaubertrick“: lange harmlos wirken, dann überraschend gewinnen. Combos erlaubt, wenn sie zum Konzept passen (z. B. Bibliothek plötzlich leeren, Approach of the Second Sun).
+- **The Mycotyrant** – Golgari mit Friedhof, Opfermechaniken und Landsynergien. Manabond geprüft; Land Destruction nur situativ.
+
+## Commander – Builds (unfertig)
+Es wird neu entschieden, welche Builds am Ende wirklich gebaut werden.
+- **K'rrik** – wird fertig gebaut: Combo-Sieg, budgetbewusst, nicht cEDH.
+- **Toski** – monogrünes Equipment mit Toski als Träger; wird fertig gebaut, notfalls angepasst.
+- **Norin** – verrücktes Chaos-Deck aus roten Binder-Karten; interessiert deutlich mehr als Krenko. Geprüfte Kandidaten u. a. Radiate, Extraplanar Lens, Crown of Doom, Helm of the Host, Helm of Possession.
+- **Krenko** („Haiku“) – Token/Artefakte/Big Mana/X-Spells; Entwurf nicht zufriedenstellend, muss evtl. erstmal gehen.
+- **Tom Bombadil** – Saga-Deck, Tom als Geschichtenerzähler; Idee: zu jeder Saga eine kleine Geschichte als Buch.
+- **Tinybones, Trinket Thief** – Erzfeind-Deck (Commander) aus dem Binder; drittes monoschwarzes Deck neben K'rrik und Iname ist ok.
+- **Kykar, Wind's Fury (Jeskai)** – Opposition als Secret-Commander-Deck, richtiges Archenemy-Deck. Darf hart sperren, inkl. Massenlandzerstörung. Rest in Peace soll hier ein Zuhause haben. (Vorher Kykar, Zephyr Awakener; Alela wäre zu nah an Zur.)
+
+## Andere Formate
+- **Dandân / Forgetful Fish** – interaktives Monoblau mit Extra Turns, Budget ~100 €. Finale Liste ist bestätigt und wird nicht verändert.
+- **[Build] Black Prison** – unfertige monoschwarze 60-Karten-Liste (Discard/The Rack) für ungenutzte Binder-Karten.
+- **[Build] Artifacts Oldschool** – wird nicht gebaut; Karten eher ins Erzfeind-Deck.
+
+## Einsteiger-/Themendecks (geplant)
+Sieben einsteigerfreundliche monofarbene 60-Karten-Decks, Format egal (nicht Pioneer):
+Rot Madness/Burn (Torbran + Drakuseth), Weiß Ritter mit Ausrüstung (Bombe Sun Titan), Weiß Engel, Grün Dinosaurier, Schwarz Zombies (Bombe Grave Titan), Blau Seeungeheuer, Farblos Konstrukte/Myr.
+Regeln: einfach spielbar, Karten erklären sich selbst, kein Bibliothek-Durchsuchen, ohne Vorkenntnis verständlich, Power-Level ausgeglichen. Jedes Deck hat eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+## Cube
+- Interaktiver Cube, Zielgröße 450 Karten, keine Poison-Mechanik.
+- Nostalgische Karten wie Opposition, Isochron Scepter und Sneak Attack willkommen; Kiki-Jiki akzeptiert. Skullclamp, Umezawa's Jitte und Dockside Extortionist als Cuts betrachtet.
+
+## Ältere Ideen
+- Wild Pair: nur bei sehr besonderem Konzept als Secret Commander, sonst werden die 4 Kopien verkauft.
+- Mono-Green Lands („Landmaschine“), Mono-White Stay (Spirit of Resistance), eigenständiges schwarzes Deck – frühere Konzepte, Stand offen.

@@ -1,0 +1,14 @@
+// Zugänge seit dem letzten ManaBox-Export (ManaBox_Collection.csv vom 13.11.2026)
+// Gilt als Teil des Bestands, bis ein neuer Export im Ordner "Sammlung" liegt.
+// Format ist ManaBox-Textimport-kompatibel.
+
+// 14.11.2026 – Freispiel
+1 Goblin Bombardment (TMP)
+1 Bloodline Recollector (FRA) 49
+1 Legion's Landing (XLN) 22
+1 Grand Abolisher (CMM) 27 *F*
+1 Agent of Treachery (M20) 43
+1 Hall of Heliod's Generosity (MH1) 241
+1 Ayara, First of Locthwain (ELD) 75
+
+// Sprache: Bloodline Recollector, Grand Abolisher, Agent of Treachery, Ayara = Deutsch; Rest = Englisch

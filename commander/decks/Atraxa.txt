@@ -1,0 +1,111 @@
+// COMMANDER
+1 Atraxa, Grand Unifier (ONE) 196
+
+1 Aether Channeler (DMU) 42
+1 Agent of Treachery (M20) 43
+1 Aminatou, the Fateshifter (2X2) 169
+1 Another Round (OTJ) 1
+1 Arcane Signet (LCC) 299
+1 Azorius Signet (VOC) 161
+1 Bala Ged Recovery (ZNR) 180
+1 Baleful Strix (FIC) 318
+1 Birds of Paradise (5ED) 280
+1 Bloom Tender (ECL) 166
+1 Breeding Pool (EOE) 251
+1 Canopy Vista (ONC) 148
+1 Charming Prince (ELD) 8
+1 Coiling Oracle (C15) 213
+1 Command Tower (M3C) 331
+1 Cosmic Intervention (KHC) 3
+1 Damn (LCC) 191
+1 Deadeye Navigator (INR) 59
+1 Drowned Catacomb (DRC) 152
+1 Elesh Norn, Mother of Machines (ONE) 10
+1 Ephemerate (STA) 5
+1 Eternal Witness (MMA) 144
+1 Exotic Orchard (MOC) 398
+1 Fabled Passage (ELD) 244
+1 Farseek (RAV) 163
+1 Fleshbag Marauder (ALA) 76
+1 Flickerwisp (2X2) 11
+2 Forest (M11) 248
+5 Forest (SNC) 270
+1 Ghostly Flicker (KHC) 39
+1 Golgari Signet (RAV) 262
+1 Hinterland Harbor (DSC) 284
+1 Invasion of Zendikar (MOM) 194
+1 Island (ONE) 263 *F*
+2 Island (ONE) 268
+1 Island (ONE) 268 *F*
+1 Knight of Autumn (GRN) 183
+1 Llanowar Elves (DOM) 168
+1 Mana Confluence (JOU) 163
+1 Massacre Wurm (M21) 114
+1 Momentary Blink (2X2) 20
+1 Noble Hierarch (MM2) 151
+1 Orzhov Signet (LCC) 310
+1 Overgrown Tomb (ECL) 266
+1 Panharmonicon (J22) 788
+4 Plains (ONE) 267
+1 Plains (ONE) 262
+1 Prairie Stream (NEC) 175
+1 Rampant Growth (TMP) 245
+1 Ravenous Chupacabra (RIX) 82
+1 Reclamation Sage (M19) 196
+1 Reflecting Pool (SHM) 278
+1 Restoration Angel (INR) 299
+1 Riptide Gearhulk (DFT) 219 *F*
+1 Risen Reef (M20) 217
+1 Satoru, the Infiltrator (OTJ) 298 *F*
+1 Shriekmaw (MKC) 139
+1 Simic Signet (LCC) 312
+1 Soulherder (MH1) 214
+1 Spirited Companion (NEO) 38
+1 Springbloom Druid (ZNC) 83
+1 Sun Titan (KHC) 34
+1 Sunken Hollow (WHO) 903 *F*
+3 Swamp (MRD) 296
+1 Swords to Plowshares (VOC) 99
+1 Teferi's Protection (STA) 11
+1 Terastodon (WWK) 115
+1 The Eternal Wanderer (ONE) 11
+1 Virtue of Knowledge (WOE) 76
+1 Wiccan, Rising Magician (MSH) 83
+1 Wood Elves (LTC) 263
+1 Yarok, the Desecrated (M20) 220
+1 Yorion, Sky Nomad (MB2) 94
+
+// SIDEBOARD
+1 Flickering Hound (FRA)
+1 Aura Shards (INV) 233
+1 Delighted Halfling (LTR) 158
+1 Displacer Kitten (CLB) 63
+1 Eerie Interlude (KHC) 22
+1 Galadriel, Light of Valinor (LTC) 498
+1 Indatha Triome (IKO) 248
+1 Preston, the Vanisher (J22) 8
+1 Semester's End (CMM) 834
+1 Spara's Headquarters (SNC) 257
+1 Teleportation Circle (AFR) 39
+1 Temple Garden (ECL) 268
+1 Thassa, Deep-Dwelling (THB) 71
+1 Windswept Heath (MH3) 235
+1 Wooded Foothills (MH3) 236
+
+// MAYBEBOARD
+1 Kykar, Zephyr Awakener (FDN) 348
+1 Abuelo, Ancestral Echo (LCI) 297 *F*
+1 Against All Odds (ONE) 1
+1 Black Sun's Twilight (ONE) 84
+1 Cloudshift (AVR) 12
+1 Evolving Wilds (M13) 224
+1 Far Traveler (CLB) 17 *F*
+1 Feign Death (AFR) 103
+1 Hostage Taker (LTC) 268
+1 Kodama's Reach (LCC) 245
+1 Peregrine Drake (DMR) 65
+1 Tainted Field (LCC) 356
+1 Tanglepool Bridge (MH2) 257 *F*
+1 Terramorphic Expanse (CMR) 357
+1 Vault of Whispers (MRD) 286
+1 Wayfarer's Bauble (MM2) 234

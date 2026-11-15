@@ -1,0 +1,111 @@
+[COMMANDER]
+1 Jon Irenicus, Shattered One (CLB) 278
+
+[KREATUREN]
+1 Abyssal Persecutor (C14) 132
+1 Archfiend of the Dross (ONE) 304
+1 Blighted Agent (NPH) 29
+1 Changeling Outcast (MH1) 82
+1 Demonic Taskmaster (AVR) 95
+1 Desecration Elemental (5DN) 45
+1 Dimir Infiltrator (RAV) 203
+1 Drinker of Sorrow (LGN) 66
+1 Ebon Drake (5DN) 48
+1 Ebonblade Reaper (ONS) 141
+1 Evil Eye of Orms-by-Gore (6ED) 126
+1 Evil Eye of Urborg (TSP) 107
+1 Flesh Reaver (USG) 136
+1 Gisa, Glorious Resurrector (MID) 103
+1 Greater Harvester (DST) 44
+1 Grid Monitor (MRD) 183
+1 Hellcarver Demon (ROE) 113
+1 Invisible Stalker (ISD) 60
+1 Liege of the Pit (TSP) 113
+1 Lord of the Pit (5ED) 174
+1 Master of the Feast (JOU) 75
+1 Painwracker Oni (CHK) 136
+1 Phyrexian Negator (UDS) 65
+1 Phyrexian Soulgorger (CSP) 141
+1 Phyrexian Vatmother (MBS) 52
+1 Plague Reaver (CMR) 143
+1 Rust Elemental (MRD) 234
+1 Skithiryx, the Blight Dragon (MUL) 17
+1 Steel Golem (WTH) 157
+1 Sygg, River Cutthroat (ZNC) 103
+1 Taniwha (MIR) 95
+1 Thieving Skydiver (LCC) 177
+
+[ARTEFAKTE]
+1 Arcane Signet (KHC) 96
+1 Dimir Signet (LCC) 302
+1 Fellwar Stone (C16) 254
+1 Mimic Vat (NCC) 372
+1 Mind Stone (WTH) 153
+1 Mindslaver (MRD) 206
+1 Swiftfoot Boots (LCC) 314
+1 Talisman of Dominance (MRD) 253
+
+[SPONTANZAUBER]
+1 Counterspell (WC97) pm77
+1 Disallow (DRC) 74
+1 Divert (ODY) 82
+1 Fact or Fiction (ZNC) 25
+1 Jwari Disruption (ZNR) 64
+1 Memory Plunder (C17) 178
+1 Muddle the Mixture (RAV) 60
+1 Negate (ZNR) 71
+1 Overwhelming Intellect (SOK) 51
+1 Reins of Power (STH) 41
+1 Spelljack (JUD) 51
+1 Tainted Strike (SOM) 80
+1 Terror (P05) 2
+1 Wrong Turn (CMR) 107
+
+[HEXEREIEN]
+1 Blatant Thievery (ONS) 71
+1 Cultural Exchange (ODY) 79
+1 Damnation (2X2) 73
+1 Fateful Handoff (BRO) 94
+1 Irenicus's Vile Duplication (CLB) 78
+1 Modify Memory (CLB) 83
+
+[VERZAUBERUNGEN]
+1 Exchange of Words (UNF) 45
+1 Propaganda (C20) 123
+
+[LÄNDER]
+1 Bojuka Bog (LCC) 320
+1 Cabal Coffers (TOR) 139
+1 Command Tower (LCC) 325
+1 Darkwater Catacombs (CLB) 889
+1 Dimir Aqueduct (RAV) 276
+1 Drowned Catacomb (XLN) 253
+1 Exotic Orchard (MIC) 173
+1 Geier Reach Sanitarium (LCC) 335
+1 Homeward Path (C16) 301
+1 Island (DOM) 254
+1 Island (KLD) 255
+1 Island (SOI) 287
+1 Island (DTK) 254
+4 Island (MRD) 292
+1 Morphic Pool (BBD) 83
+1 Myriad Landscape (LCC) 343
+1 Riptide Laboratory (ONS) 322
+1 Rogue's Passage (LCC) 349
+1 Shipwreck Marsh (MID) 285
+1 Sunken Hollow (BFZ) 249
+1 Swamp (KLD) 256
+1 Swamp (SOI) 290
+1 Swamp (ORI) 264
+1 Swamp (KTK) 261
+1 Swamp (KTK) 258
+2 Swamp (10E) 375
+1 Swamp (10E) 373
+1 Swamp (10E) 372
+1 Tower of the Magistrate (MMQ) 330
+1 Underground River (5ED) 426
+1 Urborg, Tomb of Yawgmoth (PLC) 165
+1 Watery Grave (UNF) 278
+
+[SIDEBOARD]
+1 Bribery (SLD) 1786 *F*

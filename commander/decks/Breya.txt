@@ -1,0 +1,112 @@
+[COMMANDER]
+1 Breya, Etherium Shaper (MH3) 289
+
+[PLANESWALKER]
+1 Daretti, Scrap Savant (C14) 33
+1 Saheeli, Sublime Artificer (MOC) 338
+1 Tezzeret, Agent of Bolas (MBS) 97
+1 Tezzeret, Master of the Bridge (WAR) 275 *F*
+
+[KREATUREN]
+1 Baleful Strix (PCA) 82
+1 Emry, Lurker of the Loch (ELD) 43
+1 Enthusiastic Mechanaut (NEO) 509
+1 Etherium Sculptor (C18) 90
+1 Foundry Inspector (BRR) 79
+1 Goblin Engineer (MH1) 128
+1 Jhoira, Weatherlight Captain (DOM) 197
+1 Junk Diver (MH3) 293
+1 Kappa Cannoneer (MH3) 270 *F*
+1 Marionette Apprentice (MH3) 100
+1 Marionette Master (KLD) 90
+1 Master Transmuter (CON) 31
+1 Meteor Golem (CMR) 325
+1 Myr Battlesphere (ONC) 138
+1 Myr Retriever (2XM) 277 *F*
+1 Ornithopter of Paradise (MH2) 232
+1 Phyrexian Metamorph (MKC) 116
+1 Sai, Master Thopterist (M19) 69
+1 Scrap Trawler (AER) 175
+1 Solemn Simulacrum (ONC) 141
+1 Thopter Assembly (PMBS) 140★ *F*
+1 Thought Monitor (MKC) 121
+1 Urza, Lord High Artificer (DMR) 296
+1 Vedalken Archmage (MRD) 55
+
+[ARTEFAKTE]
+1 Arcane Signet (LCC) 299
+1 Azorius Signet (C18) 196
+1 Cursed Mirror (C21) 50
+1 Dimir Signet (LCC) 302
+1 Ichor Wellspring (BRR) 84
+1 Izzet Signet (LCC) 306
+1 Krark-Clan Ironworks (5DN) 134
+1 Lightning Greaves (DRC) 55
+1 Mind Stone (C14) 250
+1 Mycosynth Wellspring (C21) 252
+1 Mystic Forge (BRR) 99
+1 Oni-Cult Anvil (NEO) 230
+1 Retrofitter Foundry (DRC) 136
+1 Sculpting Steel (MRD) 238
+1 Servo Schematic (AER) 176
+1 Skullclamp (C16) 271
+1 Spine of Ish Sah (BRC) 162
+1 Talisman of Creativity (WHO) 248
+1 Talisman of Dominance (MRD) 253
+1 Thopter Shop (BRC) 19
+1 Trading Post (M14) 225
+1 Unwinding Clock (C18) 228
+1 Wishclaw Talisman (ELD) 110
+
+[SPONTANZAUBER]
+1 Chaos Warp (C16) 122
+1 Dispatch (PIP) 159
+1 Swords to Plowshares (40K) 190
+1 Thirst for Knowledge (BRC) 96
+
+[HEXEREIEN]
+1 Dance of the Manse (NEC) 136
+1 Trash for Treasure (MRD) 109
+1 Vandalblast (AFC) 148
+
+[VERZAUBERUNGEN]
+1 Mechanized Production (J22) 320
+1 Thopter Spy Network (ORI) 79
+
+[LÄNDER]
+1 Academy Ruins (DRC) 58
+1 Ancient Den (PLST) MRD-278
+1 Arcane Sanctum (40K) 264
+1 Bojuka Bog (LCC) 320
+1 Buried Ruin (BRC) 177
+1 Caves of Koilos (SOC) 365
+1 City of Brass (8ED) 322
+1 Command Tower (WHO) 265
+1 Darksteel Citadel (C14) 290
+1 Drossforge Bridge (BRC) 183
+1 Exotic Orchard (40K) 278
+1 Glimmervoid (MRD) 281
+1 Goldmire Bridge (BRC) 186
+1 Great Furnace (C18) 250
+1 Hall of Tagsin (BRO) 371 *F*
+3 Island (SNC) 264
+1 Mistvault Bridge (MH2) 249
+1 Mountain (ONE) 270
+1 Mystic Monastery (KTK) 236
+2 Plains (DDF) 35
+1 Razortide Bridge (MH2) 252
+1 Seat of the Synod (MRD) 283
+1 Silverbluff Bridge (MH2) 255
+1 Spire of Industry (MKC) 296
+2 Swamp (MSH) 292
+1 Terramorphic Expanse (JMP) 78
+1 The Mycosynth Gardens (ONE) 256
+1 Underground River (5ED) 426
+1 Vault of Whispers (MRD) 286
+1 Xander's Lounge (SNC) 260
+
+[SIDEBOARD]
+1 Clock of Omens (5DN) 110
+1 Esoteric Duplicator (BIG) 5
+1 Karn, Legacy Reforged (MAT) 99
+1 Shivan Reef (SOC) 404

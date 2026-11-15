@@ -1,0 +1,92 @@
+// COMMANDER
+1 Kibo, Uktabi Prince (J22) 40
+
+1 Aggressive Mammoth (FDN) 551
+1 Anzrag's Rampage (PMKM) 111p
+1 Arcane Signet (ONC) 125
+1 Barbary Apes (LEG) 176
+1 Blasphemous Act (LCC) 216
+1 Bonders' Enclave (IKO) 245
+1 Branching Evolution (JMP) 29
+1 Brotherhood's End (PBRO) 128p
+1 Bucknard's Everfull Purse (AFC) 57
+1 Chaos Warp (2X2) 105
+1 Cinder Glade (PIP) 257
+1 Colossal Majesty (C19) 158
+1 Command Tower (LCC) 325
+1 Copperline Gorge (ONE) 249
+1 Descent into Avernus (CLB) 169 *F*
+1 Drannith Ruins (MAT) 50 *F*
+1 Echoing Ruin (DST) 59
+1 Faldorn, Dread Wolf Herald (CLB) 641
+1 Ferocious Tigorilla (IKO) 115
+3 Forest (MIR) 349
+3 Forest (MIR) 348
+4 Forest (MIR) 347
+1 Forest (SOS) 280
+1 Garruk's Uprising (M3C) 229
+1 Gearbane Orangutan (MKM) 129
+1 Gorilla Shaman (MH2) 280
+1 Gorilla Titan (ODY) 241
+1 Grunn, the Lonely King (DOM) 165
+1 Gruul Turf (C16) 300
+1 Guardian Project (RNA) 130
+1 Hammer of Nazahn (MSC) 286
+1 Hardened Scales (LCC) 243
+1 Hidden Gibbons (ULG) 104
+1 Hooting Mandrills (KTK) 137
+1 Inspiring Call (FIC) 310
+1 Jaheira, Friend of the Forest (CLB) 409
+1 Karplusan Forest (5ED) 421
+1 Kessig Wolf Run (MOC) 410
+1 Kird Ape (FWB) 161
+1 Kird Chieftain (M15) 151
+1 Kogla and Yidaro (PMOM) 244p
+1 Kogla, the Titan Ape (IKO) 162 *F*
+1 Liquimetal Torque (MH2) 228
+1 Mana Geyser (5DN) 75
+1 Mossfire Valley (PIP) 273
+1 Mosswort Bridge (C20) 291
+2 Mountain (RAV) 302
+3 Mountain (RAV) 299
+1 Myriad Landscape (C19) 261
+1 Nature's Lore (5ED) 316
+1 Ohran Frostfang (CMM) 309
+1 Path of Ancestry (CLB) 907
+1 Patriar's Seal (CLB) 332
+1 Primal Vigor (WOT) 59
+1 Quest for Renewal (WWK) 110
+1 Ragavan, Nimble Pilferer (MH2) 138
+1 Raging Ravine (WWK) 141
+1 Rampant Growth (8ED) 274
+1 Red Sun's Twilight (PONE) 145p
+1 Return of the Wildspeaker (LCC) 252
+1 Rishkar's Expertise (LCC) 254
+1 Rogue's Passage (LCC) 349
+1 Rootbound Crag (H09) 32 *F*
+1 Scrounging Bandar (CMR) 252 *F*
+1 Seedborn Muse (MKC) 186
+1 Shatterstorm (5ED) 266
+1 Silverback Elder (DMU) 177
+1 Simian Spirit Guide (TSR) 190
+1 Skarrg, the Rage Pits (PCA) 127
+1 Spire Garden (CLB) 361
+1 Sting, the Glinting Dagger (LTR) 409 *F*
+1 Structural Assault (SNC) 126 *F*
+1 Surrak and Goreclaw (MOM) 337
+1 Titania's Song (4ED) 276
+1 Towering Gibbon (J22) 46
+1 Tree Monkey (9ED) 275
+1 Treetop Village (GVL) 27
+1 Uktabi Kong (UNH) 115
+1 Uktabi Orangutan (6ED) 260
+1 Utopia Sprawl (PLST) DIS-99
+1 Valakut Exploration (ZNR) 175
+1 Vandalblast (VOC) 152
+1 Viridian Revel (SOM) 132
+1 War Room (MKC) 310
+1 Wild Growth (MKC) 195
+1 Wily Bandar (KLD) 175
+1 Yavimaya Steelcrusher (DMU) 152 *F*
+1 Yavimaya, Cradle of Growth (MH2) 261
+1 Zodiac Monkey (9ED) 285

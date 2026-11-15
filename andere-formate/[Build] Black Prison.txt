@@ -1,0 +1,23 @@
+// STATUS: BUILD – unfertig, noch nicht gespielt
+// Idee: coole ungenutzte Karten aus dem Ordner verwenden (60 Karten)
+
+2 Bottomless Pit (STH) 51
+2 Burglar Rat (FDN) 170
+1 Dark Ritual (A25) 82
+1 Dark Ritual (5ED) 153
+2 Dark Ritual (ITP) 19
+1 Ensnaring Bridge (2XM) 253
+2 Funeral Charm (TSB) 44
+3 Geth's Grimoire (DST) 123
+1 Head Games (ONS) 155
+3 Necrogen Mists (MRD) 69
+2 Noetic Scales (USG) 304
+1 Oppression (USG) 143
+4 Ravenous Rats (GVL) 37
+3 Shrieking Affliction (RTR) 76
+3 Smallpox (TSR) 139
+22 Swamp (FRA) 285
+2 The Rack (DPA) 95
+2 Tinybones, Trinket Thief (JMP) 17
+1 Unholy Grotto (ONS) 327
+2 Waste Not (C16) 117

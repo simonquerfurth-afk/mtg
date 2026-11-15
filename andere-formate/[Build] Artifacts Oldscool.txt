@@ -1,0 +1,46 @@
+// STATUS: BUILD – unfertig, noch nicht gespielt
+// Idee: coole ungenutzte Karten aus dem Binder verwenden (60 Karten)
+
+[KREATUREN]
+1 Broodstar (HOP) 8
+1 Etherium Sculptor (C18) 90
+1 Etherium Sculptor (EOC) 72
+1 Myr Retriever (CM2) 203
+1 Myr Retriever (2XM) 277
+1 Myr Retriever (2XM) 277 *F*
+1 Myr Retriever (FDC) 274
+1 Sai, Master Thopterist (CMM) 118
+1 Tetravus (REN) 161
+2 Thopter Squadron (EXO) 140
+1 Triskelion (MRD) 269 *F*
+1 Vedalken Archmage (MRD) 55
+1 Workhorse (EXO) 142
+
+[ARTEFAKTE]
+1 Blinkmoth Urn (C18) 197
+3 Chromatic Star (TSR) 263
+1 Chromatic Star (BRR) 11
+4 Grinding Station (5DN) 127
+1 Ichor Wellspring (BRR) 84
+2 Ichor Wellspring (FDC) 265
+1 Jester's Cap (DMR) 227
+1 Manifold Key (CLB) 319
+1 Mind Stone (LCC) 309
+1 Mind Stone (BLC) 280
+2 Myr Incubator (MRD) 212
+
+[HEXEREIEN]
+1 Acquire (5DN) 21
+3 Reshape (2XM) 64
+4 Thoughtcast (FDC) 81
+
+[LÄNDER]
+1 Darksteel Citadel (C14) 290
+2 Darksteel Citadel (2XM) 315
+1 Darksteel Citadel (C21) 285
+8 Island (FRA) 283
+1 Seat of the Synod (C18) 278
+1 Seat of the Synod (MRD) 283
+2 Seat of the Synod (EOC) 176
+2 Silverbluff Bridge (MH2) 255
+2 Silverbluff Bridge (EOC) 180

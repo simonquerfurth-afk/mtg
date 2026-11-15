@@ -1,0 +1,93 @@
+// STATUS: BUILD – unfertig, noch nicht gespielt
+// Idee: rote Binder-Karten verbauen; daraus wurde ein komplett verrücktes Chaos-Deck
+
+[COMMANDER]
+1 Norin the Wary (TSP) 171
+
+[KREATUREN]
+1 Pain Distributor (MOC) 33
+1 Professional Face-Breaker (SNC) 116
+1 Runaway Steam-Kin (GRN) 115
+1 Simian Spirit Guide (TSR) 190
+1 Treasure Nabber (LTC) 230
+
+[ARTEFAKTE]
+1 Arcane Signet (LCC) 299
+1 Crown of Doom (C14) 55
+1 Fire Diamond (CMR) 309
+1 Genesis Chamber (BBD) 235
+1 Mind Stone (BLC) 280
+
+[SPONTANZAUBER]
+1 Brand (USG) 176
+1 Chaos Warp (LCC) 221
+1 Fighting Chance (EXO) 82
+1 Final Fortune (7ED) 182
+1 Lightning Bolt (BTD) 41
+1 Radiate (TOR) 113
+1 Seething Song (C21) 179
+
+[HEXEREIEN]
+1 Breaking Point (JUD) 81
+1 Gamble (USG) 188
+1 Game of Chaos (ICE) 186
+1 Illicit Auction (6ED) 190
+1 Insurrection (ONS) 213
+1 Overmaster (TOR) 104
+1 Thieves' Auction (MMQ) 218
+1 Twist Allegiance (BOK) 120
+
+[VERZAUBERUNGEN]
+1 Goblin Bombardment (TMP)
+1 Bedlam (USG) 175
+1 Burning Sands (ODY) 180
+1 Confusion in the Ranks (MRD) 87
+1 Impulsive Maneuvers (ODY) 197
+1 Invasion Plans (STH) 89
+1 Risky Move (ONS) 223
+
+[LÄNDER]
+1 Myriad Landscape (ONC) 159
+
+[SIDEBOARD]
+1 Abrade (INR) 139
+1 Bazaar Trader (WWK) 72
+1 Beetleback Chief (TDC) 205
+1 Blasphemous Act (LCC) 216
+1 Bronze Bombshell (DIS) 160
+1 Buried Ruin (EOC) 150
+1 Castle Embereth (TDC) 347
+1 Coveted Jewel (BLC) 268
+1 Darksteel Citadel (C21) 285
+1 Dwarven Mine (ELD) 243
+1 Endless Atlas (CMM) 947
+1 Faithless Looting (INR) 151
+1 Forgotten Cave (BLC) 305
+1 Great Furnace (EOC) 161
+1 Grip of Chaos (SCG) 98
+1 Harmless Offering (FDN) 625
+1 Helm of Possession (TMP) 291
+1 Humble Defector (OTC) 170
+1 Impact Tremors (WOT) 44
+1 Jinxed Idol (M11) 208
+1 Kher Keep (MKC) 270
+1 Khârn the Betrayer (40K) 79
+1 Liquimetal Torque (MH2) 228
+1 Mogg Infestation (STH) 93
+1 Mogg War Marshal (DMR) 131
+26 Mountain (SOS) 278
+1 Pandemonium (TSB) 68
+1 Pia and Kiran Nalaar (PLST) ORI-157
+1 Possibility Storm (DGM) 34
+1 Siege-Gang Commander (TDC) 232
+1 Sokenzan, Crucible of Defiance (NEO) 276
+1 Starke of Rath (TMP) 205
+1 Steel Golem (WTH) 157
+1 Tempt with Vengeance (CMM) 263
+1 Tome of Legends (MKC) 246
+1 Valakut Awakening (ZNR) 174
+1 Vandalblast (VOC) 152
+1 Varchild, Betrayer of Kjeldor (C18) 28
+1 War Room (MKC) 310
+1 Warp World (M10) 163
+1 Wild Magic Surge (CLB) 206

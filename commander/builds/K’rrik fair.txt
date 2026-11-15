@@ -1,0 +1,88 @@
+// STATUS: BUILD – unfertig, noch nicht gespielt
+
+[COMMANDER]
+1 K'rrik, Son of Yawgmoth (MH3) 365
+
+[KREATUREN]
+1 Asmodeus the Archfiend (AFR) 88
+1 Blood Pet (6ED) 115
+1 Body Snatcher (UDS) 53
+1 Chainer, Dementia Master (CMM) 144
+1 Crypt Ghast (DSC) 368 *F*
+1 Dimir House Guard (RVR) 324
+1 Gray Merchant of Asphodel (DSC) 142
+1 Grim Servant (MH3) 97
+1 Mindslicer (DMR) 91
+1 Necrotic Ooze (SOM) 72
+1 Sheoldred, Whispering One (SLD) 211
+1 Skirge Familiar (MH2) 276
+1 Twilight Prophet (CMM) 193
+1 Vile Entomber (MH2) 108
+1 Viscera Seer (CMR) 158
+
+[ARTEFAKTE]
+1 Arcane Signet (LCC) 299
+1 Bolas's Citadel (PLG21) 3 *F*
+1 Defense Grid (ULG) 125
+1 Lotus Petal (TMP) 294
+1 Mind Stone (BLC) 280
+1 Wayfarer's Bauble (MM2) 234
+
+[SPONTANZAUBER]
+1 Aphotic Wisps (SHM) 55
+1 Dark Ritual (5ED) 153
+1 Entomb (DMR) 82
+1 Offer Immortality (ONE) 102
+1 Sheoldred's Edict (ONE) 108
+1 Village Rites (STA) 35
+
+[HEXEREIEN]
+1 Beseech the Queen (V16) 1 *F*
+1 Buried Alive (ODY) 118
+1 Collective Brutality (INR) 101
+1 Demonic Counsel (DSK) 92
+1 Diabolic Intent (PLS) 42
+1 Diabolic Tutor (10E) 135
+1 Diresight (BLB) 91
+1 Duress (ONE) 92
+1 Feed the Swarm (TDC) 180
+1 Final Parting (DOM) 93
+1 Inquisition of Kozilek (ROE) 115
+1 Night's Whisper (DDM) 68
+1 Promise of Power (DVD) 54
+1 Reanimate (MKC) 137
+1 Sign in Blood (DSC) 156
+1 Syphon Mind (ONS) 175
+1 Toxic Deluge (CMM) 191
+1 Victimize (C14) 169
+
+[VERZAUBERUNGEN]
+1 Animate Dead (3ED) 93
+1 Phyrexian Arena (CN2) 144
+
+[LÄNDER]
+1 Bojuka Bog (EOC) 149
+1 Cabal Coffers (TOR) 139
+33 Swamp (SOS) 276
+
+[SIDEBOARD]
+1 Aetherflux Reservoir (KLD) 192
+1 Balthor the Defiled (JUD) 61
+1 Bubbling Muck (UDS) 54
+1 Cabal Ritual (TOR) 51
+1 Dark Petition (ORI) 90
+1 Dismember (MM2) 79
+1 Flare of Malice (MH3) 95
+1 Fleshwrither (FUT) 84
+1 Font of Agonies (RNA) 74
+1 Insatiable Avarice (OTJ) 91
+1 Jet Medallion (MH3) 292
+1 Kokusho, the Evening Star (CHK) 122
+1 Malakir Rebirth (ZNR) 111
+1 Nykthos, Shrine to Nyx (THS) 223
+1 Peer into the Abyss (M21) 117
+1 Vilis, Broker of Blood (M20) 122
+1 Wishclaw Talisman (ELD) 110
+
+[MAYBEBOARD]
+1 Demonic Tutor (CMM) 150

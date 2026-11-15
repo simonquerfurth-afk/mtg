@@ -1,0 +1,79 @@
+// COMMANDER
+1 Elas il-Kor, Sadistic Pilgrim (DMU) 297
+1 Lurrus of the Dream-Den (MUL) 51
+
+1 Accursed Marauder (MH3) 80
+1 Amalia Benavides Aguirre (LCI) 221
+1 Animate Dead (3ED) 93
+1 Arcane Signet (LCC) 299
+1 Archivist of Oghma (CLB) 553
+1 Ascend from Avernus (CLB) 554
+1 Austere Command (LCC) 126
+1 Bartolomé del Presidio (LCI) 224
+1 Bitterblossom (MOR) 58
+1 Blind Obedience (GTC) 6
+1 Blood Artist (J22) 117
+1 Bloodghast (LCC) 184
+1 Bloodline Recollector (FRA) 49
+1 Bojuka Bog (LCC) 320
+1 Carrion Feeder (SCG) 59
+1 Cartel Aristocrat (RVR) 170
+1 Cathar Commando (MID) 10
+1 Command Tower (M3C) 331
+1 Corpse Knight (MOC) 321
+1 Cruel Celebrant (LCC) 267
+1 Damn (LCC) 191
+1 Dark Confidant (RVR) 323
+1 Deadly Dispute (BLC) 181
+1 Deep Gnome Terramancer (CLB) 658
+1 Dreadhorde Invasion (CMM) 866
+1 Duty Beyond Death (SOA) 4
+1 Generous Gift (ONC) 70
+1 Giver of Runes (MH1) 13
+1 Godless Shrine (RNA) 248
+1 Isolated Chapel (MD1) 16
+1 Jadar, Ghoulcaller of Nephalia (SOC) 217
+1 Kami of False Hope (BOK) 10
+1 Knight of the White Orchid (MIC) 88
+1 Living Death (A25) 96
+1 Mother of Runes (SLD) 298
+1 Nether Traitor (TSR) 127
+1 No Rest for the Wicked (USG) 142
+1 Orzhov Basilica (LCC) 345
+1 Path to Exile (ONC) 84
+1 Phyrexian Tower (WC00) nl322
+15 Plains (SLD) 239
+1 Plumb the Forbidden (SOC) 224
+1 Priest of Fell Rites (MH2) 372
+1 Priest of Forgotten Gods (RVR) 90
+1 Reanimate (MKC) 137
+1 Reassembling Skeleton (TDC) 195
+1 Remorseful Cleric (M19) 33
+1 Revival // Revenge (RVR) 241
+1 Scapegoat (STH) 14
+1 Selfless Spirit (CLB) 706
+1 Shattered Sanctum (PSOS) 260p
+1 Skullclamp (PIP) 238
+1 Spirited Companion (MOC) 208
+13 Swamp (SLD) 241
+1 Swords to Plowshares (EMA) 32
+1 Tainted Field (LCC) 356
+1 Talisman of Hierarchy (LCC) 315
+1 The Meathook Massacre (INR) 486
+1 Vengeful Bloodwitch (FDN) 76
+1 Victimize (C14) 169
+1 Village Rites (LCC) 212
+1 Vindicate (BRC) 131
+1 Viscera Seer (LCC) 213
+1 Wrath of God (PTC) bl58sb
+1 Zulaport Cutthroat (CLB) 775
+
+// SIDEBOARD
+1 Angelic Renewal (UMA) 10
+1 Bitterbloom Bearer (ECL) 88
+1 Hidden Stockpile (2XM) 201
+1 Lotho, Corrupt Shirriff (HOC) 34
+1 Marionette Apprentice (MH3) 100
+1 Raise the Past (FDN) 22
+1 Rite of Oblivion (MID) 237
+1 Voice of Victory (TDM) 33

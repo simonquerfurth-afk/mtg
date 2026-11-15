@@ -1,0 +1,84 @@
+// COMMANDER
+1 Arixmethes, Slumbering Isle (C18) 38
+
+1 Aesi, Tyrant of Gyre Strait (CMR) 365 *F*
+1 Arcane Denial (ALL) 22b
+1 Bala Ged Recovery (ZNR) 180
+1 Barkchannel Pathway (KHM) 251
+1 Beast Within (SOC) 263
+1 Benthic Anomaly (M3C) 46
+1 Blighted Woodland (C21) 280
+1 Breaching Leviathan (C14) 12
+1 Brinelin, the Moon Kraken (CMR) 60
+1 Burgeoning (STH) 102
+1 Carpet of Flowers (USG) 240
+1 Charix, the Raging Isle (ZNR) 386 *F*
+1 Command Tower (AFC) 230
+1 Counterspell (MH2) 267
+1 Crop Rotation (ULG) 98
+1 Cultivate (STA) 51
+1 Dark Depths (DMR) 394
+1 Deep-Sea Kraken (TSP) 56
+1 Double Major (STX) 179
+1 Evolving Wilds (M13) 224
+1 Fabled Passage (ELD) 244
+4 Forest (MOM) 281
+3 Forest (TMT) 195
+1 Growth Spiral (RNA) 178
+1 Hullbreaker Horror (VOW) 63
+16 Island (REX) 22
+1 Kenessos, Priest of Thassa (J22) 13
+1 Khalni Heart Expedition (ZNC) 72
+1 Kiora's Follower (BNG) 150
+1 Kiora, Behemoth Beckoner (WAR) 232
+1 Kiora, Master of the Depths (BFZ) 213
+1 Kiora, Sovereign of the Deep (MAT) 85
+1 Kodama's Reach (CHK) 225
+1 Koma, Cosmos Serpent (PKHM) 221p
+1 Koma, World-Eater (FDN) 480
+1 Lorthos, the Tidemaker (ZEN) 53
+1 Merfolk Looter (EMA) 61
+1 Mikokoro, Center of the Sea (C21) 302
+1 Misty Rainforest (MH2) 477
+1 Mosswort Bridge (C20) 291
+1 Mystic Remora (TLE) 16
+1 Nadir Kraken (NCC) 228
+1 Negate (RIX) 44
+1 Nezahal, Primal Tide (RIX) 45
+1 Ominous Seas (IKO) 61
+1 Oracle of Mul Daya (JMP) 415
+1 Prime Speaker Zegana (GTC) 188
+1 Quandrix Command (STX) 217
+1 Quest for Ula's Temple (WWK) 35
+1 Rampant Growth (M12) 190
+1 Reality Shift (ECC) 68
+1 Reservoir Kraken (SNC) 413
+1 Return of the Wildspeaker (ELD) 172
+1 Rishkar's Expertise (LCC) 254
+1 Rite of Replication (C14) 122
+1 Scourge of Fleets (CMR) 403
+1 Serpent of Yawning Depths (THB) 291
+1 Sigiled Starfish (PLST) ORI-73
+1 Simic Growth Chamber (CMD) 288
+1 Simic Signet (DIS) 166
+1 Slinn Voda, the Rising Deep (DOM) 66
+1 Spawning Kraken (C21) 33
+1 Stormsurge Kraken (C14) 18
+1 Stormtide Leviathan (CMR) 407
+1 Sublime Epiphany (M21) 74
+1 Summon: Leviathan (FIN) 361
+1 Tatyova, Benthic Druid (CMM) 358
+1 Temple of Mystery (M20) 255
+1 Thespian's Stage (WHO) 323
+1 Thassa, God of the Sea (LCC) 176
+1 Thieving Skydiver (LCC) 177
+1 Tishana's Tidebinder (LCI) 81
+1 Trench Behemoth (CMR) 366
+1 Vineglimmer Snarl (STX) 274
+1 Wayfarer's Bauble (MM2) 234
+1 Whelming Wave (CMR) 409
+1 Xolatoyac, the Smiling Flood (LCC) 8
+1 Yavimaya Coast (C20) 322
+
+// SIDEBOARD
+1 Thrasios, Triton Hero (SPG) 16
