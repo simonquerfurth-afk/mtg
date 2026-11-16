@@ -34,7 +34,7 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 ## Deckstatus
 Ziel-Build = Hauptliste ohne Cuts plus Includes. Zugelassene Kartenzahl je Format: Commander immer 100, mit Companion 101 (Companion zählt extra); andere Formate laut Zielgröße der Liste in der App.
 In der Deckliste der App steht vor jedem Namen ein Statuspunkt:
-- 🔴 Rot: Der Ziel-Build hat nicht die zugelassene Kartenzahl – oder in der Hauptliste fehlen Karten, das Deck ist so nicht spielbar.
+- 🔴 Rot: Der Ziel-Build oder das aktuelle Deck hat nicht die zugelassene Kartenzahl (Commander mit weniger oder mehr als 100 Karten ist nicht legal spielbar) – oder in der Hauptliste fehlen Karten. Aktuelles Deck = Hauptliste + noch nicht entnommene Cuts + Includes, die als `#proxy`/`#original` schon im Deck sind.
 - 🟡 Gelb: Kartenzahl stimmt, nichts fehlt, das Deck ist spielbar – aber es sind Proxies drin oder Cuts sind noch nicht gegen Includes getauscht.
 - 🟢 Grün: Kartenzahl stimmt, keine Proxies, keine offenen Cuts oder Includes.
 
