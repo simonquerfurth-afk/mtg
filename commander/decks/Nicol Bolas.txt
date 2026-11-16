@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Nicol Bolas, the Ravager (M19) 218
 
+[DECK]
 1 An Offer You Can't Refuse (FDN) 160
 1 Angrath, the Flame-Chained (RIX) 152
 1 Arcane Signet (ONC) 125
@@ -94,7 +95,7 @@
 1 Xander's Lounge (SNC) 358
 1 Yawgmoth's Vile Offering (DOM) 114
 
-// SIDEBOARD
+[INCLUDES]
 1 Breach the Multiverse (MOM) 94
 1 Talisman of Creativity (MH1) 231
 1 Talisman of Indulgence (DSC) 254

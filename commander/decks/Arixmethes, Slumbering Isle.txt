@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Arixmethes, Slumbering Isle (C18) 38
 
+[DECK]
 1 Aesi, Tyrant of Gyre Strait (CMR) 365 *F*
 1 Arcane Denial (ALL) 22b
 1 Bala Ged Recovery (ZNR) 180
@@ -80,5 +81,5 @@
 1 Xolatoyac, the Smiling Flood (LCC) 8
 1 Yavimaya Coast (C20) 322
 
-// SIDEBOARD
+[INCLUDES]
 1 Thrasios, Triton Hero (SPG) 16

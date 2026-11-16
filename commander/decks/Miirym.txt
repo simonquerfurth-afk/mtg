@@ -76,7 +76,7 @@
 1 Sulfur Falls (DOM) 247
 1 Yavimaya Coast (C20) 322
 
-[SIDEBOARD]
+[INCLUDES]
 1 Astral Dragon (CLB) 664
 1 Atarka, World Render (TDC) 281
 1 Birds of Paradise (DMR) 151
@@ -103,7 +103,7 @@
 1 Up the Beanstalk (WOE) 195
 1 Wrathful Red Dragon (CLB) 207
 
-[MAYBEBOARD]
+[CUTS]
 1 Capricious Hellraiser (ONE) 125
 1 Conjurer's Closet (DRC) 126
 1 Dragonborn Champion (AFC) 45

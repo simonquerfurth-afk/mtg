@@ -1,9 +1,10 @@
 // STATUS: BUILD – unfertig, noch nicht gespielt
 // Idee: monogrünes Equipment-Deck mit Toski als Träger; falls es nicht funktioniert, Strategie aufheben und anpassen
 
-// COMMANDER
+[COMMANDER]
 1 Toski, Bearer of Secrets (KHM) 197
 
+[DECK]
 1 Avoid Fate (TSB) 73
 1 Basilisk Collar (FDN) 669
 1 Beast Within (ONC) 104
@@ -57,7 +58,7 @@
 1 Wild Growth (MKC) 195
 1 Zopandrel, Hunger Dominus (ONE) 315
 
-// SIDEBOARD
+[INCLUDES]
 1 Bala Ged Recovery (ZNR) 180
 1 Bear Umbra (NEC) 113
 1 Boseiju, Who Endures (NEO) 266

@@ -65,7 +65,7 @@
 1 Cabal Coffers (TOR) 139
 33 Swamp (SOS) 276
 
-[SIDEBOARD]
+[INCLUDES]
 1 Aetherflux Reservoir (KLD) 192
 1 Balthor the Defiled (JUD) 61
 1 Bubbling Muck (UDS) 54
@@ -84,5 +84,5 @@
 1 Vilis, Broker of Blood (M20) 122
 1 Wishclaw Talisman (ELD) 110
 
-[MAYBEBOARD]
+[CUTS]
 1 Demonic Tutor (CMM) 150

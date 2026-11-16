@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Iname, Death Aspect (CHK) 118
 
+[DECK]
 1 Akuta, Born of Ash (SOK) 61
 1 Beseech the Queen (V16) 1 *F*
 1 Black Market Connections (ACR) 87
@@ -72,6 +73,6 @@
 1 Will-o'-the-Wisp (9ED) 169
 1 Witch's Cottage (ELD) 249
 
-// SIDEBOARD
+[INCLUDES]
 1 Jet Medallion (MH3) 292
 1 Patriarch's Bidding (ONS) 161
