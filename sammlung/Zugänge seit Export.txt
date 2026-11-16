@@ -1,6 +1,6 @@
-// Zugänge seit dem letzten ManaBox-Export (ManaBox_Collection.csv vom 13.11.2026)
-// Gilt als Teil des Bestands, bis ein neuer Export im Ordner "Sammlung" liegt.
-// Format ist ManaBox-Textimport-kompatibel.
+// Zugänge seit dem letzten Sammlungsexport (ManaBox_Collection.csv vom 13.11.2026)
+// Gilt als Teil des Bestands; wird laufend fortgeführt.
+// Format: Anzahl Name (SET) Nummer
 
 // 14.11.2026 – Freispiel
 1 Goblin Bombardment (TMP)

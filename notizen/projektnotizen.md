@@ -3,18 +3,18 @@
 Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ältere und neuere Aussagen widersprechen, gilt die neuere.
 
 ## Sammlung & Organisation
-- Hauptquelle ist ManaBox. Als Sammlung sind nur der Binder „Simson“ und wenige Decks erfasst; die übrigen Decks existieren in ManaBox nur als Listen.
+- ManaBox wird nicht mehr verwendet (seit 16.11.2026); einzige Quelle ist dieses Repo. Im Sammlungsbestand sind nur der Binder „Simson“ und wenige Decks erfasst; die übrigen Decks existieren nur als Listen.
 - Der Sammlungsexport (ca. 2.900 Karten) ist der tatsächliche physische Bestand (ersetzt die frühere Angabe von ca. 6.000 Karten).
 - Wantlisten werden derzeit nicht verwaltet. Getrackt werden Sammlung, Decklisten, Cube und Ordnerliste.
 - Fast alle Karten einer Deckliste außerhalb des SIDEBOARD sind vorhanden, gesleevt und spielbereit.
-- ManaBox-Ordner „Pioneer“ = Küchentischdecks (eigene Session). Liste „proxy's“ = Druckliste für fehlende Proxies.
+- Früher in ManaBox: Ordner „Pioneer“ = Küchentischdecks (eigene Session), Liste „proxy's“ = Druckliste für fehlende Proxies – beide noch nicht im Repo.
 - Dandân ist bisher das einzige Nicht-Commander-Deck. Unfertige Commander-Decks werden getrennt von fertigen geführt.
 
 ## Allgemeine Deckbau-Vorlieben
 - Staples dürfen in mehreren Decks stehen. Einzigartige Karten oder gleicher Finisher/gleiche Strategie nicht mehrfach – gilt nur innerhalb einer Gruppe (Commander untereinander, 60-Karten-Decks untereinander). Zwischen Commander, 60-Karten-Decks und Cube spielen Doppelungen keine Rolle.
 - Zukauf für Binder-Decks ist ok; wichtig ist, teure oder ikonische Binder-Karten zu verwenden.
 - Zu viel Bibliothek-Durchsuchen nicht mehr gewünscht. Tutoren sind ok, nur nicht in den Einsteigerdecks.
-- Reiner Ramp muss in Runde 2 kommen können (2 Mana), außer in Ramp-Decks wie Arixmethes oder bei 2-Mana-Commandern. Keine reinen 3-Mana-Manasteine.
+- Gilt für alle Decks: Reiner Ramp muss in Runde 2 kommen können (2 Mana), außer in Ramp-Decks wie Arixmethes oder bei 2-Mana-Commandern. Keine reinen 3-Mana-Manasteine.
 - Ausnahme: 3-Mana-Artefakte mit eigenem starkem Effekt, die nebenbei Mana machen (z. B. Cursed Mirror – kommt erst als Kopie rein, Midnight Clock).
 - Sol Ring wurde in der Spielgruppe aus allen Decks entfernt (Ausnahme: starkes Deck oder außergewöhnliche Synergie) – nicht vorschlagen.
 - Universes Beyond eher nicht; Karten verschiedener Fremdwelten möglichst nicht im selben Deck mischen.
