@@ -12,7 +12,8 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 - `notizen/projektnotizen.md` – bisherige Entscheidungen und Deck-Konzepte
 
 ## Bestand & Listen
-- ManaBox wird nicht mehr verwendet. Einzige Quelle für Sammlung und Decks ist dieses Repo.
+- Hauptquelle für Decks, Builds, Cube und Sammlung ist die App **Simons Deckkasten** (https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C, Datenbank über `ArtifactData`, Collections `decks` und `collection`). Simon arbeitet in der App; Claude liest vor jeder Arbeit den aktuellen Stand aus der App.
+- ManaBox wird nicht mehr verwendet. Die Dateien im Repo sind nur Sicherungen der App.
 - Die jeweils neueste vollständig übermittelte Sammlungs-/Ordnerliste gilt als aktueller Bestand und ersetzt alle früheren Versionen.
 - Der Sammlungsexport ist der physische Bestand (nur Originale). Decks, die nur als Listen existieren, sind Planungslisten.
 - SIDEBOARD = fest geplante Includes; sie gelten im Ziel-Build bereits als gesetzt und sind für andere Decks nicht mehr frei verfügbar.
@@ -23,10 +24,7 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 - Proxies sind für unverhältnismäßig teure Einzelkarten okay.
 
 ## Änderungen
-- Beschlossene Deckänderungen aktualisiert Claude direkt in der jeweiligen Textdatei hier im Repo (bisheriges Listenformat beibehalten: `Anzahl Name (SET) Nummer`) und committet sie mit einer kurzen Beschreibung der Änderung.
-- Neue Karten trägt Claude in `sammlung/Zugänge seit Export.txt` ein.
-- Änderungen gehen direkt auf `main` (keine Entwurfs-Branches, keine Pull Requests), damit Simon sie sofort sieht.
-- Simon bearbeitet Dateien auch selbst. Vor jeder Arbeit holt Claude den neuesten Stand von `main`; Simons Änderungen haben Vorrang.
+- Beschlossene Deckänderungen trägt Claude direkt in der App ein (Dokument vorher lesen, mit `if_version` schreiben). Danach die Sicherung im Repo aktualisieren und mit kurzer Beschreibung direkt auf `main` committen.
 
 ## Deckbau
 - Ungewöhnliche, interaktive Konzepte mit relevanten Entscheidungen bevorzugen, keine monotonen Strategien.
