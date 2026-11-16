@@ -28,6 +28,7 @@
 1 Sai, Master Thopterist (M19) 69
 1 Scrap Trawler (AER) 175
 1 Solemn Simulacrum (ONC) 141
+1 Steel Hellkite (BRC) 163
 1 Thopter Assembly (PMBS) 140★ *F*
 1 Thought Monitor (MKC) 121
 1 Urza, Lord High Artificer (DMR) 296
@@ -110,4 +111,3 @@
 1 Esoteric Duplicator (BIG) 5
 1 Karn, Legacy Reforged (MAT) 99
 1 Shivan Reef (SOC) 404
-1 Steel Hellkite (BRC) 163
