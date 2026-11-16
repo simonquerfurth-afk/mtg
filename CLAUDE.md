@@ -25,6 +25,8 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 ## Änderungen
 - Beschlossene Deckänderungen aktualisiert Claude direkt in der jeweiligen Textdatei hier im Repo (bisheriges Listenformat beibehalten: `Anzahl Name (SET) Nummer`) und committet sie mit einer kurzen Beschreibung der Änderung.
 - Neue Karten trägt Claude in `sammlung/Zugänge seit Export.txt` ein.
+- Änderungen gehen direkt auf `main` (keine Entwurfs-Branches, keine Pull Requests), damit Simon sie sofort sieht.
+- Simon bearbeitet Dateien auch selbst. Vor jeder Arbeit holt Claude den neuesten Stand von `main`; Simons Änderungen haben Vorrang.
 
 ## Deckbau
 - Ungewöhnliche, interaktive Konzepte mit relevanten Entscheidungen bevorzugen, keine monotonen Strategien.
