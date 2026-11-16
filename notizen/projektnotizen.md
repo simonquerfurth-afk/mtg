@@ -14,7 +14,8 @@ Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ält
 - Staples dürfen in mehreren Decks stehen. Einzigartige Karten oder gleicher Finisher/gleiche Strategie nicht mehrfach – gilt nur innerhalb einer Gruppe (Commander untereinander, 60-Karten-Decks untereinander). Zwischen Commander, 60-Karten-Decks und Cube spielen Doppelungen keine Rolle.
 - Zukauf für Binder-Decks ist ok; wichtig ist, teure oder ikonische Binder-Karten zu verwenden.
 - Zu viel Bibliothek-Durchsuchen nicht mehr gewünscht. Tutoren sind ok, nur nicht in den Einsteigerdecks.
-- Keine 3-Mana-Manasteine; Ramp möglichst nur für 2 Mana, außer in Ramp-Decks wie Arixmethes.
+- Reiner Ramp muss in Runde 2 kommen können (2 Mana), außer in Ramp-Decks wie Arixmethes oder bei 2-Mana-Commandern. Keine reinen 3-Mana-Manasteine.
+- Ausnahme: 3-Mana-Artefakte mit eigenem starkem Effekt, die nebenbei Mana machen (z. B. Cursed Mirror – kommt erst als Kopie rein, Midnight Clock).
 - Sol Ring wurde in der Spielgruppe aus allen Decks entfernt (Ausnahme: starkes Deck oder außergewöhnliche Synergie) – nicht vorschlagen.
 - Universes Beyond eher nicht; Karten verschiedener Fremdwelten möglichst nicht im selben Deck mischen.
 - Krark-Clan Ironworks ist nicht grundsätzlich ausgeschlossen (frühere Aussage galt nur für einen Einzelfall).
@@ -24,7 +25,8 @@ Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ält
 ## Commander – fertige Decks
 - **Arixmethes** – Meeresbewohner, eines der wichtigsten Themendecks, Thema vor Effizienz.
 - **Kibo** – Dschungelbuch-Themendeck.
-- **Kwain** – Group-Hug-/Carddraw-Fassade als „Zaubertrick“: lange harmlos wirken, dann überraschend gewinnen. Combos erlaubt, wenn sie zum Konzept passen (z. B. Bibliothek plötzlich leeren, Approach of the Second Sun).
+- **Breya** – Artefakte, 4 Farben. Check 16.11.2026: Ramp und Card Advantage reichlich, Removal ist die Schwachstelle (kein Sweeper). Steel Hellkite als 100. Karte (Removal + Finisher). Karn, Scion of Urza verworfen (zu langsam, löst kein Problem). Cursed Mirror bleibt.
+- **Kwain** – Group-Hug-/Carddraw-Fassade als „Zaubertrick“: lange harmlos wirken, dann überraschend gewinnen. Combos erlaubt, wenn sie zum Konzept passen (z. B. Bibliothek plötzlich leeren, Approach of the Second Sun). Geplant: Theft of Dreams raus, Gleaming Splendor und Bilbo's Gambit rein (reaktiver Schutz des Sieg-Zugs) – ergibt genau 100, kein weiterer Cut nötig.
 - **The Mycotyrant** – Golgari mit Friedhof, Opfermechaniken und Landsynergien. Manabond geprüft; Land Destruction nur situativ.
 
 ## Commander – Builds (unfertig)

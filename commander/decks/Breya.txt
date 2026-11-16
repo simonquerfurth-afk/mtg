@@ -110,3 +110,4 @@
 1 Esoteric Duplicator (BIG) 5
 1 Karn, Legacy Reforged (MAT) 99
 1 Shivan Reef (SOC) 404
+1 Steel Hellkite (C14) 273
