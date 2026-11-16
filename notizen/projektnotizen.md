@@ -5,9 +5,10 @@ Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ält
 ## Sammlung & Organisation
 - Hauptquelle ist ManaBox. Als Sammlung sind nur der Binder „Simson“ und wenige Decks erfasst; die übrigen Decks existieren in ManaBox nur als Listen.
 - Der Sammlungsexport (ca. 2.900 Karten) ist der tatsächliche physische Bestand (ersetzt die frühere Angabe von ca. 6.000 Karten).
-- Binder (ab 16.11.2026): Bestand minus alle in Decks/Builds geplanten Karten (Hauptliste + SIDEBOARD). Gilt immer, wenn von „Binder-Karten“ die Rede ist.
+- Binder (ab 16.11.2026): Bestand minus alle in Decks/Builds und im Cube belegten Karten (Hauptliste + Includes; Cuts zählen zum Binder). Gilt immer, wenn von „Binder-Karten“ die Rede ist.
+- Cuts aus anderen Decks sind für neue Includes frei verfügbar, auch wenn sie noch physisch im Deck stecken.
 - Wantlisten werden derzeit nicht verwaltet. Getrackt werden Sammlung, Decklisten, Cube und Ordnerliste.
-- Fast alle Karten einer Deckliste außerhalb des SIDEBOARD sind vorhanden, gesleevt und spielbereit.
+- Fast alle Karten einer Deckliste außerhalb der Includes sind vorhanden, gesleevt und spielbereit.
 - ManaBox-Ordner „Pioneer“ = Küchentischdecks (eigene Session). Liste „proxy's“ = Druckliste für fehlende Proxies.
 - Dandân ist bisher das einzige Nicht-Commander-Deck. Unfertige Commander-Decks werden getrennt von fertigen geführt.
 
