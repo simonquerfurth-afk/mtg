@@ -71,7 +71,7 @@
 [STANDARDLAND]
 32 Island (DDO) 61
 
-[SIDEBOARD]
+[INCLUDES]
 1 Consider (TDC) 148
 1 Gitaxian Probe (NPH) 35
 1 Gravitational Shift (ROE) 69

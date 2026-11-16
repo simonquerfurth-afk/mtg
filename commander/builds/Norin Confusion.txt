@@ -49,7 +49,7 @@
 [LÄNDER]
 1 Myriad Landscape (ONC) 159
 
-[SIDEBOARD]
+[INCLUDES]
 1 Abrade (INR) 139
 1 Bazaar Trader (WWK) 72
 1 Beetleback Chief (TDC) 205

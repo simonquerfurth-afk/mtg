@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Atraxa, Grand Unifier (ONE) 196
 
+[DECK]
 1 Aether Channeler (DMU) 42
 1 Agent of Treachery (M20) 43
 1 Aminatou, the Fateshifter (2X2) 169
@@ -75,7 +76,7 @@
 1 Yarok, the Desecrated (M20) 220
 1 Yorion, Sky Nomad (MB2) 94
 
-// SIDEBOARD
+[INCLUDES]
 1 Flickering Hound (FRA)
 1 Aura Shards (INV) 233
 1 Delighted Halfling (LTR) 158
@@ -92,7 +93,7 @@
 1 Windswept Heath (MH3) 235
 1 Wooded Foothills (MH3) 236
 
-// MAYBEBOARD
+[CUTS]
 1 Kykar, Zephyr Awakener (FDN) 348
 1 Abuelo, Ancestral Echo (LCI) 297 *F*
 1 Against All Odds (ONE) 1

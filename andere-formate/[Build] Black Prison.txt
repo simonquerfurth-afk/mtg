@@ -1,6 +1,7 @@
 // STATUS: BUILD – unfertig, noch nicht gespielt
 // Idee: coole ungenutzte Karten aus dem Ordner verwenden (60 Karten)
 
+[DECK]
 2 Bottomless Pit (STH) 51
 2 Burglar Rat (FDN) 170
 1 Dark Ritual (A25) 82

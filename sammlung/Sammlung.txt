@@ -1,0 +1,2263 @@
+// Sammlung = physischer Bestand (nur Originale), Backup aus dem Deckkasten
+
+[Disa Precon (Collector)]
+1 Accursed Marauder (MH3) 512 *F*
+1 Altar of the Goyf (M3C) 282 *F*
+1 Anger (M3C) 208 *F*
+1 Arcane Signet (M3C) 283 *F*
+1 Archon of Cruelty (M3C) 197 *F*
+1 Barrowgoyf (M3C) 50 *F*
+1 Bituminous Blast (M3C) 255 *F*
+1 Bloodbraid Challenger (M3C) 70 *F*
+1 Bloodbraid Elf (M3C) 256 *F*
+1 Brawn (M3C) 224 *F*
+1 Broodmate Tyrant (M3C) 71 *F*
+1 Burnished Hart (M3C) 284 *F*
+1 Canyon Slough (M3C) 325 *F*
+1 Chandra's Ignition (M3C) 209 *F*
+1 Cinder Glade (M3C) 329 *F*
+1 Command Tower (M3C) 331 *F*
+1 Coram, the Undertaker (M3C) 138 *F*
+1 Dakmor Salvage (M3C) 333 *F*
+1 Deadbridge Chant (M3C) 258 *F*
+1 Deathreap Ritual (M3C) 259 *F*
+1 Demolition Field (M3C) 335 *F*
+1 Disa the Restless (M3C) 12 *F*
+1 Eternal Witness (M3C) 227 *F*
+1 Evolving Wilds (M3C) 340 *F*
+1 Exotic Orchard (M3C) 341 *F*
+1 Exterminator Magmarch (M3C) 72 *F*
+1 Faithless Looting (M3C) 211 *F*
+1 Final Act (M3C) 52 *F*
+1 Find // Finality (M3C) 261 *F*
+3 Forest (MH3) 505 *F*
+2 Forest (MH3) 506 *F*
+1 Forgotten Cave (M3C) 343 *F*
+1 Garruk, Apex Predator (M3C) 262 *F*
+1 Gluttonous Hellkite (M3C) 73 *F*
+1 Grapple with the Past (M3C) 230 *F*
+1 Graveshifter (M3C) 198 *F*
+1 Grisly Salvage (M3C) 263 *F*
+1 Grist, the Hunger Tide (M3C) 264 *F*
+1 Ignoble Hierarch (M3C) 234 *F*
+1 Infested Thrinax (M3C) 74 *F*
+1 Izoni, Thousand-Eyed (M3C) 267 *F*
+1 Junji, the Midnight Sky (M3C) 199 *F*
+1 Kessig Wolf Run (M3C) 352 *F*
+1 Kolaghan's Command (M3C) 268 *F*
+1 Lhurgoyf (M3C) 235 *F*
+1 Lightning Greaves (M3C) 298 *F*
+1 Liliana, Death's Majesty (M3C) 200 *F*
+1 Maelstrom Pulse (M3C) 269 *F*
+1 Maskwood Nexus (M3C) 299 *F*
+1 Mortivore (M3C) 201 *F*
+1 Mossfire Valley (M3C) 357 *F*
+2 Mountain (MH3) 503 *F*
+1 Mountain (MH3) 504 *F*
+1 Myriad Landscape (M3C) 358 *F*
+1 Necrogoyf (M3C) 202 *F*
+1 Path of Ancestry (M3C) 363 *F*
+1 Polygoyf (M3C) 65 *F*
+1 Pyrogoyf (M3C) 59 *F*
+1 Raging Ravine (M3C) 367 *F*
+1 Rampant Growth (M3C) 240 *F*
+1 Riveteers Charm (M3C) 271 *F*
+1 Riveteers Overlook (M3C) 369 *F*
+1 Sakura-Tribe Elder (M3C) 243 *F*
+1 Savage Lands (M3C) 371 *F*
+1 Sawhorn Nemesis (M3C) 60 *F*
+1 Selvala, Heart of the Wilds (M3C) 246 *F*
+1 Shadowblood Ridge (M3C) 373 *F*
+1 Sheltered Thicket (M3C) 374 *F*
+1 Siege-Gang Lieutenant (M3C) 61 *F*
+1 Smoldering Marsh (M3C) 379 *F*
+1 Sol Ring (M3C) 305 *F*
+1 Stitcher's Supplier (M3C) 204 *F*
+2 Swamp (MH3) 501 *F*
+2 Swamp (MH3) 502 *F*
+1 Syphon Mind (M3C) 206 *F*
+1 Syr Konrad, the Grim (M3C) 207 *F*
+1 Tainted Peak (M3C) 382 *F*
+1 Tainted Wood (M3C) 383 *F*
+1 Talisman of Impulse (M3C) 311 *F*
+1 Talisman of Indulgence (M3C) 312 *F*
+1 Talisman of Resilience (M3C) 314 *F*
+1 Tarmogoyf Nest (M3C) 68 *F*
+1 Temple of Abandon (M3C) 385 *F*
+1 Temple of Malady (M3C) 388 *F*
+1 Temple of Malice (M3C) 389 *F*
+1 Tempt with Mayhem (M3C) 62 *F*
+1 Terminate (M3C) 274 *F*
+1 Terramorphic Expanse (M3C) 394 *F*
+1 The Reaver Cleaver (M3C) 217 *F*
+1 Tranquil Thicket (M3C) 398 *F*
+1 Twisted Landscape (MH3) 521 *F*
+1 Viridescent Bog (M3C) 406 *F*
+1 Yavimaya Elder (M3C) 254 *F*
+1 Ziatora, the Incinerator (M3C) 279 *F*
+
+[Ms. Bumbleflower Precon]
+1 Adarkar Wastes (BLC) 291
+1 An Offer You Can't Refuse (BLC) 170
+1 Arcane Signet (BLC) 127
+1 Baird, Steward of Argive (BLC) 135
+1 Bloodroot Apothecary (BLC) 27
+1 Body of Knowledge (BLC) 163
+1 Broken Wings (BLC) 208
+1 Brushland (BLC) 295
+1 Canopy Vista (BLC) 296
+1 Chasm Skulker (BLC) 164
+1 Coiling Oracle (BLC) 250
+1 Command Tower (BLC) 130
+1 Communal Brewing (BLC) 29
+1 Coveted Jewel (BLC) 268
+1 Cultivate (BLC) 212
+1 Evolving Wilds (BLC) 302
+1 Exotic Orchard (BLC) 131
+1 Faeburrow Elder (BLC) 252
+1 Farseek (BLC) 119
+1 Fellwar Stone (BLC) 269
+1 Fisher's Talent (BLC) 36
+1 Flooded Grove (BLC) 304
+2 Forest (BLB) 377
+2 Forest (BLB) 378
+1 Forgotten Ancient (BLC) 217
+1 Generous Gift (BLC) 106
+1 Ghirapur Orrery (BLC) 270
+1 Glacial Fortress (BLC) 307
+1 Hinterland Harbor (BLC) 312
+1 Hoofprints of the Stag (BLC) 140
+1 Illusionist's Gambit (BLC) 166
+1 Intellectual Offering (BLC) 168
+2 Island (BLB) 371
+2 Island (BLB) 372
+1 Jolly Gerbils (BLB) 19
+1 Jolrael, Mwonvuli Recluse (BLC) 225
+1 Kalonian Hydra (BLC) 226
+1 Long River's Pull (BLB) 58
+1 Loran of the Third Path (BLC) 143
+1 Managorger Hydra (BLC) 230
+1 Mangara, the Diplomat (BLC) 145
+1 Martial Impetus (BLC) 108
+1 Mind Stone (BLC) 280
+1 Mr. Foxglove (BLC) 6 *F*
+1 Ms. Bumbleflower (BLC) 3 *F*
+1 Octomancer (BLC) 37
+1 Overflowing Basin (DRC) 165
+1 Peerless Recycling (BLB) 188
+1 Perch Protection (BLC) 11
+1 Perplexing Test (BLC) 171
+2 Plains (BLB) 369
+2 Plains (BLB) 370
+1 Prairie Stream (BLC) 323
+1 Promise of Loyalty (BLC) 148
+1 Psychosis Crawler (BLC) 282
+1 Razorverge Thicket (BLC) 325
+1 Realm-Cloaked Giant // Cast Off (BLC) 149
+1 Reliquary Tower (BLC) 132
+1 Riot Control (BLC) 151
+1 Rishkar, Peema Renegade (BLC) 235
+1 Rites of Flourishing (BLC) 122
+1 Seachrome Coast (BLC) 328
+1 Seaside Citadel (BLC) 329
+1 Secret Rendezvous (BLC) 152
+1 Selvala, Explorer Returned (BLC) 259
+1 Simic Ascendancy (BLC) 260
+1 Skycloud Expanse (BLC) 332
+1 Sol Ring (BLC) 129
+1 Sphinx of Enlightenment (BLC) 175
+1 Spore Frog (BLC) 238
+1 Steelburr Champion (BLC) 12
+1 Sungrass Prairie (BLC) 334
+1 Sunpetal Grove (BLC) 335
+1 Sunscorch Regent (BLC) 158
+1 Swiftfoot Boots (BLC) 286
+1 Swords to Plowshares (BLC) 109
+1 Tamiyo, Field Researcher (BLC) 100 *F*
+1 Temple of Enlightenment (BLC) 339
+1 Temple of Mystery (BLC) 342
+1 Temple of Plenty (BLC) 343
+1 Tempt with Bunnies (BLC) 13
+1 Tempt with Discovery (BLC) 124
+1 Tenuous Truce (BLC) 159
+1 Terramorphic Expanse (BLC) 345
+1 Thought Vessel (BLC) 289
+1 Thriving Grove (BLC) 347
+1 Thriving Heath (BLC) 348
+1 Thriving Isle (BLC) 349
+1 Triskaidekaphile (BLC) 178
+1 Twenty-Toed Toad (BLC) 16
+1 Wear Down (BLB) 203
+1 Wizard Class (BLC) 112
+1 Yavimaya Coast (BLC) 355
+
+[Simson]
+1 Aboroth (WTH) 117
+1 Abrade (CMR) 410
+2 Abrade (INR) 139
+1 Abuelo, Ancestral Echo (LCI) 297 *F*
+1 Academy Ruins (DRC) 58
+2 Accursed Marauder (MH3) 80
+2 Acidic Slime (C15) 173
+1 Acquire (5DN) 21
+1 Adarkar Wastes (9ED) 317
+1 Adarkar Wastes (EOC) 147
+1 Adorned Pouncer (HOU) 2
+1 Aegis of the Gods (JOU) 1
+1 Aesi, Tyrant of Gyre Strait (CMR) 365 *F*
+2 Aether Channeler (BLC) 160
+1 Aether Channeler (DMU) 42 *F*
+1 Aether Snap (DST) 37
+1 Aether Vial (DST) 91
+1 Aetherize (SCD) 42
+1 Aftermath Analyst (MKM) 148 *F*
+1 Aftershock (J22) 129
+1 Against All Odds (ONE) 1
+1 Agate Instigator (BLC) 21
+1 Aggressive Mammoth (M20) 337
+1 Akroma's Vengeance (ONS) 2
+1 Akuta, Born of Ash (SOK) 61
+1 Alchemist's Greeting (EMN) 116
+1 Alhammarret's Archive (ORI) 221
+1 Alibou, Ancient Witness (C21) 7 *F*
+3 All That Glitters (ELD) 2
+1 All That Glitters (PIP) 155
+1 Alms Collector (CMM) 10 *F*
+1 Alms Collector (CMM) 10
+1 Alseid of Life's Bounty (THB) 1
+1 Amalia Benavides Aguirre (LCI) 221 *F*
+1 Amalia Benavides Aguirre (LCI) 221
+1 Aminatou, the Fateshifter (PLST) 2X2-169
+1 An Offer You Can't Refuse (FDN) 160
+1 Ancient Copper Dragon (FCA) 12
+1 Ancient Den (C21) 276
+2 Ancient Den (PLST) MRD-278
+1 Ancient Ooze (SCG) 112
+1 Ancient Silver Dragon (CLB) 366
+2 Angel of Sanctions (DRC) 62
+3 Angel of Vitality (FDN) 706 *F*
+1 Angelic Accord (M14) 3
+3 Angelic Ascension (M21) 3
+1 Anger (AFC) 113
+1 Angrath, the Flame-Chained (RIX) 152
+2 Animate Dead (3ED) 93
+1 Another Round (OTJ) 1
+1 Anzrag's Rampage (PMKM) 111p
+1 Aphotic Wisps (SHM) 55
+1 Apocalypse (TMP) 162
+1 Approach of the Second Sun (AKH) 4
+1 Arabella, Abandoned Doll (DSK) 208 *F*
+1 Arcane Denial (ALL) 22b
+1 Arcane Denial (C16) 83
+1 Arcane Denial (DRC) 70
+1 Arcane Sanctum (40K) 264
+1 Arcane Sanctum (C18) 232
+1 Arcane Sanctum (NCC) 385
+1 Arcane Signet (KHC) 96
+14 Arcane Signet (LCC) 299
+2 Arcane Signet (ONC) 125
+1 Archaeomancer's Map (FIC) 230
+3 Archetype of Imagination (BNG) 32
+1 Archetype of Imagination (C18) 81
+1 Archfiend of the Dross (ONE) 82
+1 Archive Dragon (WOE) 41
+1 Argentum Armor (PLST) AFC-198
+1 Argivian Find (WTH) 6
+1 Arixmethes, Slumbering Isle (C18) 38
+2 Armadillo Cloak (ARC) 78
+1 Arrest (RTR) 3 *F*
+1 Artifact Mutation (INV) 231
+1 Ascend from Avernus (CLB) 554
+1 Ash Barrens (CLB) 880
+1 Ash Barrens (CMM) 419 *F*
+1 Ashiok, Dream Render (WAR) 228
+1 Ashiok, Nightmare Muse (THB) 208
+1 Ashnod's Altar (CHR) 92
+1 Asmodeus the Archfiend (AFR) 373
+1 Athreos, Shroud-Veiled (THB) 269 *F*
+1 Atraxa, Grand Unifier (ONE) 196
+1 Attended Knight (M13) 5
+1 Attrition (CMD) 72
+1 Attrition (UDS) 52
+4 Austere Command (LCC) 126
+1 Avoid Fate (TSB) 73
+1 Awakening Zone (2XM) 153
+1 Awakening Zone (ROE) 176
+1 Azorius Chancery (CMD) 265
+1 Azorius Chancery (DIS) 170
+1 Azorius Chancery (VOC) 171
+2 Azorius Signet (C18) 196
+1 Azorius Signet (DIS) 159
+1 Azorius Signet (KHC) 97
+1 Azorius Signet (RVR) 250
+1 Azorius Signet (VOC) 161
+3 Back to Basics (USG) 62
+2 Bala Ged Recovery // Bala Ged Sanctuary (ZNR) 180
+1 Balan, Wandering Knight (C17) 2
+1 Balan, Wandering Knight (CMM) 16
+1 Baleful Strix (EMA) 196
+1 Baleful Strix (FIC) 318
+1 Baleful Strix (OTC) 215
+1 Baleful Strix (PCA) 82
+1 Banishing Light (JOU) 5
+2 Banishing Light (KHC) 19
+1 Banishment (CLB) 8
+1 Banshee of the Dread Choir (C15) 16
+1 Barbary Apes (LEG) 176
+1 Barkchannel Pathway // Tidechannel Pathway (KHM) 251
+1 Barren Moor (MH1) 236
+2 Barrin, Tolarian Archmage (M21) 45
+1 Bartolomé del Presidio (LCI) 224
+1 Basalt Monolith (LTC) 274
+1 Basilisk Collar (FDN) 669
+1 Bastion of Remembrance (IKO) 73
+1 Battle of Frost and Fire (KHM) 204
+1 Battlemage's Bracers (C21) 48
+1 Beast Within (BLC) 206
+1 Beast Within (CMR) 423
+1 Beast Within (ONC) 104
+2 Beast Within (WHO) 228
+1 Beastmaster Ascension (C14) 186
+1 Bedlam (USG) 175
+1 Beledros Witherbloom (STX) 163
+1 Benthic Anomaly (M3C) 46
+2 Beseech the Queen (V16) 1 *F*
+1 Bestial Fury (ALL) 67b
+1 Bident of Thassa (BRC) 80
+1 Bident of Thassa (LCC) 146
+2 Big Score (SNC) 102
+1 Bind (INV) 182
+1 Binding the Old Gods (KHM) 206
+1 Birds of Paradise (4ED) 234
+1 Birds of Paradise (DMR) 151
+1 Birds of Paradise (M12) 165
+2 Bishop of Wings (M20) 8
+2 Bitterblossom (MOR) 58
+1 Black Market (C17) 98
+1 Black Market (JMP) 204
+1 Black Sun's Twilight (ONE) 84
+1 Blackblade Reforged (DMC) 178
+1 Blackblade Reforged (ZNC) 107
+4 Blade of the Bloodchief (C17) 204
+3 Blasphemous Act (LCC) 216
+1 Blatant Thievery (ONS) 71
+3 Blazing Rootwalla (MH2) 404
+1 Blighted Agent (NPH) 29
+1 Blighted Woodland (C21) 280
+1 Blighted Woodland (MIC) 166
+1 Blind Obedience (GTC) 6
+1 Blinkmoth Nexus (EOS) 3
+2 Blinkmoth Urn (C18) 197
+1 Blinkmoth Urn (MRD) 145
+1 Bloated Contaminator (ONE) 159
+3 Blood Artist (C17) 99
+1 Blood Artist (J22) 117
+1 Blood Artist (JMP) 206
+1 Blood Artist (VOC) 119
+1 Blood Crypt (DIS) 171
+1 Blood Crypt (RTR) 238
+1 Blood Pet (6ED) 115
+1 Blood Pet (TMP) 109
+1 Bloodfeather Phoenix (MOM) 132
+1 Bloodfire Colossus (APC) 55
+1 Bloodforged Battle-Axe (MOC) 349
+1 Bloodghast (LCC) 184
+1 Bloodghast (ZEN) 83
+1 Bloodline Pretender (KHM) 235
+1 Bloodstained Mire (KTK) 230
+1 Bloodtracker (VOC) 122
+2 Body Snatcher (UDS) 53
+1 Body of Knowledge (CMR) 59
+1 Bogardan Hellkite (TSP) 147
+1 Bojuka Bog (EOC) 149
+5 Bojuka Bog (LCC) 320
+1 Bolas's Citadel (PLG21) 3 *F*
+1 Bolt Bend (FDN) 619
+1 Bonders' Enclave (IKO) 245
+1 Bonecrusher Giant // Stomp (ELD) 115
+1 Bonecrusher Giant // Stomp (PLST) ELD-115
+1 Bonehoard (C14) 229
+1 Bonehoard Dracosaur (LCI) 134
+1 Bonesplitter (MRD) 146
+1 Bontu the Glorified (AKH) 82
+1 Boon-Bringer Valkyrie (MOM) 9
+1 Boros Garrison (IMA) 233
+1 Boros Garrison (ONC) 146
+1 Boros Signet (RVR) 251
+3 Bottomless Pit (STH) 51
+1 Brago, King Eternal (EMA) 198
+1 Braids, Arisen Nightmare (EOC) 82
+1 Braids, Cabal Minion (MH2) 273
+1 Brainstorm (2XM) 44
+1 Brainstorm (5ED) 76
+1 Brainstorm (C21) 115
+1 Brainstorm (CMD) 40
+2 Brainstorm (ICE) 61
+1 Branching Evolution (JMP) 29
+1 Branching Evolution (PIP) 195
+1 Brand (USG) 176
+1 Brass Squire (CMR) 460
+1 Brave the Elements (ZEN) 4
+1 Brawn (JUD) 107
+1 Breaching Leviathan (C14) 12
+1 Breaking Point (DDK) 67
+1 Breaking Point (JUD) 81
+1 Breya, Etherium Shaper (MH3) 289
+1 Brilliant Restoration (NEO) 7 *F*
+3 Brineborn Cutthroat (M20) 50
+1 Brinelin, the Moon Kraken (CMR) 60
+1 Broken Bond (DOM) 157
+1 Bronze Guardian (BRC) 70
+1 Broodstar (HOP) 8
+1 Brotherhood's End (PBRO) 128p
+1 Browbeat (JUD) 82
+1 Bubbling Muck (UDS) 54
+1 Bucknard's Everfull Purse (AFC) 57
+1 Budoka Gardener // Dokai, Weaver of Life (C18) 134
+2 Burgeoning (STH) 102
+2 Buried Alive (ODY) 118
+1 Buried Ruin (BRC) 177
+1 Buried Ruin (C18) 239
+1 Buried Ruin (EOC) 150
+2 Buried Ruin (JMP) 491
+1 Burn at the Stake (AVR) 130
+1 Burning Sands (ODY) 180
+1 Burnished Hart (CMM) 373
+1 Butcher of Malakir (LCC) 187
+1 Butcher of Malakir (WWK) 53
+3 Cabal Coffers (TOR) 139
+1 Cabal Stronghold (DOM) 238
+1 Call to the Grave (SCG) 58
+1 Callaphe, Beloved of the Sea (THB) 45
+1 Can't Stay Away (MID) 213 *F*
+1 Cankerbloom (ONE) 294
+1 Canopy Vista (ONC) 148
+1 Capricious Hellraiser (ONE) 125
+1 Captain Lannery Storm (OTC) 158
+1 Captivating Crew (LCC) 219
+1 Carnelian Orb of Dragonkind (CLB) 166
+1 Carpet of Flowers (USG) 240
+1 Carrier Thrall (BFZ) 106
+4 Carrion Feeder (EMA) 84
+1 Carrion Feeder (SCG) 59
+1 Cartel Aristocrat (2X2) 191 *F*
+2 Cathar Commando (MID) 10
+2 Cavalry Drillmaster (M19) 8
+1 Cave-In (MMQ) 180
+1 Cavern-Hoard Dragon (LTC) 31
+2 Caves of Koilos (FRC) 66
+2 Cemetery Reaper (SCD) 70
+1 Cemetery Recruitment (EMN) 83
+1 Cemetery Tampering (SNC) 418
+1 Cephalopod Sentry (ONE) 198
+1 Chain Reaction (WWK) 74
+1 Chainer, Dementia Master (CMM) 144
+1 Chance Encounter (ODY) 182
+1 Chancellor of the Forge (NPH) 81
+1 Chandra, Torch of Defiance (Q06) 6
+1 Changeling Outcast (MH1) 82
+1 Changeling Outcast (ZNC) 40
+1 Channel the Suns (5DN) 84 *F*
+1 Chaos Warp (2X2) 105
+1 Chaos Warp (C16) 122
+1 Chaos Warp (C17) 131
+1 Chaos Warp (LCC) 221
+1 Chaos Warp (NEC) 104
+1 Charforger (ONE) 199
+1 Charix, the Raging Isle (ZNR) 386 *F*
+1 Charming Prince (ELD) 8
+1 Chart a Course (BLC) 110
+1 Chart a Course (FDN) 586
+1 Chart a Course (JMP) 142
+1 Chasm Skulker (MOC) 218
+1 Chatterfang, Squirrel General (MH2) 410 *F*
+1 Chatterstorm (MH2) 152
+2 Chief of the Foundry (KLD) 200
+1 Chief of the Foundry (ORI) 225
+1 Choked Estuary (WOC) 155
+1 Chromatic Star (BRR) 11
+1 Chrome Mox (MRD) 152
+1 Cinder Glade (PIP) 257
+1 Cinder Glade (SCD) 295
+3 Cinder Pyromancer (EVE) 50
+1 Citanul Hierophants (USG) 244
+1 City of Brass (8ED) 322
+1 Cleansing Meditation (TOR) 3
+1 Clifftop Retreat (TDC) 351
+1 Clock of Omens (5DN) 110
+1 Clone (3ED) 51
+1 Clone (M14) 47
+1 Cloud Key (TSR) 265
+1 Cloudshift (AVR) 12
+1 Coastal Piracy (ACR) 84
+1 Coiling Oracle (C15) 213
+1 Collective Brutality (INR) 101
+3 Colossal Dreadmaw (M19) 172
+1 Colossal Majesty (C19) 158
+1 Colossal Majesty (J22) 87
+1 Combat Celebrant (BLC) 194
+1 Combustible Gearhulk (C21) 163
+1 Combustible Gearhulk (DRC) 102
+1 Comeuppance (MKC) 58
+1 Command Tower (AFC) 230
+1 Command Tower (C16) 286
+1 Command Tower (C19) 237
+1 Command Tower (CMA) 245
+1 Command Tower (ELD) 333
+5 Command Tower (LCC) 325
+1 Command Tower (M3C) 331
+1 Command Tower (PZ1) 137
+1 Command Tower (TDC) 107
+1 Command Tower (WHO) 265
+1 Commander's Sphere (AFC) 203
+1 Commander's Sphere (LCC) 301
+2 Condemn (ZNC) 12
+1 Conduit Pylons (OTJ) 254 *F*
+1 Conduit of Worlds (ONE) 163
+1 Confusion in the Ranks (MRD) 87
+2 Conjurer's Closet (DRC) 126
+1 Consecrated Sphinx (SLD) 165 *F*
+1 Construct (TC18) 20
+1 Copper Myr (MRD) 158
+2 Copper Myr (MRD) 158
+1 Copperline Gorge (ONE) 249
+1 Copy Enchantment (RVR) 39
+1 Copy Enchantment (WOT) 16
+1 Corpse Knight (MOC) 321
+1 Corrupted Conviction (MOM) 98
+1 Cosmic Intervention (KHC) 3
+1 Counterspell (5ED) 77
+1 Counterspell (7ED) 67
+1 Counterspell (BRB) 15
+1 Counterspell (MH2) 267
+1 Counterspell (TMP) 57
+2 Counterspell (WC97) pm77
+1 Court of Grace (ONC) 62
+3 Cover of Darkness (ONS) 133
+1 Creepy Doll (ISD) 220
+1 Cremate (RTR) 59
+1 Crop Rotation (DMR) 154
+1 Crop Sigil (EMN) 153
+1 Crosis's Catacombs (DMR) 242
+1 Crown of Doom (C14) 55
+3 Cruel Celebrant (LCC) 267
+1 Cruel Edict (P02) 67
+1 Crumbling Necropolis (LCC) 326
+1 Crumbling Necropolis (WHO) 268 *F*
+1 Crux of Fate (C17) 107
+1 Crux of Fate (STA) 25
+1 Crypt Ghast (GTC) 61
+1 Crypt of Agadeem (ZEN) 212
+1 Cryptic Gateway (ONS) 306
+1 Cryptolith Rite (INR) 408
+1 Cultivate (LTC) 236
+2 Cultivate (STA) 51
+2 Cultivate (WHO) 230
+1 Cultivator's Caravan (KLD) 203
+1 Cultural Exchange (ODY) 79
+2 Curious Altisaur (LCC) 90
+1 Cursed Mirror (BRC) 115
+1 Cursed Mirror (C21) 50
+1 Cursed Totem (MIR) 299
+1 Dack Fayden (MB2) 80
+1 Dakmor Salvage (M3C) 333
+2 Damn (LCC) 191
+1 Damnation (2X2) 73
+1 Damnation (SLD) 2000
+1 Damping Matrix (MRD) 161
+1 Dance of the Manse (ELD) 377
+2 Dance of the Manse (NEC) 136
+1 Dandân (5ED) 79
+5 Dandân (CHR) 18
+1 Danitha Capashen, Paragon (CMR) 370
+1 Danitha Capashen, Paragon (PLST) DOM-12
+1 Danitha, Benalia's Hope (DMU) 287 *F*
+1 Daretti, Scrap Savant (C14) 33
+1 Daretti, Scrap Savant (CMM) 213
+1 Dargo, the Shipwrecker (CMR) 172 *F*
+1 Dark Confidant (RVR) 323
+1 Dark Depths (DMR) 394
+1 Dark Intimations (AER) 128
+1 Dark Ritual (5ED) 153
+2 Dark Ritual (ITP) 19
+1 Darkmoss Bridge (MH2) 245
+1 Darksteel Axe (2XM) 247
+2 Darksteel Citadel (2XM) 315
+1 Darksteel Citadel (C14) 290
+1 Darksteel Citadel (C21) 285
+3 Darksteel Citadel (DST) 164
+1 Darkwater Catacombs (CLB) 889
+1 Darkwater Catacombs (CM2) 244
+1 Dauntless Bodyguard (DOM) 14
+2 Dawn of Hope (GRN) 8
+1 Dawn of Hope (SCD) 17
+1 Dawn of the Dead (TOR) 59
+1 Day of the Dragons (IMA) 49
+1 Daze (NEM) 30
+1 Dead of Winter (MH1) 85
+1 Dead-Iron Sledge (MRD) 162
+1 Deadeye Navigator (INR) 59
+1 Deadeye Tracker (XLN) 99
+1 Deadly Dispute (CLB) 124
+1 Deathbonnet Sprout // Deathbonnet Hulk (MID) 181
+1 Deathreap Ritual (NCC) 336
+1 Decaying Soil (ODY) 127
+1 Decree of Pain (CMM) 148
+2 Decree of Silence (SCG) 32
+1 Deep Gnome Terramancer (CLB) 658
+1 Deep-Sea Kraken (TSP) 56
+1 Deepglow Skate (EOC) 70
+1 Defense Grid (ULG) 125
+1 Deliver Unto Evil (WAR) 85
+1 Demonic Counsel (DSK) 92
+1 Demonic Taskmaster (AVR) 95
+1 Dense Foliage (WTH) 124
+1 Descent into Avernus (CLB) 169 *F*
+1 Descent of the Dragons (DTK) 133
+1 Desecration Elemental (5DN) 45
+1 Deserted Beach (WHO) 270
+1 Deserted Temple (ODY) 320
+1 Detention Sphere (RTR) 155
+1 Devil's Play (ISD) 140
+1 Diabolic Intent (PLS) 42
+1 Diabolic Tutor (CMA) 54
+1 Diabolic Tutor (M11) 93
+1 Dictate of Kruphix (C18) 86
+1 Dig Through Time (WOC) 88
+1 Digsite Engineer (BRC) 71
+5 Dimir Aqueduct (RAV) 276
+1 Dimir Aqueduct (WOC) 158
+1 Dimir House Guard (RVR) 324 *F*
+1 Dimir Infiltrator (RAV) 203
+5 Dimir Signet (LCC) 302
+1 Dire Fleet Daredevil (OTC) 162
+1 Diresight (BLB) 91
+1 Disa the Restless (M3C) 144 *E*
+1 Disallow (DRC) 74
+2 Dispatch (PIP) 159
+1 Distinguished Conjurer (MH3) 264
+1 Divert (ODY) 82
+1 Dockside Chef (PLST) NEO-93
+1 Dogged Detective (NCC) 136
+1 Doomed Necromancer (AFC) 98
+1 Doomwake Giant (CMM) 865
+1 Double Major (STX) 179
+1 Doubling Season (CMM) 283
+2 Dovin's Veto (FCA) 51
+1 Downwind Ambusher (BLB) 92 *F*
+1 Draconic Lore (CLB) 64
+1 Dragon Arch (2X2) 305
+1 Dragon Broodmother (PLST) ARB-53
+4 Dragon Tempest (C17) 134
+1 Dragon's Hoard (M19) 232
+1 Dragonborn Champion (AFC) 45
+1 Dragonlord's Servant (AFC) 123
+1 Dragonskull Summit (PIP) 261
+1 Dragonspeaker Shaman (SCG) 89
+1 Drakuseth, Maw of Flames (FDN) 193 *F*
+1 Drakuseth, Maw of Flames (FDN) 193
+1 Drakuseth, Maw of Flames (M20) 136 *F*
+1 Drannith Ruins (MAT) 50 *F*
+1 Dread Return (CMM) 637
+1 Dread Return (DDQ) 55
+1 Dreadhorde Invasion (CMM) 866
+1 Dreadhound (MID) 97
+1 Dream Fracture (EVE) 19
+1 Drinker of Sorrow (PLST) LGN-66
+2 Drossforge Bridge (BRC) 183
+1 Drover of the Mighty (JMP) 388
+1 Drover of the Mighty (XLN) 187
+1 Drown in Ichor (ONE) 91
+3 Drowned Catacomb (DRC) 152
+1 Dualcaster Mage (C21) 165
+1 Dungeon Geists (CMA) 39
+1 Duplicant (CMM) 946
+1 Duress (ONE) 92
+1 Duty Beyond Death (SOA) 4
+1 Earthquake Dragon (CLB) 228
+2 Earthshaker Dreadmaw (LCI) 325
+1 Ebon Drake (5DN) 48
+1 Ebonblade Reaper (ONS) 141
+1 Echoing Ruin (DST) 59
+1 Eerie Soultender (DMU) 92 *F*
+1 Egon, God of Death // Throne of Death (KHM) 92
+1 Elas il-Kor, Sadistic Pilgrim (DMU) 297
+1 Eldrazi Monument (M3C) 290
+1 Electrostatic Bolt (MRD) 89
+1 Elemental Bond (ORI) 174
+1 Elixir of Immortality (M13) 204
+1 Elixir of Immortality (M14) 209
+1 Elspeth Conquers Death (THB) 13
+1 Elvish Mystic (CMM) 648
+1 Elvish Mystic (M14) 169
+1 Empowered Autogenerator (C19) 54
+1 Empress Galina (INV) 54
+1 Emry, Lurker of the Loch (ELD) 43
+1 Enchanted Evening (SLD) 122
+1 Enclave Cryptologist (ROE) 66
+2 Endless Atlas (CMM) 947
+1 Enduring Vitality (DSK) 176
+1 Energy Field (USG) 73
+1 Engineered Explosives (5DN) 118
+1 Enthusiastic Mechanaut (NEO) 509
+1 Ephemerate (STA) 5
+2 Equilibrium (EXO) 32
+1 Erebos, Bleak-Hearted (THB) 93
+1 Essence Flux (INR) 64
+2 Estrid's Invocation (MH3) 269
+3 Eternal Witness (5DN) 86
+1 Eternal Witness (CMA) 107
+1 Eternal Witness (MMA) 144
+1 Etherium Sculptor (C18) 90
+1 Eureka Moment (STX) 184
+1 Evacuation (9ED) 75
+1 Everflowing Chalice (2XM) 254
+1 Evershrike (EVE) 88
+1 Evil Eye of Orms-by-Gore (6ED) 126
+1 Evil Eye of Urborg (PLST) TSP-107
+1 Evolutionary Leap (ORI) 176
+4 Evolving Wilds (LCC) 328
+1 Evolving Wilds (LTC) 306
+3 Evolving Wilds (M13) 224
+1 Exchange of Words (UNF) 45
+1 Exclude (JMP) 152
+1 Exoskeletal Armor (JUD) 114
+1 Exotic Orchard (40K) 278
+2 Exotic Orchard (BRC) 185
+1 Exotic Orchard (C19) 242
+1 Exotic Orchard (CON) 142
+1 Exotic Orchard (MIC) 173
+1 Exotic Orchard (MOC) 398
+1 Experimental Augury (ONE) 49
+1 Explore (DMC) 131
+2 Expressive Iteration (STX) 186
+1 Extinguish All Hope (CMM) 157
+2 Extraplanar Lens (MRD) 169
+1 Extravagant Replication (FDN) 154
+1 Eye of Ramos (MMQ) 294
+1 Ezuri, Renegade Leader (PLST) C14-195
+2 Fabled Passage (ELD) 244
+1 Fact or Fiction (C19) 85
+1 Fact or Fiction (ZNC) 25
+1 Fade from History (BRO) 177
+1 Faerie Mastermind (PMOM) 58p
+3 Faithless Looting (DKA) 87
+1 Faithless Looting (INR) 151
+1 Faldorn, Dread Wolf Herald (CLB) 647 *F*
+1 Falkenrath Noble (LCC) 196
+1 Fallen Angel (BTD) 25
+1 Fangren Marauder (MBS) 79
+1 Far Traveler (CLB) 17 *F*
+1 Farewell (NEO) 13
+3 Farseek (RAV) 163
+1 Fateful Handoff (BRO) 94 *F*
+1 Fatespinner (MRD) 36
+1 Fault Line (USG) 185
+1 Favorable Winds (XLN) 56
+1 Fecundity (8ED) 247
+1 Fecundity (USG) 251
+1 Feed the Swarm (ZNR) 102
+1 Feign Death (AFR) 103
+1 Feldon of the Third Path (MOC) 277
+1 Feldon's Cane (CHR) 97
+1 Felidar Guardian (AER) 19
+1 Fell the Mighty (MOC) 185
+1 Fellwar Stone (C16) 254
+1 Ferocious Tigorilla (IKO) 115
+1 Fetid Pools (WHO) 277
+2 Fiery Temper (PLST) SOI-156
+2 Fiery Temper (SOI) 156
+1 Fighting Chance (EXO) 82
+1 Filigree Familiar (GNT) 52
+1 Final Fortune (7ED) 182
+1 Final Judgment (BOK) 4
+1 Final Parting (CMM) 160
+1 Final Parting (DOM) 93
+1 Finale of Eternity (WAR) 91
+1 Fire Diamond (CMR) 309
+1 Fireblade Charger (ZNR) 139
+1 Fires of Yavimaya (INV) 246
+1 Fireshrieker (FDN) 674
+4 Firespout (SHM) 205
+1 Fist of Suns (5DN) 123
+1 Flesh Reaver (DMR) 86 *F*
+1 Fleshbag Marauder (ALA) 76
+1 Fleshbag Marauder (CM2) 64
+1 Fleshbag Marauder (CN2) 136
+1 Fleshtaker (MID) 222
+1 Flickerwisp (2X2) 11
+1 Flux (WTH) 39
+1 Flux Channeler (WAR) 52
+2 Fog Bank (PLST) BBD-117
+2 Forbid (EXO) 35
+1 Forced Fruition (WOT) 18 *F*
+1 Foreboding Ruins (40K) 279
+4 Forest (MIR) 347
+3 Forest (MIR) 348
+3 Forest (MIR) 349
+10 Forest (SNC) 270
+5 Forest (UNH) 140
+1 Forgotten Ancient (NEC) 117
+1 Foundry Inspector (BRR) 16
+2 Foundry Inspector (BRR) 79
+1 Foundry Inspector (CMM) 385
+1 Foundry Inspector (KLD) 215
+1 Fractured Identity (WHO) 236
+1 Frantic Search (PLST) UMA-57
+1 Frantic Search (ULG) 32
+1 Freed from the Real (SOK) 38
+1 Frogify (2XM) 52
+1 Frogify (ELD) 47
+3 Frogmite (MRD) 172
+1 Frontier Bivouac (PLST) C17-251
+1 Fumigate (ONC) 69
+1 Furycalm Snarl (LCC) 333
+1 Galazeth Prismari (STX) 189
+1 Gamble (USG) 188
+1 Game of Chaos (ICE) 186
+1 Garruk's Uprising (M21) 308
+2 Garruk's Uprising (M3C) 229
+1 Gearbane Orangutan (MKM) 129
+3 Geier Reach Sanitarium (LCC) 335
+3 Generous Gift (LCC) 128
+1 Generous Gift (ONC) 70
+2 Genesis (MH1) 166
+1 Genesis Chamber (BBD) 235
+1 Genesis of the Daleks (WHO) 69
+3 Geth's Grimoire (DST) 123
+1 Geyadrone Dihada (MH2) 199
+1 Ghirapur Aether Grid (MOC) 281
+1 Ghost-Lit Stalker (GVL) 34
+1 Ghostly Flicker (KHC) 39
+1 Ghostly Prison (CHK) 10
+1 Ghoulcaller's Bell (ISD) 224
+1 Ghoulish Procession (MID) 102
+2 Giada, Font of Hope (FDN) 141
+1 Gilded Lotus (CMM) 387
+1 Gilded Lotus (DOM) 215
+1 Gilded Lotus (FDN) 725 *F*
+1 Gisa, Glorious Resurrector (MID) 314
+1 Gisela, Blade of Goldnight (CMM) 682
+2 Glacial Fortress (PIP) 266
+1 Glacial Fortress (XLN) 255
+1 Gleeful Demolition (ONE) 134
+1 Glimmerburst (DSK) 62 *F*
+1 Glimmervoid (MRD) 281
+1 Glissa Sunslayer (ONE) 202
+1 Go for the Throat (2X2) 76
+2 Goat (TELD) 1
+1 Goblin Anarchomancer (MH2) 421
+1 Goblin Anarchomancer (MH2) 421 *F*
+1 Goblin Bombardment (MH2) 279
+1 Goblin Bombardment (PLST) DDN-24
+1 Goblin Cratermaker (GRN) 103
+2 Goblin Engineer (MH1) 128
+1 Goblin Engineer (PLST) MH1-128
+1 Goblin Guide (PLG21) 4 *F*
+1 Goblin Sharpshooter (ONS) 207
+1 Gold Myr (MRD) 180
+2 Gold Myr (NEC) 153
+1 Goldberry, River-Daughter (LTR) 351
+1 Goldmire Bridge (BRC) 186
+1 Goldmire Bridge (MH2) 247
+1 Golgari Grave-Troll (PLST) UMA-167
+1 Golgari Grave-Troll (RVR) 144
+1 Golgari Rot Farm (CMA) 253
+1 Golgari Rot Farm (RAV) 278
+1 Golgari Signet (CM2) 191
+3 Golgari Signet (ONC) 131
+1 Golgari Signet (RAV) 262
+1 Golgari Thug (RVR) 76
+1 Goreclaw, Terror of Qal Sisma (CMM) 293
+1 Goreclaw, Terror of Qal Sisma (MUL) 27
+1 Gorilla Berserkers (ALL) 93b
+1 Gorilla Shaman (MH2) 280
+1 Gorilla Titan (ODY) 241
+1 Gorilla War Cry (ALL) 73a
+3 Grab the Prize (DSK) 138
+2 Grafted Exoskeleton (ONC) 132
+1 Grafted Exoskeleton (SOM) 162
+1 Grappling Kraken (FDN) 39
+1 Grasp of Fate (WOT) 3 *F*
+1 Gratuitous Violence (ONS) 212
+1 Grave Pact (10E) 144
+1 Grave Pact (8ED) 137
+1 Grave Titan (MKC) 129
+1 Graveborn Muse (LGN) 73
+1 Gravelighter (NEO) 98
+1 Graveshifter (MH1) 94
+1 Gravewaker (M19) 293
+1 Great Furnace (C18) 250
+1 Great Furnace (C21) 292
+1 Great Furnace (EOC) 161
+1 Greater Good (USG) 257
+1 Greater Harvester (DST) 44
+2 Greatsword of Tyr (CLB) 22 *F*
+2 Greed (7ED) 140
+1 Green Sun's Twilight (ONE) 169
+1 Grid Monitor (MRD) 183
+1 Grim Backwoods (DKA) 156
+1 Grim Guardian (JOU) 73
+1 Grim Servant (MH3) 97
+1 Grimgrin, Corpse-Born (MUL) 41
+2 Grimoire of the Dead (C19) 213
+1 Grimoire of the Dead (ISD) 226
+1 Grinding Station (5DN) 127
+1 Ground Seal (ODY) 242
+1 Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun (LCI) 188 *F*
+1 Growth Spiral (LCC) 270
+1 Growth Spiral (RNA) 178
+1 Grunn, the Lonely King (DOM) 165
+1 Gruul Signet (CMD) 250
+1 Gruul Signet (GPT) 150
+1 Gruul Turf (2X2) 325
+3 Gruul Turf (C16) 300
+1 Gryffwing Cavalry (VOW) 16
+1 Guardian Project (RNA) 130
+1 Guided Passage (APC) 105
+1 Hair-Strung Koto (CHK) 252
+1 Halimar Depths (DSC) 282
+1 Hall of Heliod's Generosity (WOC) 162
+1 Hall of Tagsin (BRO) 371 *F*
+1 Halo Forager (MOM) 227
+1 Hammer of Nazahn (MSC) 286
+1 Hangarback Walker (CMM) 951
+4 Hangarback Walker (EOC) 139
+1 Hardened Scales (LCC) 243
+1 Harmonize (CMD) 158
+1 Harmonize (PLC) 149
+1 Harrow (40K) 216
+1 Harsh Mercy (ONS) 39
+2 Haunted Fengraf (CMA) 255
+1 Haunting Voyage (KHM) 98
+4 Haven of the Spirit Dragon (C17) 255
+1 He Who Hungers (CHK) 114
+1 Head Games (ONS) 155
+1 Heart of Ramos (MMQ) 296
+1 Heartbeat of Spring (CHK) 212
+1 Heirloom Blade (PW24) 16
+2 Heliod's Intervention (THB) 19
+1 Heliod, God of the Sun (CMM) 826
+1 Heliod, God of the Sun (PLST) THS-17
+1 Heliod, the Radiant Dawn // Heliod, the Warped Eclipse (MOM) 17 *F*
+1 Hellcarver Demon (ROE) 113
+1 Hellrider (DKA) 93
+1 Helm of Awakening (VIS) 145
+2 Helm of Kaldra (5DN) 131
+2 Helm of the Host (DOM) 217
+1 Hidden Gibbons (ULG) 104
+1 High Priest of Penance (CLB) 848
+1 Hinterland Harbor (DSC) 284
+1 Hinterland Harbor (MSC) 250
+1 Hinterland Harbor (TDC) 371
+1 Hoarding Dragon (M11) 144
+1 Homeward Path (C16) 301
+1 Homunculus Horde (FDN) 308
+1 Hooting Mandrills (KTK) 137
+1 Horobi, Death's Wail (CHK) 117
+1 Hostage Taker (LTC) 268
+1 Hour of Devastation (HOU) 97
+1 Howling Mine (8ED) 303
+1 Howling Mine (BRR) 20
+1 Hull Breach (C13) 193
+2 Hull Breach (PLS) 111
+2 Hullbreaker Horror (VOW) 63
+3 Hunter's Insight (CMR) 232
+1 Hydroid Krasis (2X2) 228
+1 Ichor Wellspring (BRR) 84
+1 Ichormoon Gauntlet (ONE) 56
+1 Idol of Oblivion (ONC) 134
+1 Idyllic Tutor (THB) 24
+1 Ignoble Hierarch (M3C) 234
+1 Ignoble Hierarch (MH2) 166
+1 Illicit Auction (6ED) 190
+1 Illustrious Wanderglyph (LCC) 21
+1 Immard, the Stormcleaver (SLX) 14
+1 Impact Tremors (WOT) 44
+1 Impending Disaster (ULG) 82
+1 Impulsive Maneuvers (ODY) 197
+1 Iname, Death Aspect (CHK) 118
+1 Inexorable Tide (FIC) 265
+1 Infernal Kirin (SOK) 72
+1 Inkling (TSTX) 4
+1 Inquisition of Kozilek (ROE) 115
+1 Inquisitive Glimmer (DSK) 217 *F*
+2 Insidious Roots (MKM) 208 *F*
+1 Insidious Roots (MKM) 313
+1 Insight (6ED) 75
+1 Inspiring Call (DTK) 191
+1 Inspiring Call (FIC) 310
+3 Inspiring Overseer (BLC) 141
+1 Inspiring Overseer (J22) 200
+1 Insurrection (ONS) 213
+1 Intet, the Dreamer (C17) 174
+1 Into the Roil (CMR) 397
+1 Into the Roil (FDN) 509
+1 Into the Roil (ZNR) 62
+1 Introduction to Annihilation (STX) 3 *F*
+2 Invasion Plans (STH) 89
+1 Invasion of Amonkhet // Lazotep Convert (MOM) 231
+1 Invasion of Fiora // Marchesa, Resolute Monarch (MOM) 114
+1 Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship (MOM) 234
+1 Invasion of Tolvada // The Broken Sky (MOM) 241
+1 Invasion of Zendikar // Awakened Skyclave (MOM) 194
+1 Invisible Stalker (ISD) 60
+1 Irenicus's Vile Duplication (PLST) CLB-78
+4 Iron Maiden (ULG) 127
+1 Iron Myr (HOP) 115
+1 Iron Myr (MRD) 187
+1 Iron Myr (SOM) 168
+1 Iron Spider, Stark Upgrade (SPM) 166
+1 Island (DOM) 254
+1 Island (DTK) 254
+2 Island (GN3) 125
+1 Island (KLD) 255
+4 Island (MRD) 292
+1 Island (MRD) 292 *F*
+19 Island (REX) 22
+2 Island (SNC) 264
+1 Island (SOI) 287
+5 Island (UNH) 137
+1 Isochron Scepter (MRD) 188
+1 Isolated Chapel (LCC) 337
+1 Isolated Chapel (PIP) 269
+1 It That Betrays (DDP) 43
+1 Ixhel, Scion of Atraxa (ONC) 1
+1 Izzet Boilerworks (C20) 283
+1 Izzet Boilerworks (C21) 294
+3 Izzet Charm (2XM) 202
+1 Izzet Signet (GPT) 152
+3 Izzet Signet (LCC) 306
+1 Jace Beleren (CMM) 850
+1 Jace Beleren (SS1) 1
+1 Jace's Archivist (M12) 59
+3 Jadar, Ghoulcaller of Nephalia (SOC) 217
+1 Jade Mage (C13) 151
+1 Jade Orb of Dragonkind (CLB) 236
+1 Jaheira, Friend of the Forest (CLB) 409
+1 Jan Jansen, Chaos Crafter (CLB) 277
+1 Jester's Cap (DMR) 227
+2 Jewel-Eyed Cobra (MH2) 168
+1 Jhoira's Familiar (DOM) 220
+1 Jhoira's Familiar (DOM) 220
+1 Jhoira, Weatherlight Captain (DOM) 197
+1 Jin-Gitaxias // The Great Synthesis (MOM) 65
+1 Jinxed Ring (STH) 137
+1 Joiner Adept (5DN) 89
+1 Jolene, the Plunder Queen (NCC) 73
+1 Jolrael, Mwonvuli Recluse (BLC) 225
+1 Jon Irenicus, Shattered One (CLB) 278
+1 Jor Kadeen, First Goldwarden (ONE) 203
+1 Jousting Lance (DOM) 221
+1 Judith, the Scourge Diva (MUL) 45
+1 Jund Panorama (ALA) 225
+1 Jungle Shrine (LCC) 338
+1 Junji, the Midnight Sky (NEO) 102
+1 Junk Diver (MH3) 293 *F*
+1 Jwari Disruption // Jwari Ruins (ZNR) 64
+1 K'rrik, Son of Yawgmoth (MH3) 365
+1 Kaboom! (ONS) 214
+1 Kagemaro, First to Suffer (SOK) 73
+1 Kaito, Dancing Shadow (ONE) 204
+1 Kamahl, Fist of Krosa (DMR) 166
+1 Kami of False Hope (BOK) 10
+1 Kami of Terrible Secrets (NEO) 105
+1 Kami of Whispered Hopes (MOM) 383
+1 Kami of the Crescent Moon (SOK) 42
+1 Kappa Cannoneer (MH3) 270 *F*
+1 Karn's Bastion (ONC) 156
+1 Karn, Living Legacy (DMU) 1
+3 Karn, Scion of Urza (DOM) 1
+2 Karplusan Forest (5ED) 421
+1 Karplusan Forest (DMU) 250
+1 Karumonix, the Rat King (ONE) 98
+1 Kavu Lair (INV) 193
+1 Kaya's Ghostform (WAR) 94
+1 Keep Safe (IKO) 56
+1 Kefnet the Mindful (DSC) 118
+1 Kemba, Kha Enduring (ONE) 330
+1 Kemba, Kha Regent (CMM) 671
+1 Kenessos, Priest of Thassa (J22) 13
+1 Kessig Wolf Run (MOC) 410
+1 Kessig Wolf Run (V13) 20 *F*
+2 Khalni Ambush // Khalni Territory (ZNR) 192
+1 Khalni Garden (C13) 302
+1 Khalni Garden (DDR) 28
+1 Khalni Heart Expedition (CMR) 428
+1 Khalni Heart Expedition (E01) 67
+1 Khalni Heart Expedition (ZNC) 72
+1 Kher Keep (ONC) 157
+1 Kibo, Uktabi Prince (J22) 40
+1 Kiki-Jiki, Mirror Breaker (MM2) 121
+1 Kill Switch (NEM) 133
+1 Kilnmouth Dragon (LGN) 104
+1 Kinsbaile Cavalier (PLST) MOR-15
+1 Kiora's Follower (BNG) 150
+1 Kiora, Behemoth Beckoner (WAR) 232
+1 Kiora, Master of the Depths (BFZ) 213
+1 Kiora, Sovereign of the Deep (MAT) 35
+1 Kird Ape (FWB) 161
+1 Kird Chieftain (M15) 151
+1 Knight of Autumn (GRN) 183
+1 Knight of the White Orchid (MIC) 88
+3 Kodama's Reach (CHK) 225
+1 Kodama's Reach (CMM) 649 *F*
+4 Kodama's Reach (LCC) 245
+1 Kogla and Yidaro (PMOM) 244p
+1 Kogla, the Titan Ape (IKO) 162 *F*
+1 Kokusho, the Evening Star (CHK) 122
+1 Koma, Cosmos Serpent (PKHM) 221p
+1 Koma, World-Eater (FDN) 480
+1 Kor Haven (NEM) 141
+1 Korlessa, Scale Singer (CLB) 280
+1 Korvold, Fae-Cursed King (EOC) 120
+1 Krenko, Mob Boss (CMM) 238
+1 Krenko, Tin Street Kingpin (DMC) 124
+1 Krosan Grip (TSR) 214
+1 Kuro, Pitlord (DVD) 44
+1 Kusari-Gama (CHK) 260
+1 Kwain, Itinerant Meddler (BLC) 90
+1 Kwain, Itinerant Meddler (PL23) 3 *F*
+1 Kykar, Zephyr Awakener (FDN) 348
+1 Laboratory Maniac (INR) 359
+1 Lantern of Insight (5DN) 135
+1 Lapis Orb of Dragonkind (CLB) 82
+1 Lathliss, Dragon Queen (J25) 74
+1 Lava Axe (ULG) 84
+3 Lazotep Reaver (WAR) 96
+1 Leaden Myr (HOP) 116
+1 Leaden Myr (MRD) 191
+2 Leaden Myr (MRD) 191
+2 Leafkin Druid (M20) 178
+1 Leonin Abunas (MRD) 8
+1 Lethal Vapors (SCG) 68
+1 Leveler (MRD) 195
+1 Leyline of Anticipation (M11) 61
+1 Liege of the Pit (TSP) 113
+1 Lifecrafter's Bestiary (LCC) 307
+1 Lightning Axe (INR) 162
+1 Lightning Axe (TSP) 168
+4 Lightning Bolt (4ED) 208
+1 Lightning Bolt (BTD) 41
+1 Lightning Coils (MRD) 198
+1 Lightning Greaves (C17) 215
+1 Lightning Greaves (C20) 245
+1 Lightning Greaves (DRC) 55
+1 Lightning Greaves (MRD) 199
+1 Liliana Vess (M11) 102
+1 Liliana of the Veil (DMU) 97
+1 Liliana's Talent (MOC) 76
+1 Liliana, Dreadhorde General (WAR) 97
+1 Limited Resources (EXO) 10
+1 Liquimetal Torque (MH2) 228
+1 Living Death (40K) 202
+2 Living Death (A25) 96
+1 Living Hive (MRD) 124
+3 Llanowar Elves (4ED) 261
+1 Llanowar Elves (5ED) 313
+1 Llanowar Elves (BTD) 58
+1 Llanowar Elves (DOM) 168
+1 Llanowar Elves (M10) 189
+1 Lodestone Myr (MM2) 220
+2 Lone Rider // It That Rides as One (EMN) 33
+2 Lonely Sandbar (C21) 298
+1 Loot, Exuberant Explorer (FDN) 470
+1 Lord of the Pit (5ED) 174
+1 Lorthos, the Tidemaker (ZEN) 53
+1 Losheel, Clockwork Scholar (C21) 18
+1 Lotleth Giant (GRN) 74
+1 Lotleth Troll (RTR) 177
+1 Lotus Petal (TMP) 294
+1 Loyal Apprentice (DRC) 104
+1 Lozhan, Dragons' Legacy (CLB) 281 *F*
+1 Lukka, Bound to Ruin (ONE) 328
+1 Lure (PLST) IMA-175
+1 Lurrus of the Dream-Den (MUL) 51
+1 Luxury Suite (BBD) 82
+1 Lyra Dawnbringer (FDN) 707 *F*
+1 Maarika, Brutal Gladiator (SLX) 15
+1 Maelstrom of the Spirit Dragon (PTDM) 260p
+1 Magma Jet (5DN) 73
+1 Magmatic Insight (ORI) 155
+2 Mana Echoes (ONS) 218
+2 Mana Geyser (5DN) 75
+1 Mana Leak (8ED) 89
+1 Manabarbs (6ED) 194
+1 Manabond (EXO) 113
+1 Manifold Key (CLB) 319
+1 Marang River Regent // Coil and Catch (TDM) 51 *F*
+1 Marble Diamond (CMR) 323
+1 March of Souls (PLS) 10
+1 March of the Machines (ARC) 6
+1 Marionette Apprentice (MH3) 100
+1 Marionette Master (KLD) 90
+1 Mark of Sakiko (BOK) 135
+1 Mask of Memory (C14) 249
+1 Mass Hysteria (MRD) 99
+1 Massacre Wurm (M21) 114
+1 Master Transmuter (CON) 31
+1 Master of the Feast (JOU) 75
+1 Matzalantli, the Great Door // The Core (LCI) 256
+1 Mausoleum Secrets (GRN) 75
+1 Mayhem Devil (DSC) 225
+1 Mayhem Devil (WAR) 204
+1 Maze of Ith (DMR) 250
+1 Mechanized Production (J22) 320
+1 Mechanized Production (PIP) 178
+1 Memory Deluge (MID) 62
+1 Memory Lapse (HML) 32a
+1 Memory Lapse (HML) 32b
+1 Memory Plunder (C17) 178
+1 Merciless Eviction (2XM) 211
+1 Merciless Eviction (ONC) 120
+1 Merfolk Looter (EMA) 61
+1 Merfolk Looter (EXO) 39
+1 Mesa Enchantress (M12) 25
+1 Mesmeric Orb (MRD) 204
+1 Meteor Golem (CMR) 325
+1 Meteor Golem (CMR) 467
+1 Metrognome (USG) 301
+1 Michiko's Reign of Truth // Portrait of Michiko (NEO) 29
+1 Midnight Banshee (MM2) 86
+3 Midnight Clock (CLB) 727
+1 Midnight Clock (ELD) 54
+1 Miirym, Sentinel Wyrm (CLB) 284
+1 Mikokoro, Center of the Sea (A25) 241
+1 Mikokoro, Center of the Sea (C21) 302
+1 Millikin (PLST) EMA-226
+1 Mimic Vat (NCC) 372
+1 Mind Stone (BLC) 280
+1 Mind Stone (C14) 250
+1 Mind Stone (C21) 251
+2 Mind Stone (LCC) 309
+3 Mind Stone (WTH) 153
+1 Mind's Eye (MRD) 205
+1 Minds Aglow (CMM) 105
+1 Mindslaver (MRD) 206
+1 Mindslicer (DMR) 91
+1 Mindsplice Apparatus (ONE) 63
+1 Minor Misstep (ONE) 64
+1 Mirage Mirror (HOU) 165
+1 Mirari's Wake (MH2) 291
+1 Mirkwood Bats (LTR) 421
+1 Mirkwood Bats (LTR) 95
+1 Mirrex (ONE) 254
+1 Mirror Entity (CLB) 701
+1 Mirror Gallery (BOK) 154
+1 Mirror of Fate (M10) 215
+1 Mirrormade (ELD) 347
+1 Mirrormade (ELD) 55
+1 Mischievous Mystic (FDN) 47
+1 Misdirection (CNS) 102
+1 Mishra's Foundry (BRO) 372
+2 Mistvault Bridge (MH2) 249
+1 Mite Overseer (ONE) 404
+1 Mitotic Slime (NCC) 302
+1 Modify Memory (CLB) 83
+1 Moira, Urborg Haunt (DMC) 6
+1 Moldervine Reclamation (KHC) 89
+1 Moldervine Reclamation (ONC) 121
+1 Momentary Blink (2X2) 20
+1 Monkey Cage (MMQ) 307
+1 Monologue Tax (PLST) C21-19
+1 Moonsilver Spear (AFC) 212
+1 Morality Shift (JUD) 70
+1 Morphic Pool (BBD) 83
+1 Mortal Combat (TOR) 71
+1 Mortivore (CM2) 69
+1 Mortuary Mire (BFZ) 240
+1 Mossfire Valley (CLB) 901
+1 Mossfire Valley (PIP) 273
+4 Mosswort Bridge (C20) 291
+1 Mountain (CHK) 299
+1 Mountain (CHK) 301 *F*
+1 Mountain (CHK) 301
+1 Mountain (CHK) 302
+4 Mountain (M13) 243
+2 Mountain (M13) 245
+2 Mountain (MH3) 503 *F*
+1 Mountain (MH3) 504 *F*
+2 Mountain (MRD) 299
+3 Mountain (MRD) 300
+2 Mountain (MRD) 301
+1 Mountain (MRD) 302 *F*
+3 Mountain (MRD) 302
+4 Mountain (ONE) 265
+1 Mountain (ONE) 265 *F*
+3 Mountain (RAV) 299
+2 Mountain (RAV) 302
+5 Mountain (UNH) 139
+1 Mr. Foxglove (BLC) 42
+1 Muddle the Mixture (RVR) 50
+1 Mulldrifter (JVC) 12
+2 Mulldrifter (KHC) 42
+1 Mulldrifter (MM2) 51
+1 Munitions Expert (H2R) 16 *F*
+1 Mutilate (TOR) 73
+1 Mycoloth (CMA) 129
+1 Mycoloth (PCA) 68
+1 Mycoloth (SLD) 1136
+1 Mycosynth Wellspring (C14) 253
+1 Myojin of Grim Betrayal (NEC) 34
+1 Myr Battlesphere (BRC) 151
+2 Myr Battlesphere (MOC) 366
+1 Myr Battlesphere (ONC) 138
+1 Myr Enforcer (J25) 756
+1 Myr Galvanizer (SOM) 181
+2 Myr Incubator (MRD) 212
+1 Myr Matrix (DST) 132
+1 Myr Retriever (2XM) 277 *F*
+1 Myr Retriever (2XM) 277
+1 Myr Retriever (CM2) 203
+1 Myr Turbine (MBS) 117
+1 Myriad Landscape (C19) 261
+2 Myriad Landscape (C21) 304
+4 Myriad Landscape (LCC) 343
+1 Myriad Landscape (ONC) 159
+1 Myriad Landscape (VOC) 176
+1 Myrsmith (NEC) 86
+1 Mystic Forge (40K) 246
+1 Mystic Forge (BRR) 99
+1 Mystic Gate (2XM) 324
+1 Mystic Monastery (DDN) 73
+1 Mystic Monastery (KTK) 236
+1 Mystic Remora (TLE) 16
+1 Nadir Kraken (NCC) 228
+2 Nadir Kraken (THB) 55
+1 Narset's Reversal (MAR) 58
+1 Narset's Reversal (TDC) 92
+1 Narset's Reversal (WAR) 62
+1 Narset, Parter of Veils (WAR) 61
+1 Natural Affinity (9ED) 256
+1 Natural Affinity (MMQ) 260
+1 Nature's Lore (5ED) 316
+1 Nature's Lore (P02) 135
+1 Nature's Lore (S99) 136
+1 Nature's Resurgence (WTH) 137
+2 Nature's Will (WOT) 57
+3 Necrogen Mists (MRD) 69
+1 Necrogoyf (MH2) 93
+1 Necrotic Ooze (SOM) 72
+2 Needle Drop (PLST) LRW-186
+1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
+1 Negate (M15) 71
+1 Negate (RIX) 44
+1 Negate (ZNR) 71
+1 Nemata, Primeval Warden (DMU) 209
+1 Nesting Grounds (MH3) 302
+1 Nether Shadow (4ED) 149
+3 Nether Traitor (TSP) 120
+1 Nether Traitor (TSR) 127
+1 New Frontiers (ODY) 257
+1 Nezahal, Primal Tide (RIX) 45
+1 Nicol Bolas, Dragon-God (PWAR) 207p
+1 Nicol Bolas, God-Pharaoh (2X2) 260
+1 Nicol Bolas, Planeswalker (DDH) 42 *F*
+1 Nicol Bolas, the Deceiver (HOU) 205 *F*
+3 Nicol Bolas, the Ravager // Nicol Bolas, the Arisen (M19) 218
+1 Night's Whisper (5DN) 55
+1 Night's Whisper (DDM) 68
+1 Night's Whisper (MOC) 259
+1 Nighthowler (THS) 98
+2 Nightscape Familiar (PLS) 48
+1 Nimbus Maze (IMA) 242
+1 Niv-Mizzet, the Firemind (P30A) 14 *F*
+1 No Rest for the Wicked (USG) 142
+1 Noble Hierarch (MM2) 151
+1 Noble Purpose (8ED) 31
+1 Noble Purpose (MMQ) 32
+1 Noetic Scales (USG) 304
+1 Norn's Wellspring (ONE) 24
+1 Nostalgic Dreams (TOR) 135
+2 Novice Knight (M19) 30
+1 Nykthos Paragon (MH2) 22
+1 Nyx Weaver (DSC) 226
+2 Oath of Ghouls (EXO) 69
+1 Oblation (C16) 71
+2 Oblation (C21) 97
+1 Oblivion Ring (ALA) 20
+1 Oblivion Ring (CMD) 23
+1 Octavia, Living Thesis (OTC) 103
+1 Offer Immortality (ONE) 102
+1 Ohran Frostfang (CMM) 309
+1 Okk (USG) 204
+1 Old Fat Spider Can't See Me (HOB) 50 *F*
+1 Old Gnawbone (PLST) AFR-197
+1 Old Rutstein (VOW) 326
+1 Omen of the Sea (THB) 58
+1 Ominous Seas (IKO) 61
+1 Omnath, Locus of Rage (OTC) 236
+1 Oni-Cult Anvil (NEO) 230
+2 Opalescence (UDS) 13
+2 Open the Vaults (PIP) 168
+1 Ophiomancer (MH3) 276 *F*
+1 Opposition (DMR) 62
+2 Oppression (USG) 143
+2 Oracle of Mul Daya (JMP) 415
+1 Oreskos Explorer (CM2) 32
+1 Organic Extinction (NEC) 8
+1 Orim's Chant (MH3) 265
+1 Ornithopter (DMR) 233
+1 Ornithopter of Paradise (CMM) 966
+3 Ornithopter of Paradise (MH2) 232
+1 Orochi Hatchery (C15) 260
+5 Orzhov Basilica (LCC) 345
+1 Orzhov Signet (C18) 213
+3 Orzhov Signet (C21) 254
+1 Orzhov Signet (CMA) 223
+2 Orzhov Signet (GPT) 155
+1 Osgir, the Reconstructor (C21) 8 *F*
+1 Ossification (ONE) 26
+1 Overgrown Battlement (ROE) 203
+1 Overmaster (TOR) 104
+1 Overrun (ATH) 61
+1 Oversold Cemetery (DMR) 428
+1 Oversold Cemetery (J22) 453
+1 Overwhelming Intellect (DDJ) 28
+2 Pacifism (ONS) 47
+1 Pact of Negation (TSR) 77
+1 Pain Distributor (MOC) 33
+1 Painwracker Oni (CHK) 136
+1 Palladium Myr (C14) 258
+2 Palladium Myr (CM2) 207
+2 Palladium Myr (CMM) 967
+2 Panharmonicon (2X2) 310
+1 Panharmonicon (J22) 788
+1 Parallel Evolution (TOR) 136
+1 Parallel Lives (WOT) 58
+1 Parallel Thoughts (SCG) 44
+1 Patchwork Beastie (DSK) 195
+1 Path of Ancestry (CLB) 907
+1 Path of Ancestry (CMR) 353
+4 Path of Ancestry (LCC) 346
+1 Path to Exile (CMM) 49
+1 Path to Exile (E02) 3
+1 Path to Exile (ONC) 84
+1 Patriar's Seal (CLB) 332
+2 Pattern of Rebirth (UMA) 176
+1 Peregrine Drake (DMR) 65
+2 Perpetual Timepiece (KLD) 227
+2 Petrified Field (ODY) 323
+2 Phyresis (MBS) 49
+1 Phyrexian Altar (INV) 306
+2 Phyrexian Arena (CN2) 144
+1 Phyrexian Metamorph (EOC) 75
+1 Phyrexian Metamorph (MKC) 116
+1 Phyrexian Plaguelord (CMA) 61
+1 Phyrexian Revoker (BRR) 103 *F*
+1 Phyrexian Scriptures (MOC) 266
+1 Phyrexian Soulgorger (CSP) 141
+1 Phyrexian Vatmother (MBS) 52
+1 Phyrexian Vindicator (ONE) 27
+1 Pia and Kiran Nalaar (PLST) ORI-157
+1 Pithing Needle (M10) 217
+1 Pitiless Plunderer (RIX) 81
+1 Plague Reaver (CMR) 143
+1 Plains (7ED) 344★ *F*
+2 Plains (CHK) 287
+2 Plains (CHK) 289
+1 Plains (DOM) 252
+2 Plains (MRD) 287
+3 Plains (MRD) 289
+2 Plains (MRD) 290
+6 Plains (UNH) 136
+1 Planar Collapse (ULG) 18
+1 Planar Void (USG) 149
+1 Platinum Angel (MRD) 228
+1 Platoon Dispenser (BRO) 36
+1 Plea for Guidance (BNG) 24
+1 Plumb the Forbidden (STX) 81
+1 Poison-Tip Archer (M19) 220
+1 Polluted Mire (DMR) 253 *F*
+1 Port Town (NCC) 420
+1 Port Town (WHO) 294 *F*
+1 Portcullis (STH) 139
+1 Power Conduit (MRD) 229
+1 Power Depot (MH2) 251
+2 Prairie Stream (NEC) 175
+1 Priest of Fell Rites (MH2) 372
+1 Priest of Forgotten Gods (RVR) 90
+2 Priest of Titania (MH3) 286
+1 Primal Empathy (IKO) 200
+1 Primal Vigor (WOT) 59
+1 Prime Speaker Zegana (GTC) 188
+1 Prince Imrahil the Fair (LTR) 431
+1 Prizefight (SNC) 154
+1 Professional Face-Breaker (SNC) 116
+1 Promise of Loyalty (MOC) 200
+1 Promise of Power (PLST) DDC-54
+1 Promising Vein (LCI) 279 *F*
+1 Propaganda (ACR) 85
+1 Propaganda (C16) 94
+1 Propaganda (C20) 123
+1 Prosperity (6ED) 89
+1 Prossh, Skyraider of Kher (PLST) A25-214
+1 Prossh, Skyraider of Kher (SLD) 1717
+1 Protean Thaumaturge (THB) 60
+1 Psychosis Crawler (CLB) 869
+1 Pugnacious Hammerskull (LCI) 328
+2 Pugnacious Hammerskull (PLCI) 208p *F*
+1 Puresteel Paladin (CMM) 51
+1 Puresteel Paladin (PIP) 170
+1 Purphoros, Bronze-Blooded (THB) 265
+1 Purphoros, God of the Forge (THS) 135
+2 Putrid Goblin (MH1) 101
+1 Putrid Imp (TOR) 77
+1 Qasali Pridemage (2X2) 267
+2 Quandrix Command (STX) 217
+1 Quest for Renewal (WWK) 110
+1 Quest for Ula's Temple (WWK) 35
+1 Quick Study (WOE) 65 *F*
+1 Radiate (TOR) 113
+1 Ragavan, Nimble Pilferer (MH2) 138
+1 Raging Ravine (WWK) 141
+1 Raging Ravine (WWK) 141
+2 Rakdos Carnarium (DIS) 178
+1 Rakdos Carnarium (DMC) 226
+3 Rakdos Charm (LCC) 284
+5 Rakdos Signet (LCC) 311
+1 Raksha Golden Cub (C17) 69
+2 Rally of Wings (WAR) 27
+2 Ram Through (IKO) 170
+1 Rampant Growth (8ED) 274
+1 Rampant Growth (M12) 190
+1 Rampant Growth (MIR) 235
+4 Rampant Growth (TMP) 245
+1 Rancor (AFC) 167
+1 Rancor (M13) 185
+1 Ravenous Chupacabra (PLST) RIX-82
+1 Ravenous Sailback (MOM) 202 *F*
+2 Razortide Bridge (MH2) 252
+1 Read the Runes (ONS) 104
+1 Reality Shift (WOC) 104
+1 Realmwalker (KHM) 188
+1 Reanimate (MKC) 137
+2 Reassembling Skeleton (PLST) M19-116
+3 Reckless Wurm (UMA) 144
+1 Reclamation Sage (CMR) 248
+1 Reclamation Sage (KHC) 72
+2 Reclamation Sage (M19) 196
+1 Reconnaissance Mission (IKO) 65
+1 Red Dragon (AFR) 294
+1 Red Sun's Twilight (PONE) 145p
+1 Reef Worm (C21) 127
+1 Reflecting Pool (SHM) 278
+1 Reflections of Littjara (KHM) 73
+1 Reflections of Littjara (LCC) 168
+1 Reins of Power (C16) 96
+1 Reins of Power (STH) 41
+1 Reinterpret (C21) 73
+1 Reject Imperfection (ONE) 67 *F*
+1 Relentless Assault (DDT) 54
+1 Reliquary Tower (LCC) 348
+2 Remorseful Cleric (M19) 33
+1 Remote Isle (DMR) 254 *F*
+1 Remote Isle (USG) 324
+1 Renari, Merchant of Marvels (CLB) 90
+1 Renounce the Guilds (DGM) 5
+1 Reprieve (LTR) 26
+1 Reprocess (USG) 154
+2 Repudiate // Replicate (RVR) 249
+1 Research Thief (NEC) 16
+1 Reservoir Kraken (SNC) 413
+1 Reshape (2XM) 64
+1 Rest in Peace (SS2) 4
+1 Restoration Angel (INR) 299
+1 Restoration Angel (INR) 38
+1 Resurgent Belief (MH2) 26
+1 Resurgent Belief (MH2) 385
+1 Retaliate (5DN) 13
+1 Retrofitter Foundry (DRC) 136
+1 Return of the Wildspeaker (AFC) 168
+1 Return of the Wildspeaker (C21) 205
+1 Return of the Wildspeaker (ELD) 172
+2 Return of the Wildspeaker (LCC) 252
+1 Return of the Wildspeaker (M3C) 242
+1 Revenant (STH) 68
+1 Revival // Revenge (RVR) 241
+1 Rewind (M13) 65
+1 Rhythm of the Wild (RVR) 217
+1 Ria Ivor, Bane of Bladehold (ONE) 214
+2 Ring of Thune (CMR) 468
+1 Rings of Brighthearth (CMR) 335
+1 Ripples of Potential (LCC) 77
+1 Riptide Gearhulk (DFT) 219
+1 Riptide Laboratory (ONS) 322
+1 Risen Reef (M20) 217
+2 Rishkar's Expertise (LCC) 254
+1 Rishkar's Expertise (M3C) 411
+1 Risky Move (ONS) 223
+1 Rite of Passage (5DN) 91
+1 Rite of Replication (C14) 122
+1 Riveteers Overlook (SNC) 255
+1 Roaming Throne (LCI) 258
+5 Rogue's Passage (LCC) 349
+1 Rootbound Crag (DRC) 168
+1 Rootbound Crag (ECC) 163
+1 Rootbound Crag (H09) 32 *F*
+1 Rootbound Crag (XLN) 256
+1 Rotting Regisaur (M20) 111
+1 Royal Treatment (WOE) 183
+3 Ruination (STH) 95
+1 Rule of Law (MRD) 19
+2 Runaway Steam-Kin (GRN) 115
+1 Runic Armasaur (LCC) 256
+1 Ruric Thar, the Unbowed (A25) 216
+1 Rust Elemental (MRD) 234
+1 Ryusei, the Falling Star (C17) 141
+1 Ryusei, the Falling Star (CHK) 185
+1 Sacrifice (3ED) 126
+1 Saheeli's Directive (C18) 26
+1 Saheeli, Sublime Artificer (MOC) 338
+1 Sai, Master Thopterist (CMM) 118
+2 Sai, Master Thopterist (M19) 69
+4 Sakura-Tribe Elder (CHK) 239
+1 Sakura-Tribe Scout (SOK) 144
+1 Sandstone Oracle (CMR) 336
+1 Sanguine Bond (WOT) 35 *F*
+1 Saprazzan Heir (MMQ) 99
+1 Sarkhan's Unsealing (M19) 155
+1 Sarkhan, Soul Aflame (TDC) 301
+1 Saryth, the Viper's Fang (MKC) 185
+1 Satoru, the Infiltrator (OTJ) 298
+1 Savage Beating (DST) 67
+1 Savor the Moment (SHM) 50
+1 Savra, Queen of the Golgari (RVR) 381
+1 Scapegoat (STH) 14
+1 Scavenging Ooze (M21) 204
+1 Scion of Halaster (CLB) 145
+1 Scion of Halaster (CLB) 498 *E*
+1 Scourge of Fleets (CMR) 403
+1 Scourge of Kher Ridges (FUT) 107
+4 Scourge of Valkas (C17) 142
+1 Scourge of the Throne (MKC) 160
+1 Scrap Trawler (AER) 175
+1 Scrawling Crawler (FDN) 132
+1 Scrounging Bandar (CMR) 252 *F*
+1 Sculpting Steel (MOC) 374
+1 Sculpting Steel (MRD) 238
+1 Scythe of the Wretched (MRD) 239
+1 Sea of Clouds (PLST) BBD-84
+1 Seal of Cleansing (PLST) EMA-26
+2 Search for Azcanta // Azcanta, the Sunken Ruin (XLN) 74
+2 Search for Tomorrow (TSP) 216
+1 Search for Tomorrow (WHO) 234
+1 Searslicer Goblin (FDN) 93
+1 Seat of the Synod (C18) 278
+1 Seat of the Synod (MRD) 283
+1 Second Chance (ULG) 41
+3 Second Sunrise (MRD) 20
+1 Secret Rendezvous (STX) 26
+1 Seedborn Muse (MKC) 186
+1 Seedtime (MB2) 73
+1 Seeker of Skybreak (TMP) 254
+1 Seething Song (C21) 179
+1 Seething Song (MRD) 104
+4 Segovian Angel (MH1) 25
+1 Seize the Day (ODY) 220
+1 Selesnya Sanctuary (CMM) 1031
+2 Selesnya Sanctuary (RAV) 281
+1 Selesnya Signet (RVR) 267
+1 Selfless Spirit (CLB) 706
+1 Sequestered Stash (KLD) 248
+1 Seraph of Dawn (CMR) 44 *F*
+1 Serpent of Yawning Depths (THB) 291
+1 Servo Schematic (BRC) 158
+1 Seshiro the Anointed (CHK) 241
+1 Seton, Krosan Protector (ODY) 267
+1 Settle the Score (JMP) 276
+1 Settle the Wreckage (XLN) 34
+1 Shadowmage Infiltrator (NCC) 351
+4 Shambling Ghast (J25) 124
+4 Shapeshifter (TLCC) 1
+1 Shared Triumph (ONS) 53
+1 Shattering Pulse (EXO) 102
+1 Shatterstorm (5ED) 266
+2 Shelter (MH1) 28
+1 Shelter (ODY) 46
+1 Sheoldred's Edict (ONE) 108
+1 Sheoldred, Whispering One (SLD) 211
+1 Shimmer Myr (C16) 269
+1 Shimmer Myr (MOC) 376
+1 Shineshadow Snarl (MOC) 422
+2 Shining Armor (ELD) 29
+1 Shivan Reef (M3C) 375
+1 Shriekmaw (CMA) 68
+1 Shriekmaw (MKC) 139
+1 Sigil of the Empty Throne (ORI) 31
+1 Sigiled Starfish (J25) 357
+1 Sigiled Sword of Valeron (M19) 244
+1 Sign in Blood (M15) 114
+4 Signal Pest (MBS) 131
+1 Silence (M10) 31
+1 Silent Arbiter (5DN) 150
+2 Silver Myr (NEC) 158
+1 Silverback Elder (DMU) 177
+1 Silverback Shaman (CMR) 255
+2 Silverbluff Bridge (MH2) 255
+3 Silvos, Rogue Elemental (ONS) 282
+2 Simian Spirit Guide (TSR) 190
+1 Simic Growth Chamber (CMD) 288
+2 Simic Growth Chamber (DIS) 180
+3 Simic Growth Chamber (LCC) 352
+1 Simic Signet (CM2) 215
+1 Simic Signet (DIS) 166
+4 Simic Signet (LCC) 312
+1 Siren Stormtamer (LCC) 171
+1 Skarrg, the Rage Pits (PCA) 127
+1 Skirge Familiar (MH2) 276 *F*
+1 Skirge Familiar (MH2) 276
+1 Skithiryx, the Blight Dragon (MUL) 17
+1 Skull Prophet (IKO) 206
+3 Skullclamp (C16) 271
+1 Skullclamp (MOC) 379
+1 Skullclamp (PIP) 238
+1 Skyhunter Cub (MRD) 21
+1 Skyhunter Prowler (J22) 246
+1 Skyhunter Skirmisher (C14) 89
+1 Skyscribing (DIS) 32
+1 Skyshroud Claim (NEM) 117
+1 Skyshroud Poacher (NEM) 119
+1 Slagwoods Bridge (MH2) 256
+1 Slinn Voda, the Rising Deep (DOM) 66
+1 Slippery Karst (DMR) 256 *F*
+4 Slumbering Dragon (M13) 148
+1 Smokestack (USG) 309
+1 Smoldering Egg // Ashmouth Dragon (MID) 159
+1 Smoldering Marsh (BFZ) 247
+3 Smothering Abomination (BFZ) 99
+1 Smothering Tithe (RNA) 22
+1 Snap (DMR) 66 *F*
+1 Snap (DMR) 66
+1 Snap (ULG) 43
+1 Snapping Sailback (XLN) 208
+1 Sneak Attack (WOT) 50
+12 Snow-Covered Swamp (CSP) 153
+2 Snow-Covered Swamp (KHM) 280
+34 Snow-Covered Swamp (KHM) 281
+6 Snow-Covered Swamp (KHM) 281 *F*
+8 Snow-Covered Swamp (MH1) 252
+1 Soaring Lightbringer (DSC) 42
+1 Sol Ring (C21) 263
+3 Sol Ring (ONC) 140
+1 Solemn Simulacrum (M21) 239
+1 Solemn Simulacrum (MRD) 245
+1 Solemn Simulacrum (ONC) 141
+1 Solemn Simulacrum (WHO) 246
+1 Songs of the Damned (ICE) 160
+1 Soul Exchange (FEM) 43
+1 Soul Warden (EXO) 21
+1 Soul Warden (MM3) 24
+1 Soul of the Harvest (C14) 215
+1 Soul's Attendant (ROE) 44
+1 Soulherder (MH1) 214
+1 Souls of the Lost (LCI) 121
+1 Spark Double (WAR) 68
+2 Spatial Contortion (OGW) 8
+1 Spawning Kraken (C21) 33
+1 Speaker of the Heavens (M21) 38 *F*
+1 Spellbook (M10) 220
+2 Spelljack (JUD) 51
+1 Sphinx of the Second Sun (MKC) 118
+1 Sphinx's Tutelage (ORI) 76
+1 Spine of Ish Sah (BRC) 162
+1 Spire Garden (CLB) 361
+1 Spire Garden (TMC) 75
+1 Spire of Industry (MKC) 296
+1 Spirit Link (DMR) 274
+1 Spirit Link (DMR) 29
+1 Spirit of Resistance (INV) 38
+1 Spirited Companion (MOC) 208
+2 Spirited Companion (NEO) 38
+1 Splinterfright (INR) 420 *F*
+1 Spreading Plague (INV) 125
+2 Springbloom Druid (KHC) 74
+1 Springbloom Druid (MH1) 181
+1 Springbloom Druid (ZNC) 83
+1 Squee, Goblin Nabob (CMM) 258
+1 Squelch (CHK) 92 *F*
+1 Staff of Compleation (ONE) 242
+1 Staff of Titania (BRC) 27
+1 Starfield Mystic (WOC) 76
+2 Starnheim Courser (J25) 261
+1 Starving Revenant (LCI) 123
+1 Steam Vents (GRN) 257
+1 Steel Golem (WTH) 157
+1 Steel Hellkite (BRC) 163
+1 Steel Hellkite (C14) 273
+1 Steel Overseer (BRC) 164
+2 Steel Overseer (DDF) 44
+1 Steel Overseer (J22) 798
+1 Steely Resolve (ONS) 286
+1 Stenn, Paranoid Partisan (DMU) 320 *F*
+1 Sting, the Glinting Dagger (LTR) 409 *F*
+1 Stinkweed Imp (GK1) 53
+1 Stitch Together (JUD) 72
+1 Stitcher's Supplier (M19) 121
+1 Stomping Ground (GTC) 247
+1 Stoneforge Masterwork (OGW) 166
+1 Storm the Vault // Vault of Catlacan (RIX) 173
+1 Stormclaw Rager (MOM) 254
+1 Stormsurge Kraken (C14) 18
+2 Stormtide Leviathan (CMR) 407
+1 Strionic Resonator (NCC) 381
+1 Structural Assault (SNC) 126 *F*
+1 Struggle for Project Purity (PIP) 39
+1 Sublime Epiphany (M21) 74
+1 Sulfur Falls (DOM) 247
+1 Sulfur Falls (PIP) 294
+1 Summon: Leviathan (FIN) 361
+1 Summoning Station (5DN) 158
+1 Sun Titan (KHC) 34
+1 Sun Titan (MKC) 87
+1 Sun Titan (WOC) 77
+3 Sunken Hollow (BFZ) 249
+1 Sunken Hollow (WHO) 312 *F*
+1 Supreme Verdict (PRTR) 201★ *F*
+1 Supreme Will (CMR) 102 *F*
+1 Surrak and Goreclaw (MOM) 337
+1 Suture Priest (NPH) 25
+2 Swamp (10E) 372
+1 Swamp (10E) 373
+2 Swamp (10E) 375
+1 Swamp (KLD) 256
+1 Swamp (KTK) 258
+1 Swamp (KTK) 261
+2 Swamp (MH3) 501 *F*
+2 Swamp (MH3) 502 *F*
+1 Swamp (ORI) 264
+1 Swamp (SOI) 290
+5 Swamp (UNH) 138
+1 Swan Song (EOC) 46
+1 Swan Song (THS) 65
+1 Swiftfoot Boots (BRR) 121
+6 Swiftfoot Boots (LCC) 314
+1 Swiftwater Cliffs (MOM) 273 *F*
+2 Sword of Vengeance (BLB) 395
+1 Sword of the Animist (E01) 89
+1 Swords to Plowshares (40K) 190
+1 Swords to Plowshares (EMA) 32
+4 Swords to Plowshares (LCC) 137
+1 Swords to Plowshares (ONC) 89
+2 Swords to Plowshares (VOC) 99
+1 Sygg, River Cutthroat (ZNC) 103
+2 Symmetry Matrix (BRO) 252
+1 Syndicate Trafficker (KLD) 101
+1 Syphon Mind (ONS) 175
+1 Syr Alin, the Lion's Claw (ELD) 32
+2 Syr Konrad, the Grim (ELD) 107
+1 Syr Konrad, the Grim (PLST) ELD-107
+1 Tainted Aether (USG) 161
+3 Tainted Field (LCC) 356
+3 Tainted Strike (SOM) 80
+1 Tainted Wood (ONC) 168
+4 Take Inventory (EMN) 76
+1 Talisman of Conviction (CMM) 978
+1 Talisman of Conviction (WHO) 247
+2 Talisman of Creativity (WHO) 248
+3 Talisman of Curiosity (WHO) 249
+4 Talisman of Dominance (MRD) 253
+4 Talisman of Hierarchy (LCC) 315
+1 Talisman of Progress (LTC) 286
+1 Talisman of Progress (MKC) 243
+1 Tangle Wire (NEM) 139
+1 Tanglepool Bridge (DRC) 175
+1 Tanglepool Bridge (MH2) 257 *F*
+2 Taniwha (MIR) 95
+1 Tarrian's Journal // The Tomb of Aclazotz (LCI) 371
+3 Tattered Mummy (GN2) 34
+1 Tatyova, Benthic Druid (CMM) 358
+2 Tatyova, Benthic Druid (LCC) 290
+5 Taurean Mauler (C16) 135
+1 Taurean Mauler (HOP) 67
+1 Teferi's Ageless Insight (M21) 76
+1 Teferi's Puzzle Box (8ED) 316
+1 Teferi, Master of Time (M21) 290
+1 Teferi, Who Slows the Sunset (MID) 245
+2 Telling Time (RAV) 69
+1 Temple Bell (M11) 217
+1 Temple of Deceit (BRC) 205
+1 Temple of Enlightenment (THB) 246
+1 Temple of Mystery (M20) 255
+1 Temple of Silence (CLB) 924
+1 Temple of Triumph (CMM) 1047
+1 Temple of the False God (C21) 326
+2 Temple of the False God (LCC) 359
+1 Temple of the False God (SCG) 143
+1 Tempt with Vengeance (CMM) 263
+1 Temur Ascendancy (TDC) 305
+1 Temur Battlecrier (TDM) 228 *F*
+1 Tendershoot Dryad (RIX) 147
+1 Terastodon (WWK) 115
+1 Terminate (ARB) 46
+1 Terminate (DMC) 172
+1 Terramorphic Expanse (40K) 301
+1 Terramorphic Expanse (C19) 281
+1 Terramorphic Expanse (CMR) 357
+1 Terramorphic Expanse (JMP) 78
+4 Terramorphic Expanse (LCC) 360
+1 Terramorphic Expanse (ONE) 261
+1 Terravore (ODY) 278
+1 Terror (P05) 2
+1 Terror of the Peaks (M21) 164
+1 Tetravus (REN) 161
+1 Tezzeret's Gambit (C16) 99
+1 Tezzeret's Gambit (STA) 21
+1 Tezzeret, Agent of Bolas (MBS) 97
+1 Tezzeret, Master of the Bridge (WAR) 275 *F*
+1 Thalia, Guardian of Thraben (VOW) 38
+1 Thallid Soothsayer (DOM) 107
+1 Thassa's Oracle (THB) 73
+1 Thassa, God of the Sea (LCC) 176
+1 The Akroan War (THB) 124
+1 The Bath Song (LTR) 40
+1 The Cauldron of Eternity (ELD) 82
+1 The Chain Veil (CMM) 943
+1 The Council of Four (CLB) 530 *E*
+1 The Elder Dragon War (DMU) 121
+1 The Elderspell (WAR) 89 *F*
+2 The Eldest Reborn (C19) 131
+1 The Eldest Reborn (CMM) 867
+1 The Eldest Reborn (DOM) 90
+1 The Eternal Wanderer (ONE) 11
+1 The Filigree Sylex (ONE) 227
+1 The Gitrog Monster (INR) 489
+1 The Hunter Maze (ONE) 253
+1 The Master of Keys (DSC) 4 *F*
+1 The Meathook Massacre (INR) 486 *F*
+1 The Mending of Dominaria (ZNC) 74
+1 The Mycosynth Gardens (ONE) 256
+1 The Mycotyrant (LCI) 305
+1 The Scorpion God (HOU) 146
+2 The Surgical Bay (ONE) 260 *F*
+1 The Watcher in the Water (LTR) 75
+1 The Weatherseed Treaty (DMU) 188 *F*
+1 Theft of Dreams (P02) 55
+1 Thespian's Stage (WHO) 323
+1 Thieves' Auction (MMQ) 218
+4 Thieving Skydiver (LCC) 177
+2 Thirst for Discovery (DBL) 352
+1 Thirst for Knowledge (2XM) 71
+1 Thirst for Knowledge (BRC) 96
+1 Thopter Assembly (C18) 226
+1 Thopter Assembly (PMBS) 140★ *F*
+2 Thopter Engineer (C21) 181
+2 Thopter Engineer (ORI) 165
+1 Thopter Shop (BRC) 19
+1 Thopter Shop (BRC) 66
+1 Thopter Spy Network (ORI) 79
+1 Thopter Squadron (EXO) 140
+1 Thornglint Bridge (MH2) 258
+1 Thornwood Falls (IKO) 256
+1 Thought Monitor (MKC) 121
+2 Thought Vessel (MKC) 245
+1 Thousand Moons Smithy // Barracks of the Thousand (LCI) 39 *F*
+1 Thrakkus the Butcher (CLB) 551 *E*
+2 Thran Dynamo (CMM) 658
+1 Thran Foundry (UDS) 140
+2 Thrashing Brontodon (M21) 209
+1 Threefold Thunderhulk (LCI) 390
+2 Thrill of Possibility (M21) 165
+3 Thriving Bluff (LCC) 361
+1 Thriving Grove (AFC) 268
+2 Thriving Grove (LCC) 362
+2 Thriving Heath (LCC) 363
+1 Thriving Isle (AFC) 270
+2 Thriving Isle (LCC) 364
+2 Thriving Moor (LCC) 365
+1 Thrun, Breaker of Silence (ONE) 331
+5 Thunderbreak Regent (DTK) 162
+1 Thundering Raiju (NEO) 166 *F*
+1 Tilonalli's Summoner (RIX) 121
+1 Time Wipe (WHO) 478 *F*
+1 Tishana's Tidebinder (LCI) 81
+1 Titania's Song (4ED) 276
+1 Tolarian Kraken (M21) 80
+1 Tolarian Terror (DMU) 72
+2 Tolarian Terror (FDN) 167
+1 Tolarian Winds (USG) 104
+1 Tombstone Stairwell (MIR) 149
+1 Tooth and Nail (MRD) 134
+1 Tooth of Ramos (MMQ) 313
+1 Torbran, Thane of Red Fell (ELD) 147
+1 Tormented Soul (M13) 111 *F*
+1 Tornado Elemental (C14) 222
+1 Toski, Bearer of Secrets (KHM) 197
+1 Tower of the Magistrate (MMQ) 330
+1 Towering Gibbon (J22) 46
+1 Toxic Deluge (CMM) 191
+1 Trade Secrets (ONS) 118
+1 Trading Post (M13) 220
+1 Trading Post (M14) 225
+1 Tragic Slip (CMM) 192
+1 Tragic Slip (J25) 496
+1 Trailblazer's Boots (ONC) 144
+1 Training Center (CMM) 434
+1 Tranquil Cove (MOM) 275
+1 Trash for Treasure (2XM) 148
+1 Trash for Treasure (C16) 136
+1 Trash for Treasure (MRD) 109
+1 Traxos, Scourge of Kroog (BRC) 170
+1 Traxos, Scourge of Kroog (DMC) 195
+1 Treasure Chest (AFR) 395 *F*
+3 Treasure Nabber (LTC) 230
+1 Treasure Vault (DRC) 180
+1 Tree Monkey (9ED) 275
+1 Tree of Tales (HOP) 140
+1 Treetop Village (GVL) 27
+1 Trench Behemoth (CMR) 366
+1 Triplicate Titan (DRC) 143
+1 Triskaidekaphile (MID) 81
+1 Triskelion (MRD) 269 *F*
+1 Troll Ascetic (CM2) 146
+1 Tromokratis (CMR) 408
+1 Tsabo's Web (INV) 317
+1 Twilight Prophet (CMM) 193
+1 Twilight Prophet (RIX) 88
+1 Twilight's Call (INV) 130
+1 Twist Allegiance (BOK) 120
+1 Tyvar's Stand (ONE) 190
+1 Tyvar, Jubilant Brawler (ONE) 218
+1 Uba Mask (CHK) 272
+1 Ugin, the Spirit Dragon (FRF) 1
+1 Uktabi Kong (UNH) 115
+2 Uktabi Orangutan (6ED) 260
+1 Uktabi Orangutan (VIS) 123
+1 Umezawa's Jitte (V16) 14 *F*
+1 Unburial Rites (2X2) 95
+2 Undead Augur (J22) 482
+1 Underground River (5ED) 426
+1 Undermine (SCD) 254
+1 Underworld Connections (RTR) 83
+1 Underworld Dreams (8ED) 168
+3 Unholy Grotto (ONS) 327
+1 Unidentified Hovership (DSK) 37
+2 Unnatural Restoration (ONE) 191
+1 Unnatural Selection (APC) 32
+2 Unsubstantiate (M21) 82
+1 Untimely Malfunction (DSK) 161 *F*
+1 Unwinding Clock (C18) 228
+1 Ureni of the Unwritten (TDC) 9 *F*
+2 Urza's Mine (5ED) 427
+1 Urza's Mine (8ED) 328
+1 Urza's Mine (CHR) 114a
+1 Urza's Power Plant (5ED) 428
+1 Urza's Power Plant (8ED) 329
+1 Urza's Power Plant (CHR) 115c
+1 Urza's Tower (5ED) 429
+1 Urza's Tower (8ED) 330
+1 Urza's Tower (CHR) 116d
+1 Urza, Lord High Artificer (DMR) 296
+1 Utopia Sprawl (A25) 192
+1 Utopia Sprawl (DIS) 99
+1 Utopia Sprawl (PLST) DIS-99
+1 Utopia Sprawl (RVR) 159
+1 Utter End (C21) 232
+1 Utvara Hellkite (C17) 144
+2 Valakut Exploration (ZNR) 175
+1 Valki, God of Lies // Tibalt, Cosmic Impostor (KHM) 308
+1 Valkyrie Harbinger (KHM) 374
+1 Valorous Stance (INR) 352 *F*
+1 Valorous Stance (INR) 352
+1 Vampiric Rites (BFZ) 124
+1 Vampiric Tutor (6ED) 161
+1 Vandalblast (AFC) 148
+1 Vandalblast (VOC) 152
+1 Vanquish the Horde (INR) 302
+1 Vapor Snag (PLST) MM2-66
+1 Vat of Rebirth (ONE) 113
+1 Vault of Whispers (HOP) 141
+2 Vault of Whispers (MRD) 286
+1 Vault of the Archangel (LCC) 367
+2 Vedalken Archmage (MRD) 55
+1 Venerable Knight (ELD) 35
+1 Vengeful Bloodwitch (FDN) 76
+1 Venser, Shaper Savant (FUT) 46
+1 Verdant Catacombs (ZEN) 229
+1 Vernal Bloom (7ED) 281
+1 Vesuva (V12) 14 *F*
+1 Vexing Devil (UMA) 154
+2 Viashino Pyromancer (M19) 166
+2 Victim of Night (ISD) 124
+3 Victimize (C14) 169
+1 Victimize (CMM) 195
+2 Victimize (CMR) 157
+1 Victimize (MH3) 278
+1 Victory Chimes (C21) 274
+2 Vigor (BBD) 215
+1 Vile Entomber (FDN) 616
+1 Vile Entomber (MH2) 108 *F*
+2 Village Rites (LCC) 212
+1 Village Rites (STA) 35
+1 Vindicate (BRC) 131
+1 Vindicate (MH2) 294
+1 Vine Trellis (MMQ) 285
+1 Vineglimmer Snarl (STX) 274
+1 Violent Eruption (C19) 154
+1 Viridian Revel (SOM) 132
+1 Virtue of Knowledge // Vantress Visions (WOE) 76
+1 Viscera Seer (CMR) 158
+2 Viscera Seer (LCC) 213
+1 Vitalize (WTH) 145
+1 Vorinclex // The Grand Evolution (MOM) 213
+1 Voyager Staff (RVR) 271
+1 Vraska Joins Up (OTJ) 366
+1 Vraska, Betrayal's Sting (ONE) 326 *F*
+1 Vronos, Masked Inquisitor (CMM) 729
+1 Wake the Past (C21) 75
+1 Wall of Blossoms (JMP) 442
+1 Wall of Nets (EXO) 24
+1 Wand of Vertebrae (GRN) 242
+1 War Room (MKC) 310
+2 Wastes (CMM) 1055
+3 Wastes (EOC) 191
+1 Wastes (FIN) 309
+5 Wastes (OGW) 183
+7 Wastes (OGW) 184
+1 Watery Grave (GTC) 249
+4 Wayfarer's Bauble (MM2) 234
+1 Wayfarer's Bauble (WOC) 151
+1 Wear // Tear (CMR) 456
+1 Wear // Tear (DMC) 174
+1 Wear // Tear (PIP) 222
+1 Whelming Wave (CMR) 409
+2 Whisper, Blood Liturgist (DOM) 111
+1 Whispersilk Cloak (10E) 345
+1 Wiccan, Rising Magician (MSH) 83
+1 Wild Growth (DMR) 184
+1 Wild Growth (ICE) 277
+1 Wild Growth (MKC) 195
+1 Wild Mongrel (ODY) 283
+4 Wild Pair (CN2) 196
+1 Wildfire (USG) 228
+1 Will-o'-the-Wisp (9ED) 169
+1 Wily Bandar (J22) 739
+1 Wily Bandar (KLD) 175
+3 Windborn Muse (LGN) 28
+1 Windcrag Siege (PTDM) 235p *F*
+1 Windfall (C16) 104
+1 Winding Constrictor (PIP) 223
+1 Wishclaw Talisman (ELD) 110
+1 Witch's Cottage (ELD) 249
+1 Withering Gaze (9ED) 113
+1 Witty Roastmaster (SNC) 131
+1 Wizards' School (HML) 115
+1 Woe Strider (THB) 123 *F*
+1 Wondrous Crucible (BRC) 67
+1 Wood Elves (LTC) 263
+1 Wooded Foothills (KTK) 249
+1 Woodfall Primus (UMA) 195
+1 Woodland Stream (C19) 286
+1 Workhorse (EXO) 142
+1 Worldgorger Dragon (DMR) 334
+1 Worn Powerstone (LCC) 120
+1 Wrath of God (EMA) 38
+1 Wrath of God (PTC) bl58sb
+1 Wrong Turn (CMR) 107
+1 Xander's Lounge (SNC) 260
+1 Xander's Lounge (SNC) 358
+2 Xenagos, the Reveler (CLB) 853
+1 Xolatoyac, the Smiling Flood (LCC) 8
+1 Yahenni, Undying Partisan (LCC) 214
+1 Yarok, the Desecrated (M20) 220
+1 Yavimaya Coast (BLC) 355
+1 Yavimaya Coast (C19) 287
+1 Yavimaya Coast (C20) 322
+1 Yavimaya Steelcrusher (DMU) 152 *F*
+1 Yavimaya, Cradle of Growth (MH2) 261
+1 Yavimaya, Cradle of Growth (MH2) 261
+1 Yawgmoth's Agenda (INV) 135
+1 Yawgmoth's Vile Offering (DOM) 114
+1 Yorion, Sky Nomad (MB2) 94
+1 Young Pyromancer (2X2) 364
+1 Youthful Valkyrie (FDN) 149
+2 Youthful Valkyrie (KHM) 382
+1 Zealot's Conviction (ONE) 39
+1 Zenith Chronicler (ONE) 246
+1 Ziatora's Proving Ground (PSNC) 261p
+1 Zodiac Monkey (9ED) 285
+1 Zopandrel, Hunger Dominus (ONE) 315
+1 Zulaport Cutthroat (BFZ) 126
+1 Zulaport Cutthroat (CLB) 775
+1 Zur the Enchanter (DMR) 206
+1 Zur, Eternal Schemer (DMU) 228
+
+[Talrand, Sky Summoner]
+1 Academy Wall (DMU) 41
+1 Aetherize (ZNC) 23
+1 Anticipate (M20) 45
+1 Archmage Emeritus (STX) 37
+1 Artificer's Epiphany (DDU) 36
+1 Behold the Multiverse (KHM) 46
+1 Blink of an Eye (DOM) 46
+1 Brainstorm (A25) 46
+1 Capsize (TMP) 55
+1 Clairvoyance (ICE) 63
+1 Commander's Sphere (LCC) 301
+1 Counterspell (DMR) 45
+1 Curate (STX) 40
+1 Curse of the Swine (LCC) 150
+1 Depart the Realm (KHM) 53
+1 Desert of the Mindful (C21) 287
+1 Disdainful Stroke (KHM) 54
+1 Distorting Wake (C14) 107
+1 Drake Haven (C20) 110
+1 Dream Fracture (CNS) 95
+1 Echoing Truth (DMC) 109
+1 Experimental Augury (ONE) 49
+1 Fact or Fiction (WOC) 90
+1 Foil (UMA) 55
+1 Forbid (EXO) 35
+1 Frantic Search (WOC) 93
+1 Gush (MMQ) 82
+1 Gust of Wind (IKO) 54
+1 Hinder (2XM) 54
+1 Impulse (BBD) 119
+1 Into the Roil (CMR) 397
+32 Island (DDO) 61
+1 Jace's Sanctum (C19) 88
+1 Junk Winder (MOC) 225
+1 Lonely Sandbar (C21) 298
+1 Mission Briefing (GRN) 44
+1 Mystic Reflection (KHM) 69
+1 Negate (M20) 69
+1 Opt (M21) 59
+1 Perilous Research (CMD) 54
+1 Ponder (NCC) 229
+1 Portent (C18) 97
+1 Precognition Field (DOM) 61
+1 Preordain (NCC) 230
+1 Pull from Tomorrow (MOC) 230
+1 Ravenform (LCC) 167
+1 Rebuild (ULG) 40
+1 Reliquary Tower (LCC) 348
+1 Remote Isle (USG) 324
+1 Resculpt (CMM) 115
+1 Rewind (M21) 63
+1 Rise from the Tides (UMA) 67
+1 Run Away Together (WOC) 108
+1 Serum Visions (CN2) 120
+1 Shore Up (DMU) 64
+1 Sky Diamond (VOC) 167
+1 Skywise Teachings (IMA) 73
+1 Sleight of Hand (UMA) 70
+1 Sol Ring (LCC) 313
+1 Stormtide Leviathan (CMR) 407
+1 Stroke of Genius (C15) 108
+1 Swiftfoot Boots (LCC) 314
+1 Talrand, Sky Summoner (CMM) 124
+1 Temple of the False God (LCC) 359
+1 Thirst for Meaning (THB) 74
+1 Thought Vessel (CMM) 414
+1 Treasure Cruise (NCC) 237
+1 Winged Words (M20) 80
+1 Wizard's Retort (DOM) 75
+
+[Zugänge 14.11.2026]
+1 Agent of Treachery (M20) 43
+1 Ayara, First of Locthwain (ELD) 75
+1 Bloodline Recollector (FRA) 49
+1 Goblin Bombardment (TMP)
+1 Grand Abolisher (CMM) 27 *F*
+1 Hall of Heliod's Generosity (MH1) 241
+1 Legion's Landing (XLN) 22

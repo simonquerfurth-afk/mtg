@@ -79,9 +79,9 @@
 1 Outpost Siege (BLC) 199
 
 [LÄNDER]
-1 War Room (MKC) 310
+1 War Room (MKC) 310 #fehlt
 
-[SIDEBOARD]
+[INCLUDES]
 1 Castle Embereth (TDC) 347
 1 Dwarven Mine (ELD) 243
 1 Forgotten Cave (BLC) 305

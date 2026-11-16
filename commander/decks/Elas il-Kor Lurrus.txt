@@ -1,7 +1,8 @@
-// COMMANDER
+[COMMANDER]
 1 Elas il-Kor, Sadistic Pilgrim (DMU) 297
 1 Lurrus of the Dream-Den (MUL) 51
 
+[DECK]
 1 Accursed Marauder (MH3) 80
 1 Amalia Benavides Aguirre (LCI) 221
 1 Animate Dead (3ED) 93
@@ -68,7 +69,7 @@
 1 Wrath of God (PTC) bl58sb
 1 Zulaport Cutthroat (CLB) 775
 
-// SIDEBOARD
+[INCLUDES]
 1 Angelic Renewal (UMA) 10
 1 Bitterbloom Bearer (ECL) 88
 1 Hidden Stockpile (2XM) 201

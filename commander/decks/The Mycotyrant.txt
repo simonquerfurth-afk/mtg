@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 The Mycotyrant (LCI) 305
 
+[DECK]
 1 Accursed Marauder (MH3) 80
 1 Aftermath Analyst (MKM) 148 *F*
 1 Altar of Dementia (MH1) 218
@@ -83,7 +84,7 @@
 1 Woe Strider (THB) 123 *F*
 1 Wooded Foothills (MH3) 236
 
-// SIDEBOARD
+[INCLUDES]
 1 Boseiju, Who Endures (PNEO) 266p
 1 Exploration Broodship (EOC) 14
 1 Flare of Malice (MH3) 95

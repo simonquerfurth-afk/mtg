@@ -107,5 +107,5 @@
 1 Urborg, Tomb of Yawgmoth (PLC) 165
 1 Watery Grave (UNF) 278
 
-[SIDEBOARD]
+[INCLUDES]
 1 Bribery (SLD) 1786 *F*
