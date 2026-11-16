@@ -40,6 +40,7 @@ In der Deckliste der App steht vor jedem Namen ein Statuspunkt:
 
 ## Proxies
 - Proxies sind für unverhältnismäßig teure Einzelkarten okay.
+- Proxy-Druckliste = fehlende Karten (nicht `#proxy`), abzüglich freier Originale in der Sammlung. Frei ist ein Original, wenn es in keiner Liste als Original verbaut ist (Cuts zählen als frei). Solche Karten werden aus dem Binder eingesetzt statt gedruckt.
 
 ## Änderungen
 - Beschlossene Deckänderungen trägt Claude direkt in der App ein und aktualisiert danach die Backup-Dateien im Repo (Commit mit kurzer Beschreibung der Änderung).
