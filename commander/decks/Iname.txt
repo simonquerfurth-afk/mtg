@@ -3,17 +3,19 @@
 
 [DECK]
 1 Akuta, Born of Ash (SOK) 61
+1 Attrition
 1 Beseech the Queen (V16) 1 *F*
-1 Black Market Connections (ACR) 87
+1 Black Market Connections (ACR) 87 #proxy
 1 Bloodghast (ZEN) 83
 1 Bubbling Muck (UDS) 54
+1 Butcher of Malakir
 1 Cabal Coffers (TOR) 139
 1 Cabal Stronghold (DOM) 238
 1 Changeling Outcast (MH1) 82
-1 Cover of Darkness (ONS) 133
 1 Crypt Ghast (GTC) 61
 1 Crypt of Agadeem (ZEN) 212
 1 Dark Ritual (ITP) 19
+1 Dawn of the Dead
 1 Dead of Winter (MH1) 85
 1 Diabolic Intent (PLS) 42
 1 Eerie Soultender (DMU) 92 *F*
@@ -22,7 +24,6 @@
 1 Feldon's Cane (CHR) 97
 1 Final Parting (DOM) 93
 1 Finale of Eternity (WAR) 91
-1 Ghost-Lit Stalker (GVL) 34
 1 Graveborn Muse (LGN) 73
 1 Gravelighter (NEO) 98
 1 Graveshifter (MH1) 94
@@ -61,7 +62,6 @@
 1 Starving Revenant (LCI) 123
 1 Stitch Together (JUD) 72
 1 Syr Konrad, the Grim (ELD) 107
-1 Tainted Strike (SOM) 80
 1 Thran Foundry (UDS) 140
 1 Tombstone Stairwell (MIR) 149
 1 Tormented Soul (M13) 111 *F*
@@ -74,5 +74,11 @@
 1 Witch's Cottage (ELD) 249
 
 [INCLUDES]
+1 Ayara, First of Locthwain #original
+1 Infernal Grasp
 1 Jet Medallion (MH3) 292
 1 Patriarch's Bidding (ONS) 161
+1 Shirei, Shizo's Caretaker
+
+[CUTS]
+1 Ghost-Lit Stalker (GVL) 34

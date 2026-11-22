@@ -3,14 +3,14 @@
 
 [DECK]
 1 Alseid of Life's Bounty (PLST) THB-1
-1 Arcane Denial (PLST) OTC-89
+1 Arcane Denial (PLST) OTC-89 #proxy
 1 Arcane Sanctum (C18) 232
 1 Arcane Signet (LCC) 299
 1 Archetype of Imagination (C18) 81
 1 Azorius Signet (DIS) 159
 1 Banishing Light (KHC) 19
 1 Banishment (CLB) 8
-1 Bojuka Bog (ONC) 145
+1 Bojuka Bog (ONC) 145 #proxy
 1 Choked Estuary (MKC) 254
 1 Cleansing Meditation (TOR) 3
 1 Command Tower (CMA) 245
@@ -36,7 +36,7 @@
 1 Isolated Chapel (PIP) 269
 1 Mesa Enchantress (M12) 25
 1 Mirrormade (ELD) 55
-1 Mystic Remora (ICE) 87
+1 Mystic Remora (ICE) 87 #proxy
 1 Opalescence (UDS) 13
 1 Orzhov Signet (GPT) 155
 1 Phyrexian Arena (CN2) 144
@@ -51,7 +51,7 @@
 1 Shineshadow Snarl (SOC) 403
 1 Sigil of the Empty Throne (ORI) 31
 1 Soaring Lightbringer (DSC) 42
-1 Sphere of Safety (RTR) 24
+1 Sphere of Safety (RTR) 24 #proxy
 1 Spirited Companion (NEO) 38
 1 Starfield Mystic (WOC) 76
 1 Stenn, Paranoid Partisan (DMU) 320

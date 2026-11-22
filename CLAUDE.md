@@ -9,6 +9,7 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 - `commander/decks/` – fertige Commander-Decks
 - `commander/builds/` – unfertige, noch nicht gespielte Commander-Builds
 - `andere-formate/` – Nicht-Commander-Decks (Dandân, 60-Karten-Builds mit Präfix „[Build]“)
+- `kuechentischdecks/` – Küchentischdecks (60 Karten)
 - `cube/Cube.txt` – Cube-Liste
 - `notizen/projektnotizen.md` – bisherige Entscheidungen und Deck-Konzepte
 - `tools/backup.py` – schreibt einen Datenbank-Dump der App als Importdateien ins Repo

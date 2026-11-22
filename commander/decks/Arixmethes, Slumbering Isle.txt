@@ -40,7 +40,7 @@
 1 Lorthos, the Tidemaker (ZEN) 53
 1 Merfolk Looter (EMA) 61
 1 Mikokoro, Center of the Sea (C21) 302
-1 Misty Rainforest (MH2) 477
+1 Misty Rainforest (MH2) 477 #proxy
 1 Mosswort Bridge (C20) 291
 1 Mystic Remora (TLE) 16
 1 Nadir Kraken (NCC) 228

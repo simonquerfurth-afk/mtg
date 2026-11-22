@@ -12,8 +12,9 @@ from collections import defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SECTEXT = {"SIDEBOARD": "INCLUDES", "MAYBEBOARD": "CUTS"}
 FOLDER = {"commander": "commander/decks", "build": "commander/builds",
-          "andere": "andere-formate", "andere-build": "andere-formate"}
-MANAGED = ["commander/decks", "commander/builds", "andere-formate"]
+          "andere": "andere-formate", "andere-build": "andere-formate",
+          "dandan": "andere-formate", "kuchentischdecks": "kuechentischdecks"}
+MANAGED = ["commander/decks", "commander/builds", "andere-formate", "kuechentischdecks", "sonstige"]
 STTEXT = {"o": "original", "p": "proxy", "m": "fehlt"}
 
 
@@ -56,7 +57,8 @@ def path_for(d):
         return "cube/Cube.txt"
     if d["category"] == "andere-build":
         name = "[Build] " + name
-    return f"{FOLDER[d['category']]}/{name}.txt"
+    folder = FOLDER.get(d["category"]) or f"sonstige/{d['category']}"
+    return f"{folder}/{name}.txt"
 
 
 def front(n):
@@ -77,7 +79,7 @@ def main(dump):
         open(os.path.join(ROOT, rel), "w", encoding="utf-8").write(deck_text(d))
         written.add(rel)
     for folder in MANAGED:
-        for p in glob.glob(os.path.join(ROOT, folder, "*.txt")):
+        for p in glob.glob(os.path.join(ROOT, folder, "**", "*.txt"), recursive=True):
             rel = os.path.relpath(p, ROOT)
             if rel not in written:
                 os.remove(p)

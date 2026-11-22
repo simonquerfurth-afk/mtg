@@ -8,10 +8,10 @@
 1 Avoid Fate (TSB) 73
 1 Basilisk Collar (FDN) 669
 1 Beast Within (ONC) 104
-1 Berserk (SOA) 50
+1 Berserk (SOA) 50 #proxy
 1 Bind (INV) 182
-1 Blackblade Reforged (DMC) 178
-1 Bloodforged Battle-Axe (MOC) 349
+1 Blackblade Reforged (DMC) 178 #proxy
+1 Bloodforged Battle-Axe (MOC) 349 #proxy
 1 Brass Squire (CMR) 460
 1 Buried Ruin (BRC) 177
 1 Dead-Iron Sledge (MRD) 162
@@ -19,14 +19,14 @@
 1 Eternal Witness (5DN) 86
 1 Fireshrieker (FDN) 674
 29 Forest (SOS) 280
-1 Hammer of Nazahn (CMM) 388
-1 Heroic Intervention (CMM) 295
+1 Hammer of Nazahn (CMM) 388 #proxy
+1 Heroic Intervention (CMM) 295 #proxy
 1 Hunter's Insight (CMM) 296
-1 Inventors' Fair (KLD) 247
+1 Inventors' Fair (KLD) 247 #proxy
 1 Krosan Grip (TSR) 214
 1 Kusari-Gama (CHK) 260
 1 Lure (IMA) 175
-1 Mithril Coat (LTR) 245
+1 Mithril Coat (LTR) 245 #proxy
 1 Mosswort Bridge (C20) 291
 1 Nature's Lore (P02) 135
 1 Nature's Will (WOT) 57
@@ -41,17 +41,17 @@
 1 Search for Tomorrow (TSP) 216
 1 Seedtime (MB2) 73
 1 Seeker of Skybreak (TMP) 254
-1 Shadowspear (PTHB) 236p
+1 Shadowspear (PTHB) 236p #proxy
 1 Silent Arbiter (5DN) 150
 1 Staff of Titania (BRC) 27
 1 Swiftfoot Boots (LCC) 314
-1 Sword of Feast and Famine (2XM) 296
-1 Sword of Fire and Ice (2XM) 297
-1 Sword of Forge and Frontier (ONE) 244
-1 Sword of Hearth and Home (MH2) 238
-1 Sword of War and Peace (2XM) 300
-1 Sword of the Animist (E01) 89
-1 Three Visits (SOC) 289
+1 Sword of Feast and Famine (2XM) 296 #proxy
+1 Sword of Fire and Ice (2XM) 297 #proxy
+1 Sword of Forge and Frontier (ONE) 244 #proxy
+1 Sword of Hearth and Home (MH2) 238 #proxy
+1 Sword of War and Peace (2XM) 300 #proxy
+1 Sword of the Animist (E01) 89 #proxy
+1 Three Visits (SOC) 289 #proxy
 1 Trailblazer's Boots (ONC) 144
 1 Umezawa's Jitte (V16) 14 *F*
 1 Vigor (BBD) 215

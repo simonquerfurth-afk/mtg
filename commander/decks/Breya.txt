@@ -28,6 +28,7 @@
 1 Sai, Master Thopterist (M19) 69
 1 Scrap Trawler (AER) 175
 1 Solemn Simulacrum (ONC) 141
+1 Steel Hellkite (BRC) 163
 1 Thopter Assembly (PMBS) 140★ *F*
 1 Thought Monitor (MKC) 121
 1 Urza, Lord High Artificer (DMR) 296
@@ -40,7 +41,7 @@
 1 Dimir Signet (LCC) 302
 1 Ichor Wellspring (BRR) 84
 1 Izzet Signet (LCC) 306
-1 Krark-Clan Ironworks (5DN) 134
+1 Krark-Clan Ironworks (5DN) 134 #proxy
 1 Lightning Greaves (DRC) 55
 1 Mind Stone (C14) 250
 1 Mycosynth Wellspring (C21) 252
@@ -48,7 +49,7 @@
 1 Oni-Cult Anvil (NEO) 230
 1 Retrofitter Foundry (DRC) 136
 1 Sculpting Steel (MRD) 238
-1 Servo Schematic (AER) 176
+1 Servo Schematic (BRC) 158
 1 Skullclamp (C16) 271
 1 Spine of Ish Sah (BRC) 162
 1 Talisman of Creativity (WHO) 248
@@ -67,7 +68,7 @@
 [HEXEREIEN]
 1 Dance of the Manse (NEC) 136
 1 Trash for Treasure (MRD) 109
-1 Vandalblast (AFC) 148
+1 Vandalblast (AFC) 148 #proxy
 
 [VERZAUBERUNGEN]
 1 Mechanized Production (J22) 320
@@ -101,7 +102,7 @@
 2 Swamp (MSH) 292
 1 Terramorphic Expanse (JMP) 78
 1 The Mycosynth Gardens (ONE) 256
-1 Underground River (5ED) 426
+1 Underground River (FRC) 87 #proxy
 1 Vault of Whispers (MRD) 286
 1 Xander's Lounge (SNC) 260
 

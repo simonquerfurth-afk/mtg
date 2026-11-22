@@ -64,7 +64,7 @@
 1 Platoon Dispenser (BRO) 36
 1 Power Depot (MH2) 251
 1 Relentless Assault (DDT) 54
-1 Retrofitter Foundry (DRC) 136
+1 Retrofitter Foundry (DRC) 136 #proxy
 1 Rogue's Passage (LCC) 349
 1 Rustvale Bridge (PIP) 285
 1 Saheeli's Directive (C18) 26

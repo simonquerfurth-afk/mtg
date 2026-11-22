@@ -2,7 +2,7 @@
 1 Jace Beleren (CMM) 850
 1 Kaito, Dancing Shadow (ONE) 204
 1 Karn, Scion of Urza (DOM) 1
-1 Saheeli, Sublime Artificer (DRC) 119
+1 Saheeli, Sublime Artificer (DRC) 119 #proxy
 1 Xenagos, the Reveler (CLB) 853
 
 [KREATUREN]
@@ -35,15 +35,15 @@
 1 Dargo, the Shipwrecker (CMR) 172
 1 Deathbonnet Sprout (MID) 181
 1 Dire Fleet Daredevil (OTC) 162
-1 Doom Whisperer (GRN) 69
+1 Doom Whisperer (GRN) 69 #proxy
 1 Doomed Necromancer (AFC) 98
 1 Downwind Ambusher (BLB) 92
 1 Drakuseth, Maw of Flames (FDN) 193
-1 Drumbellower (SOC) 143
+1 Drumbellower (SOC) 143 #proxy
 1 Dualcaster Mage (C21) 165
 1 Duplicant (CMM) 946
 1 Enclave Cryptologist (ROE) 66
-1 Endrek Sahr, Master Breeder (MM2) 82
+1 Endrek Sahr, Master Breeder (MM2) 82 #proxy
 1 Eternal Witness (CM2) 136
 1 Falkenrath Noble (DSC) 140
 1 Feldon of the Third Path (MOC) 277
@@ -62,7 +62,7 @@
 1 Goblin Guide (ZEN) 126
 1 Gold Myr (NEC) 153
 1 Golgari Grave-Troll (RVR) 144
-1 Grave Titan (ECC) 74
+1 Grave Titan (ECC) 74 #proxy
 1 Grimgrin, Corpse-Born (MUL) 41
 1 Halo Forager (WOC) 139
 1 Hangarback Walker (SOC) 348
@@ -85,7 +85,7 @@
 1 Kiki-Jiki, Mirror Breaker (IMA) 136
 1 Krenko, Tin Street Kingpin (DMC) 124
 1 Leaden Myr (HOP) 116
-1 Leonin Warleader (M19) 23
+1 Leonin Warleader (M19) 23 #proxy
 1 Living Hive (HOP) 75
 1 Lotleth Troll (2X2) 245
 1 Mayhem Devil (EOC) 121
@@ -101,10 +101,10 @@
 1 Myr Battlesphere (TDC) 322
 1 Nadir Kraken (MKC) 112
 1 Necrogoyf (M3C) 202
-1 Neheb, the Eternal (CMM) 678
+1 Neheb, the Eternal (CMM) 678 #proxy
 1 Nemata, Primeval Warden (DMU) 209
 1 Nether Traitor (SOC) 220
-1 Nezahal, Primal Tide (CMR) 401
+1 Nezahal, Primal Tide (CMR) 401 #proxy
 1 Nimble Obstructionist (HOU) 40
 1 Niv-Mizzet, the Firemind (P30A) 14 *F*
 1 Omnath, Locus of Rage (ECC) 129
@@ -125,7 +125,7 @@
 1 Ria Ivor, Bane of Bladehold (ONE) 214
 1 Ryusei, the Falling Star (C17) 141
 1 Sai, Master Thopterist (DRC) 82
-1 Sakashima the Impostor (PLST) SOK-53
+1 Sakashima the Impostor (PLST) SOK-53 #proxy
 1 Sakura-Tribe Elder (CLB) 832
 1 Savra, Queen of the Golgari (RVR) 218
 1 Scavenging Ooze (FDN) 232
@@ -140,7 +140,7 @@
 1 Smothering Abomination (SOC) 226
 1 Solemn Simulacrum (SOC) 355
 1 Soul Warden (MM3) 24
-1 Spark Double (RVR) 62
+1 Spark Double (RVR) 62 #proxy
 1 Sphinx of the Second Sun (MKC) 118
 1 Springbloom Druid (TDC) 271
 1 Squee, Goblin Nabob (SOC) 254
@@ -182,11 +182,11 @@
 1 Bonesplitter (CMR) 458
 1 Boros Signet (CLU) 220
 1 Chromatic Star (2XM) 239
-1 Colossus Hammer (M20) 223
+1 Colossus Hammer (M20) 223 #proxy
 1 Conjurer's Closet (DRC) 126
 1 Darksteel Axe (2XM) 247
 1 Dimir Signet (CLU) 221
-1 Embercleave (ELD) 120
+1 Embercleave (ELD) 120 #proxy
 1 Grimoire of the Dead (C19) 213
 1 Helm of the Host (BLC) 276
 1 Isochron Scepter (2XM) 264
@@ -216,7 +216,7 @@
 1 Argivian Find (WTH) 6
 1 Brainstorm (CMD) 40
 1 Counterspell (7ED) 67
-1 Cryptic Command (PLST) IMA-48
+1 Cryptic Command (PLST) IMA-48 #proxy
 1 Dark Ritual (ITP) 19
 1 Daze (JVC) 23
 1 Electrostatic Bolt (MRD) 89
@@ -239,7 +239,7 @@
 1 Negate (ORI) 65
 1 Oblation (C21) 97
 1 Path to Exile (SOC) 159
-1 Prismari Command (SOC) 323
+1 Prismari Command (SOC) 323 #proxy
 1 Prizefight (SNC) 154
 1 Quandrix Command (SOC) 325
 1 Rakdos Charm (EOC) 125
@@ -280,7 +280,7 @@
 1 Overrun (ATH) 61
 1 Pick Your Poison (MKM) 170
 1 Rampant Growth (9ED) 263
-1 Reforge the Soul (AVR) 151
+1 Reforge the Soul (AVR) 151 #proxy
 1 Search for Tomorrow (WHO) 234
 1 Supreme Verdict (PRTR) 201★ *F*
 1 Tezzeret's Gambit (M3C) 194
@@ -292,17 +292,16 @@
 
 [VERZAUBERUNGEN]
 1 Legion's Landing (XLN) 22
-1 Animate Dead (SOC) 207
+1 Animate Dead (SOC) 207 #proxy
 1 Attrition (CMD) 72
 1 Awakening Zone (SOC) 262
 1 Banishing Light (FDN) 138
 1 Black Market (CLB) 739
 1 Equilibrium (EXO) 32
 1 Exoskeletal Armor (JUD) 114
-1 Flameshadow Conjuring (ORI) 147
+1 Flameshadow Conjuring (ORI) 147 #proxy
 1 Garruk's Uprising (ECC) 109
 1 Goblin Bombardment (MH2) 279
-1 Grave Pact (8ED) 137
 1 Insidious Roots (MKM) 313
 1 Khalni Heart Expedition (CMM) 899
 1 Oblivion Ring (MM2) 29
@@ -314,7 +313,7 @@
 1 Rhythm of the Wild (RVR) 217
 1 Rite of Passage (5DN) 91
 1 Search for Azcanta (XLN) 74
-1 Sneak Attack (DMR) 139
+1 Sneak Attack (DMR) 139 #proxy
 1 The Eldest Reborn (DSC) 139
 
 [SCHLACHTEN]
@@ -322,7 +321,7 @@
 1 Invasion of Tolvada (MOM) 241
 
 [LÄNDER]
-1 Academy Ruins (2XM) 309
+1 Academy Ruins (2XM) 309 #proxy
 1 Ancient Den (EOC) 148
 1 Arcane Sanctum (DRC) 146
 1 Azorius Chancery (DSC) 261
@@ -332,7 +331,7 @@
 1 Darksteel Citadel (C21) 285
 1 Dimir Aqueduct (DSC) 270
 1 Drossforge Bridge (MH2) 246
-1 Goldmire Bridge (MOC) 407
+1 Goldmire Bridge (MOC) 407 #proxy
 1 Golgari Rot Farm (ECC) 151
 1 Great Furnace (EOC) 161
 1 Gruul Turf (ECC) 152

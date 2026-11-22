@@ -2,8 +2,8 @@
 1 Jon Irenicus, Shattered One (CLB) 278
 
 [KREATUREN]
-1 Abyssal Persecutor (C14) 132
-1 Archfiend of the Dross (ONE) 304
+1 Abyssal Persecutor (C14) 132 #proxy
+1 Archfiend of the Dross (PONE) 82s
 1 Blighted Agent (NPH) 29
 1 Changeling Outcast (MH1) 82
 1 Demonic Taskmaster (AVR) 95
@@ -14,8 +14,8 @@
 1 Ebonblade Reaper (ONS) 141
 1 Evil Eye of Orms-by-Gore (6ED) 126
 1 Evil Eye of Urborg (TSP) 107
-1 Flesh Reaver (USG) 136
-1 Gisa, Glorious Resurrector (MID) 103
+1 Flesh Reaver (USG) 136 *F*
+1 Gisa, Glorious Resurrector (MID) 314
 1 Greater Harvester (DST) 44
 1 Grid Monitor (MRD) 183
 1 Hellcarver Demon (ROE) 113
@@ -24,7 +24,7 @@
 1 Lord of the Pit (5ED) 174
 1 Master of the Feast (JOU) 75
 1 Painwracker Oni (CHK) 136
-1 Phyrexian Negator (UDS) 65
+1 Phyrexian Negator (UDS) 65 #proxy
 1 Phyrexian Soulgorger (CSP) 141
 1 Phyrexian Vatmother (MBS) 52
 1 Plague Reaver (CMR) 143
@@ -38,7 +38,7 @@
 [ARTEFAKTE]
 1 Arcane Signet (KHC) 96
 1 Dimir Signet (LCC) 302
-1 Fellwar Stone (C16) 254
+1 Fellwar Stone (C16) 254 #proxy
 1 Mimic Vat (NCC) 372
 1 Mind Stone (WTH) 153
 1 Mindslaver (MRD) 206
@@ -65,7 +65,7 @@
 1 Blatant Thievery (ONS) 71
 1 Cultural Exchange (ODY) 79
 1 Damnation (2X2) 73
-1 Fateful Handoff (BRO) 94
+1 Fateful Handoff (BRO) 94 *F*
 1 Irenicus's Vile Duplication (CLB) 78
 1 Modify Memory (CLB) 83
 
@@ -88,11 +88,11 @@
 1 Island (SOI) 287
 1 Island (DTK) 254
 4 Island (MRD) 292
-1 Morphic Pool (BBD) 83
+1 Morphic Pool (BBD) 83 #proxy
 1 Myriad Landscape (LCC) 343
 1 Riptide Laboratory (ONS) 322
 1 Rogue's Passage (LCC) 349
-1 Shipwreck Marsh (MID) 285
+1 Shipwreck Marsh (MID) 285 #proxy
 1 Sunken Hollow (BFZ) 249
 1 Swamp (KLD) 256
 1 Swamp (SOI) 290
@@ -104,8 +104,8 @@
 1 Swamp (10E) 372
 1 Tower of the Magistrate (MMQ) 330
 1 Underground River (5ED) 426
-1 Urborg, Tomb of Yawgmoth (PLC) 165
-1 Watery Grave (UNF) 278
+1 Urborg, Tomb of Yawgmoth (PLC) 165 #proxy
+1 Watery Grave (UNF) 278 #proxy
 
 [INCLUDES]
 1 Bribery (SLD) 1786 *F*
