@@ -109,3 +109,4 @@
 
 [SIDEBOARD]
 1 Bribery (SLD) 1786 *F*
+1 Exsanguinate

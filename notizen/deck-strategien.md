@@ -1,12 +1,14 @@
 # Deck-Strategien und KI-Regeln
 
-Sicherung der Felder „Strategie“ und „Regeln für KI-Vorschläge“ aus der App (Stand 23.11.2026). Hauptquelle ist die App.
+Sicherung der Felder „Strategie“, „Regeln für KI-Vorschläge“ und „Power-Level“ aus der App (Stand 23.11.2026). Hauptquelle ist die App.
 
 Noch offen: Cube (eigene Sitzung).
 
 ## Commander – Decks
 
 ### Alibou
+
+**Power-Level:** aktuell 4 · Ziel 5
 
 **Strategie:** Boros-Artefaktarmee: Myr, Thopter und Konstrukte bekommen über Alibou Eile; jeder Angriff wird über die getappten Artefakte zu Direktschaden plus Scry. Zusätzliche Kampfphasen (Relentless Assault, Seize the Day, Savage Beating) lösen Alibou erneut aus und sind das Finale.
 
@@ -21,6 +23,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Arixmethes, Slumbering Isle
 
+**Power-Level:** aktuell 5 · Ziel 5
+
 **Strategie:** Simic-Meeresungeheuer: Viel Ramp und viele Zauber wecken Arixmethes schnell, danach übernehmen Krakens, Leviathane und Seeschlangen das Meer – mit Kiora und Thassa als Herrscherinnen der Tiefe.
 
 **Regeln:**
@@ -30,6 +34,8 @@ Noch offen: Cube (eigene Sitzung).
 - Eines der wichtigsten Themendecks.
 
 ### Atraxa
+
+**Power-Level:** aktuell 7 · Ziel 7
 
 **Strategie:** Blink-Value in vier Farben: Kreaturen mit starken ETB-Effekten werden über Flicker-Karten, Panharmonicon und Soulherder mehrfach ausgelöst. Atraxa ist der große Kartenvorteil-Zug und wird selbst geblinkt oder zurückgeholt. Gewonnen wird über wiederholte ETB-Effekte (Massacre Wurm, Elesh Norn), nicht über Endlos-Combos.
 
@@ -42,6 +48,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Breya
 
+**Power-Level:** aktuell 6 · Ziel 7
+
 **Strategie:** Artefakt-Engine in vier Farben: Thopter, Servos und Schrott-Artefakte werden erzeugt und über Breya, Krark-Clan Ironworks und Co. geopfert – für Schaden, Removal und Kartenvorteil. Urza, Tezzeret und Daretti treiben die Engine an.
 
 **Regeln:**
@@ -53,6 +61,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Disa
 
+**Power-Level:** aktuell 5 · Ziel 5
+
 **Strategie:** Jund-Goyfs: Self-Mill, Opfern und Looten füllen den Friedhof mit vielen Kartentypen. Disa bringt Lhurgoyfs, die aus Bibliothek oder Hand in den Friedhof kommen, direkt ins Spiel; Kampfschaden erzeugt zusätzliche Tarmogoyf-Token.
 
 **Regeln:**
@@ -63,6 +73,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Elas il-Kor Lurrus
 
+**Power-Level:** aktuell 6 · Ziel 6
+
 **Strategie:** Orzhov-Aristokraten in Dauerschleife: Billige Kreaturen werden geopfert und über Lurrus jede Runde aus dem Friedhof neu gewirkt. Elas macht jedes Kommen zu Leben und jedes Sterben zu Lebensverlust bei allen Gegnern.
 
 **Regeln:**
@@ -71,6 +83,8 @@ Noch offen: Cube (eigene Sitzung).
 - Kein Token-Deck: keine Token-Verdoppler, Token nur als Nebeneffekt (Abgrenzung zu Prossh).
 
 ### Iname
+
+**Power-Level:** aktuell 6 · Ziel 6
 
 **Strategie:** Mono-schwarzer Spirit-Friedhof: Iname wirft alle Spirits auf einmal in den Friedhof. Massenreanimation (Living Death, Twilight's Call, Dawn of the Dead) und wiederkehrende Spirits bringen sie zurück. Das Deck ist eine Glaskanone – Friedhofs-Hate fangen Elixir of Immortality, Feldon's Cane, Thran Foundry und Perpetual Timepiece ab.
 
@@ -85,15 +99,19 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Jon Irenicus
 
+**Power-Level:** aktuell 5 · Ziel 6
+
 **Strategie:** Dimir-Danaergeschenke: Jon verschenkt jede Runde eine Kreatur, die ihrem neuen Besitzer schadet (Abyssal Persecutor, Lord of the Pit, Phyrexian Negator); die Geschenke müssen die anderen Gegner angreifen, und jeder Angriff zieht dir eine Karte. Diebstahl- und Tauschkarten holen das Beste zurück. Im Endspiel eins gegen eins gewinnt das Deck über Kontrolltausch (Reins of Power, Mindslaver) und einen eigenen Finisher.
 
 **Regeln:**
 
 - Neue Kreaturen sollen als Geschenk funktionieren: Nachteil für den Kontrolleur oder Rückhol-Effekt.
 - Kontrollwechsel vor reinem Removal.
-- Bekannte Lücke: Finisher fürs Endspiel eins gegen eins (dort greifen verschenkte Kreaturen Simon an) – Vorschläge zuerst dort.
+- Bekannte Lücke: Finisher fürs Endspiel eins gegen eins (dort greifen verschenkte Kreaturen Simon an) – Exsanguinate ist als Finisher eingeplant (X groß über Cabal Coffers und Urborg).
 
 ### Kibo, its Bananas
+
+**Power-Level:** aktuell 4 · Ziel 4
 
 **Strategie:** Gruul-Dschungelbuch: Kibo verteilt Bananen an alle, und jedes gegnerische Artefakt, das im Friedhof landet, macht die ganze Affenbande größer. Artefakt-Zerstörung, Kibos Angriffe und große Affen wie Kogla und Gorilla Titan bringen den Sieg.
 
@@ -103,6 +121,8 @@ Noch offen: Cube (eigene Sitzung).
 - Artefakt-Zerstörung ist Synergie, auch gegnerische Bananen zählen.
 
 ### Kwain
+
+**Power-Level:** aktuell 6 · Ziel 6
 
 **Strategie:** Group Hug als Zaubertrick: lange harmlos wirken, allen Karten schenken und dann in einem Zug überraschend gewinnen – Approach of the Second Sun (mit Narset's Reversal sofort zweimal gewirkt), Bibliothek leeren mit Thassa's Oracle, Laboratory Maniac oder Jace, oder Fractured Identity auf Leveler, damit jeder Gegner einen Leveler bekommt.
 
@@ -122,6 +142,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Miirym
 
+**Power-Level:** aktuell 7 · Ziel 8
+
 **Strategie:** Temur-Drachenhort: Ramp bringt große Drachen, und Miirym kopiert jeden als Token. Drachen mit starkem ETB- oder Angriffseffekt zählen doppelt; Sneak Attack und Dragon Tempest machen sie sofort angriffsbereit.
 
 **Regeln:**
@@ -130,6 +152,8 @@ Noch offen: Cube (eigene Sitzung).
 - Drachen als Stammesthema nur in diesem Deck.
 
 ### Ms. Bumbleflower
+
+**Power-Level:** aktuell 5 · Ziel 5
 
 **Strategie:** Bant-Politik: Jeder eigene Zauber lässt einen Gegner ziehen und macht eine Kreatur größer und fliegend; beim zweiten Auslösen pro Zug ziehst du selbst zwei Karten. Deals und Tempt-Karten lenken den Tisch, gewonnen wird über eigenes Kartenziehen (Psychosis Crawler, Triskaidekaphile) und Kreaturen mit Countern.
 
@@ -140,15 +164,20 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Nicol Bolas
 
-**Strategie:** Grixis-Superfriends: Nicol Bolas, the Ravager führt eine Planeswalker-Armee an, geschützt durch Counter, Sweeper und Discard; The Chain Veil, Rings of Brighthearth und Spark Double holen mehr aus den Fähigkeiten. Die übrigen Bolas-Versionen sind kein Muss – sie dürfen weichen, wenn schnellere Planeswalker-Synergien das Deck flüssiger machen.
+**Power-Level:** aktuell 5 · Ziel 6
+
+**Strategie:** Grixis-Superfriends: Nicol Bolas, the Ravager führt eine Planeswalker-Armee an, geschützt durch Counter, Sweeper und Discard; The Chain Veil, Rings of Brighthearth und Spark Double holen mehr aus den Fähigkeiten. Der einzige Bolas ist der Commander selbst – die übrigen Bolas-Versionen weichen für schnellere Planeswalker-Synergien.
 
 **Regeln:**
 
+- Commander bleibt Nicol Bolas, the Ravager (Rückseite Nicol Bolas, the Arisen ist der große Bolas).
+- Die übrigen Bolas-Planeswalker sind geplante Cuts (zu schwerfällig) – nicht wieder vorschlagen.
 - Bevorzugt: Planeswalker-Synergien, Schutz für Planeswalker und Board Wipes, die eigene Planeswalker verschonen.
-- Teure, schwerfällige Bolas-Versionen dürfen als Cuts vorgeschlagen werden; ein großer Bolas bleibt.
-- Reality Fracture (FRA) auf Planeswalker-Synergien prüfen.
+- Reality Fracture (FRA) liefert Planeswalker-Synergien, z. B. Sanctum Lurker und die Annex-Länder.
 
 ### Prossh
+
+**Power-Level:** aktuell 8 · Ziel 8
 
 **Strategie:** Jund-Kobold-Aristokraten: Prossh bringt beim Wirken X Kobolde, Doubling Season und Parallel Lives vervielfachen die Token. Gewonnen wird über Schaden pro Token und Opfer: Impact Tremors, Goblin Bombardment, Goblin Sharpshooter, Blood Artist und Grave Pact.
 
@@ -159,6 +188,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Talrand
 
+**Power-Level:** aktuell 5 · Ziel 5
+
 **Strategie:** Monoblaues Spellslinger-Deck (Wichtelgeschenk): viele billige Cantrips, Spontanzauber und Hexereien, jeder davon macht über Talrand einen 2/2-Drachen. Counter und Bounce halten den Tisch klein; die Drachenarmee und Day of the Dragons gewinnen in der Luft.
 
 **Regeln:**
@@ -168,6 +199,8 @@ Noch offen: Cube (eigene Sitzung).
 - Wenige Kreaturen – Instants und Sorceries sind der Motor; billige Cantrips vor teuren Zaubern.
 
 ### The Mycotyrant
+
+**Power-Level:** aktuell 7 · Ziel 8
 
 **Strategie:** Golgari-Descend-Bestie: Jede Runde kommen möglichst viele bleibende Karten in den Friedhof (Self-Mill, Länder opfern, Kreaturen opfern); The Mycotyrant macht daraus Fungus-Token und wächst mit ihnen. Die Token füttern Opfer- und Drain-Effekte, Smokestack und Oppression halten den Tisch klein. Das Deck darf richtig zuschlagen.
 
@@ -180,6 +213,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Zur
 
+**Power-Level:** aktuell 5 · Ziel 6
+
 **Strategie:** Esper-Verzauberungen: Pillow-Fort (Ghostly Prison, Propaganda, Sphere of Safety) und Removal auf Verzauberungen sichern das Spiel. Zur macht teure Verzauberungen zu Kreaturen mit Deathtouch, Lifelink und Hexproof, Opalescence animiert alle auf einmal.
 
 **Regeln:**
@@ -190,6 +225,8 @@ Noch offen: Cube (eigene Sitzung).
 ## Commander – Builds
 
 ### Kykar Opposition
+
+**Power-Level:** Ziel 7
 
 **Strategie:** Erzfeind-Stax: ein richtig unangenehmes Deck aus den Stax- und Erzfeind-Karten des Binders. Kykar macht aus jedem Nichtkreatur-Zauber einen fliegenden Geist; mit Opposition tappt jeder Flieger ein gegnerisches Permanent. Massenlandzerstörung (Ruination, Wildfire, Armageddon) sowie Blood Moon und Back to Basics sperren den Tisch, während Kykars Geister weiter rotes Mana liefern.
 
@@ -203,6 +240,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### K’rrik fair
 
+**Power-Level:** Ziel 6
+
 **Strategie:** Mono-Schwarz mit Leben als Mana: K'rrik lässt jedes {B} mit 2 Leben bezahlen, Lifelink und Gray Merchant füllen das Leben wieder auf. Ziel ist ein Combo-Sieg über Tutoren, Bolas's Citadel und Drain-Effekte – budgetbewusst, nicht cEDH.
 
 **Regeln:**
@@ -214,6 +253,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Norin Confusion
 
+**Power-Level:** Ziel 5
+
 **Strategie:** Rotes Chaos aus dem Binder: Die Kontrolle über Karten wechselt ständig (Confusion in the Ranks, Thieves' Auction, Insurrection, Bedlam). Norin ist kaum zu erwischen und löst bei jedem Zurückkommen Effekte aus. Hier finden die weirden roten Binder-Karten ein Zuhause – Simon nutzt das Chaos am besten.
 
 **Regeln:**
@@ -223,6 +264,8 @@ Noch offen: Cube (eigene Sitzung).
 - Bevorzugt: Karten, die auf Zauber aller Spieler oder auf Norins Kommen und Gehen reagieren.
 
 ### Tinybones Erzfeind
+
+**Power-Level:** Ziel 7
 
 **Strategie:** Hand-Lock als Erzfeind-Deck: Discard und Stax leeren die Hände der Gegner und halten sie leer; The Rack, Megrim und Waste Not bestrafen leere Hände. Tinybones zieht für jeden Abwurf und nimmt jedem Gegner ohne Handkarten 10 Leben. Zuhause für die schwarzen Discard-Karten und Artefakte aus dem Binder.
 
@@ -234,6 +277,8 @@ Noch offen: Cube (eigene Sitzung).
 
 ### Tom Bombadil Saga
 
+**Power-Level:** Ziel 6
+
 **Strategie:** Fünffarbiges Saga-Deck mit Tom als Geschichtenerzähler: Jede abgeschlossene Saga deckt die nächste auf, ab vier Lore-Countern ist Tom geschützt. Zu jeder Saga gibt es eine kleine Geschichte, die man am Tisch erzählen kann, wenn es sich anbietet.
 
 **Regeln:**
@@ -243,6 +288,8 @@ Noch offen: Cube (eigene Sitzung).
 - Zu jeder Saga soll eine kurze Geschichte entstehen – beim Schreiben unterstützen.
 
 ### Toski Weapon
+
+**Power-Level:** Ziel 5
 
 **Strategie:** Monogrünes Equipment als Deckbau-Challenge der Gruppe (bricht mit den üblichen Archetypen): Toski ist unzerstörbar und muss angreifen; Schwerter und andere Ausrüstung machen ihn zur Bedrohung, jeder Treffer zieht eine Karte. Geschützt wird Toski mit Antworten, die man in Grün nicht erwartet (grüne Counter, Schutzzauber).
 

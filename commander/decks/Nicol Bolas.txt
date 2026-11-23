@@ -52,10 +52,6 @@
 1 Mountain (TMP) 344
 1 Mountain (TMP) 343
 1 Narset, Parter of Veils (WAR) 61
-1 Nicol Bolas, Dragon-God (PWAR) 207p
-1 Nicol Bolas, God-Pharaoh (2X2) 260
-1 Nicol Bolas, Planeswalker (DDH) 42 *F*
-1 Nicol Bolas, the Deceiver (HOU) 205 *F*
 1 Nightscape Familiar (PLS) 48
 1 Propaganda (ACR) 85
 1 Rakdos Carnarium (DIS) 178
@@ -98,3 +94,9 @@
 1 Breach the Multiverse (MOM) 94
 1 Talisman of Creativity (MH1) 231
 1 Talisman of Indulgence (DSC) 254
+
+// MAYBEBOARD
+1 Nicol Bolas, Dragon-God (PWAR) 207p
+1 Nicol Bolas, God-Pharaoh (2X2) 260
+1 Nicol Bolas, Planeswalker (DDH) 42 *F*
+1 Nicol Bolas, the Deceiver (HOU) 205 *F*
