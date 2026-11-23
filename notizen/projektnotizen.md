@@ -23,7 +23,7 @@ Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ält
 - Mitspieler Marc spielt sehr gern mit Stax-Pieces.
 
 ## Strategien & KI-Regeln (23.11.2026)
-- Für alle Decks außer Zur, Kykar und Cube sind Strategie und KI-Regeln in der App eingetragen (Sicherung: `notizen/deck-strategien.md`).
+- Für alle Decks außer dem Cube sind Strategie und KI-Regeln in der App eingetragen (Sicherung: `notizen/deck-strategien.md`).
 - Sol Ring bleibt in Disa, Ms. Bumbleflower (Precons) und Talrand (Wichtelgeschenk). Disa und Ms. Bumbleflower bleiben vorerst unverändert; Talrand nur wenige gezielte Änderungen.
 - Atraxa: keine Zwei-Karten-Endlos-Combos; Combos aus 3–4 Karten okay, aber nicht im Fokus. Wincons prüfen.
 - Elas/Lurrus: Lurrus ist Companion – bleibende Karten MV ≤ 2 sind Pflicht; kein Token-Deck.
@@ -33,7 +33,7 @@ Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ält
 - Prossh ist das bisher stärkste Deck (gewinnt über Impact Tremors, Goblin Bombardment, Goblin Sharpshooter).
 - Toski: Deckbau-Challenge der Gruppe (monogrünes Equipment), Schwerter als Aquarell-Proxy-Set; Schutz über grüne Counter.
 - Tom Bombadil: Fremdwelten erlaubt; zu jeder Saga soll eine kleine Geschichte entstehen.
-- Kykar, Norin und Tinybones sind entstanden, um Binder-Karten zu verwenden. Offen: ob Zur das Lock-Deck wird (statt Kykar).
+- Kykar, Norin und Tinybones sind entstanden, um Binder-Karten zu verwenden. Zur bleibt Pillow-Fort ohne harten Lock (Animation {1}{W} pro Verzauberung zu langsam, rote Landzerstörung fehlt); das Lock-Deck bleibt Kykar.
 - Küchentischdecks und Cube werden in eigenen Sitzungen überarbeitet.
 
 ## Commander – fertige Decks

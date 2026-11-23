@@ -2,7 +2,7 @@
 
 Sicherung der Felder „Strategie“ und „Regeln für KI-Vorschläge“ aus der App (Stand 23.11.2026). Hauptquelle ist die App.
 
-Noch offen (nicht eingetragen): Zur und Kykar Opposition (Entscheidung Lock-Deck), Cube (eigene Sitzung).
+Noch offen: Cube (eigene Sitzung).
 
 ## Commander – Decks
 
@@ -178,7 +178,28 @@ Noch offen (nicht eingetragen): Zur und Kykar Opposition (Entscheidung Lock-Deck
 - Land Destruction nur situativ.
 - Abgrenzung zu Disa (Goyfs) und Prossh (Token-Verdoppler).
 
+### Zur
+
+**Strategie:** Esper-Verzauberungen: Pillow-Fort (Ghostly Prison, Propaganda, Sphere of Safety) und Removal auf Verzauberungen sichern das Spiel. Zur macht teure Verzauberungen zu Kreaturen mit Deathtouch, Lifelink und Hexproof, Opalescence animiert alle auf einmal.
+
+**Regeln:**
+
+- Neue Nicht-Land-Karten bevorzugt Verzauberungen; höhere MV ergibt über Zur eine stärkere Kreatur.
+- Verteidigung und Aufbau, kein harter Lock – das Lock-Deck ist Kykar (Zurs Animation kostet {1}{W} pro Verzauberung und ist als Lock-Motor zu langsam).
+
 ## Commander – Builds
+
+### Kykar Opposition
+
+**Strategie:** Erzfeind-Stax: ein richtig unangenehmes Deck aus den Stax- und Erzfeind-Karten des Binders. Kykar macht aus jedem Nichtkreatur-Zauber einen fliegenden Geist; mit Opposition tappt jeder Flieger ein gegnerisches Permanent. Massenlandzerstörung (Ruination, Wildfire, Armageddon) sowie Blood Moon und Back to Basics sperren den Tisch, während Kykars Geister weiter rotes Mana liefern.
+
+**Regeln:**
+
+- Darf hart sperren: Massenlandzerstörung, Stax und Tutoren sind erlaubt (Erzfeind-Deck).
+- Zweck: Stax- und Erzfeind-Karten aus dem Binder verwenden – zuerst freie Originale; Kaufkarten kommen in die Includes und müssen nicht alle gekauft werden.
+- Viele Nichtkreatur-Zauber – jeder bringt über Kykar einen Geist.
+- Rest in Peace darf rein, ist aber kein Muss.
+- Abgrenzung zu Zur (Pillow-Fort ohne harten Lock) und Tinybones (Hand-Lock).
 
 ### K’rrik fair
 
