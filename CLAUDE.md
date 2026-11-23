@@ -26,6 +26,13 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 ## Änderungen
 - Beschlossene Deckänderungen trägt Claude direkt in der App ein (Dokument vorher lesen, mit `if_version` schreiben). Danach die Sicherung im Repo aktualisieren und mit kurzer Beschreibung direkt auf `main` committen.
 
+## KI-Vorschläge (gilt für alle Decks)
+- Strategie und deckeigene Regeln stehen in der App je Deck (Felder „Strategie“ und „Regeln für KI-Vorschläge“, Sicherung in `notizen/deck-strategien.md`). Deckeigene Regeln haben Vorrang.
+- Cut-Empfehlungen nur, wenn das Deck seine Sollzahl bereits erreicht oder überschreitet; sonst füllt ein Vorschlag einen freien Platz. Jeder Vorschlag mit Begründung.
+- Zuerst freie Originale aus der Sammlung prüfen, danach Zukauf (mit groben Preisen).
+- Power-Level-Ziel des Decks einhalten; keine Game Changer über das Ziel hinaus.
+- Precons und Geschenke (Disa, Ms. Bumbleflower, Talrand) behalten ihren Sol Ring und ihre DNA.
+
 ## Deckbau
 - Ungewöhnliche, interaktive Konzepte mit relevanten Entscheidungen bevorzugen, keine monotonen Strategien.
 - Vorhandene Karten sinnvoll nutzen, aber kein Deck nur bauen, weil Karten da sind.

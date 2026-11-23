@@ -1,0 +1,322 @@
+# Deck-Strategien und KI-Regeln
+
+Sicherung der Felder „Strategie“ und „Regeln für KI-Vorschläge“ aus der App (Stand 23.11.2026). Hauptquelle ist die App.
+
+Noch offen (nicht eingetragen): Zur und Kykar Opposition (Entscheidung Lock-Deck), Cube (eigene Sitzung).
+
+## Commander – Decks
+
+### Alibou
+
+**Strategie:** Boros-Artefaktarmee: Myr, Thopter und Konstrukte bekommen über Alibou Eile; jeder Angriff wird über die getappten Artefakte zu Direktschaden plus Scry. Zusätzliche Kampfphasen (Relentless Assault, Seize the Day, Savage Beating) lösen Alibou erneut aus und sind das Finale.
+
+**Regeln:**
+
+- Gewinnt über Kampf und Alibou-Schaden – keine Opfer-Engines oder Combos (das ist Breyas Rolle).
+- Neue Kreaturen möglichst Artefaktkreaturen.
+- Karten, die viele Artefakte auf einmal bringen oder Artefakte tappen, haben Vorrang (getappte Artefakte = Alibou-Schaden).
+- Nicht cutten: Relentless Assault – Extra-Kampf = weiterer Alibou-Trigger, Finale des Decks
+- Nicht cutten: Seize the Day – Extra-Kampf = weiterer Alibou-Trigger, Finale des Decks
+- Nicht cutten: Savage Beating – Extra-Kampf = weiterer Alibou-Trigger, Finale des Decks
+
+### Arixmethes, Slumbering Isle
+
+**Strategie:** Simic-Meeresungeheuer: Viel Ramp und viele Zauber wecken Arixmethes schnell, danach übernehmen Krakens, Leviathane und Seeschlangen das Meer – mit Kiora und Thassa als Herrscherinnen der Tiefe.
+
+**Regeln:**
+
+- Thema und Effizienz: Karten ohne Meeresbezug nicht vorschlagen (Seeungeheuer, Meervolk, Meeresgötter, Fluten). Unter den thematischen Karten die effizienteste wählen.
+- Ramp-Deck: Ramp für 3 Mana ist hier erlaubt.
+- Eines der wichtigsten Themendecks.
+
+### Atraxa
+
+**Strategie:** Blink-Value in vier Farben: Kreaturen mit starken ETB-Effekten werden über Flicker-Karten, Panharmonicon und Soulherder mehrfach ausgelöst. Atraxa ist der große Kartenvorteil-Zug und wird selbst geblinkt oder zurückgeholt. Gewonnen wird über wiederholte ETB-Effekte (Massacre Wurm, Elesh Norn), nicht über Endlos-Combos.
+
+**Regeln:**
+
+- Keine Endlos-Combos aus zwei Karten; Combos aus 3–4 Karten sind okay, werden aber nicht gezielt gesucht.
+- Neue Kreaturen nur mit relevantem ETB-Effekt.
+- Möglichst viele Kartentypen behalten (Atraxa nimmt pro Typ eine Karte).
+- Kern ist Blink – Abgrenzung zu Zur (Verzauberungen) und Elas/Lurrus (Rekursion).
+
+### Breya
+
+**Strategie:** Artefakt-Engine in vier Farben: Thopter, Servos und Schrott-Artefakte werden erzeugt und über Breya, Krark-Clan Ironworks und Co. geopfert – für Schaden, Removal und Kartenvorteil. Urza, Tezzeret und Daretti treiben die Engine an.
+
+**Regeln:**
+
+- Bekannte Schwachstelle: Removal und Board Wipes – Vorschläge zuerst dort. Ramp und Kartenvorteil sind reichlich da.
+- Nicht vorschlagen: Karn, Scion of Urza – zu langsam, löst kein Problem
+- Ramp für 3 Mana ist okay, wenn das Artefakt einen eigenen starken Effekt hat (z. B. Cursed Mirror).
+- Gewinnt über Engine und Opfern, nicht über Kampf – Abgrenzung zu Alibou ist wichtig.
+
+### Disa
+
+**Strategie:** Jund-Goyfs: Self-Mill, Opfern und Looten füllen den Friedhof mit vielen Kartentypen. Disa bringt Lhurgoyfs, die aus Bibliothek oder Hand in den Friedhof kommen, direkt ins Spiel; Kampfschaden erzeugt zusätzliche Tarmogoyf-Token.
+
+**Regeln:**
+
+- Precon – vorerst unverändert lassen; keine Änderungsvorschläge, außer Simon fragt ausdrücklich.
+- Sol Ring bleibt (Precon).
+- Bei späteren Änderungen: Kartentyp-Vielfalt und Self-Mill bevorzugen; Abgrenzung zu The Mycotyrant (Disa = Goyfs + Kampf).
+
+### Elas il-Kor Lurrus
+
+**Strategie:** Orzhov-Aristokraten in Dauerschleife: Billige Kreaturen werden geopfert und über Lurrus jede Runde aus dem Friedhof neu gewirkt. Elas macht jedes Kommen zu Leben und jedes Sterben zu Lebensverlust bei allen Gegnern.
+
+**Regeln:**
+
+- Pflicht: Lurrus ist Companion – jede bleibende Karte (Kreatur, Artefakt, Verzauberung, Planeswalker) hat MV ≤ 2. Länder, Spontanzauber und Hexereien sind frei.
+- Kein Token-Deck: keine Token-Verdoppler, Token nur als Nebeneffekt (Abgrenzung zu Prossh).
+
+### Iname
+
+**Strategie:** Mono-schwarzer Spirit-Friedhof: Iname wirft alle Spirits auf einmal in den Friedhof. Massenreanimation (Living Death, Twilight's Call, Dawn of the Dead) und wiederkehrende Spirits bringen sie zurück. Das Deck ist eine Glaskanone – Friedhofs-Hate fangen Elixir of Immortality, Feldon's Cane, Thran Foundry und Perpetual Timepiece ab.
+
+**Regeln:**
+
+- Nicht cutten: Feldon's Cane – Gehört zum Sicherheitsgurt der Strategie. Falls jemand den Friedhof entfernt mit bspw. Bojuka Bog kann er der rettende Anker sein. Oder auch um Iname neu zu zünden.
+- Nicht cutten: Elixir of Immortality – Gehört zum Sicherheitsgurt der Strategie. Falls jemand den Friedhof entfernt mit bspw. Bojuka Bog kann er der rettende Anker sein. Oder auch um Iname neu zu zünden.
+- Nicht cutten: Thran Foundry – Gehört zum Sicherheitsgurt der Strategie. Falls jemand den Friedhof entfernt mit bspw. Bojuka Bog kann er der rettende Anker sein. Oder auch um Iname neu zu zünden.
+- Nicht cutten: Perpetual Timepiece – Gehört zum Sicherheitsgurt gegen Friedhofs-Hate (mischt Karten aus dem Friedhof zurück in die Bibliothek).
+- Glaskanone: immer mindestens 4 Schutzkarten gegen Friedhofs-Hate (z. B. Bojuka Bog) im Deck halten.
+- Neue Kreaturen möglichst Spirits.
+
+### Jon Irenicus
+
+**Strategie:** Dimir-Danaergeschenke: Jon verschenkt jede Runde eine Kreatur, die ihrem neuen Besitzer schadet (Abyssal Persecutor, Lord of the Pit, Phyrexian Negator); die Geschenke müssen die anderen Gegner angreifen, und jeder Angriff zieht dir eine Karte. Diebstahl- und Tauschkarten holen das Beste zurück. Im Endspiel eins gegen eins gewinnt das Deck über Kontrolltausch (Reins of Power, Mindslaver) und einen eigenen Finisher.
+
+**Regeln:**
+
+- Neue Kreaturen sollen als Geschenk funktionieren: Nachteil für den Kontrolleur oder Rückhol-Effekt.
+- Kontrollwechsel vor reinem Removal.
+- Bekannte Lücke: Finisher fürs Endspiel eins gegen eins (dort greifen verschenkte Kreaturen Simon an) – Vorschläge zuerst dort.
+
+### Kibo, its Bananas
+
+**Strategie:** Gruul-Dschungelbuch: Kibo verteilt Bananen an alle, und jedes gegnerische Artefakt, das im Friedhof landet, macht die ganze Affenbande größer. Artefakt-Zerstörung, Kibos Angriffe und große Affen wie Kogla und Gorilla Titan bringen den Sieg.
+
+**Regeln:**
+
+- Thema vor Effizienz: Kreaturen möglichst Affen oder Dschungelbuch-Figuren (Wolf, Tiger, Bär, Panther, Schlange, Elefant).
+- Artefakt-Zerstörung ist Synergie, auch gegnerische Bananen zählen.
+
+### Kwain
+
+**Strategie:** Group Hug als Zaubertrick: lange harmlos wirken, allen Karten schenken und dann in einem Zug überraschend gewinnen – Approach of the Second Sun (mit Narset's Reversal sofort zweimal gewirkt), Bibliothek leeren mit Thassa's Oracle, Laboratory Maniac oder Jace, oder Fractured Identity auf Leveler, damit jeder Gegner einen Leveler bekommt.
+
+**Regeln:**
+
+- Fassade wahren: Neue Karten sollen harmlos oder großzügig wirken.
+- Combos sind erlaubt, wenn sie zum Zaubertrick passen.
+- Nicht cutten: Approach of the Second Sun – Siegkarte
+- Nicht cutten: Narset's Reversal – kopiert Approach für den Sofortsieg
+- Nicht cutten: Thassa's Oracle – Siegkarte
+- Nicht cutten: Laboratory Maniac – Siegkarte
+- Nicht cutten: Jace, Wielder of Mysteries – Siegkarte
+- Nicht cutten: Fractured Identity – gibt jedem Gegner einen Leveler
+- Nicht cutten: Leveler – Siegkarte zusammen mit Fractured Identity
+- Schutz für den Sieg-Zug hat Vorrang (Gleaming Splendor und Bilbo's Gambit sind geplant).
+- Abgrenzung zu Ms. Bumbleflower: dort offenes Group Hug, hier versteckter Sieg.
+
+### Miirym
+
+**Strategie:** Temur-Drachenhort: Ramp bringt große Drachen, und Miirym kopiert jeden als Token. Drachen mit starkem ETB- oder Angriffseffekt zählen doppelt; Sneak Attack und Dragon Tempest machen sie sofort angriffsbereit.
+
+**Regeln:**
+
+- Neue Drachen nur, wenn ihr Effekt die Kopie lohnt.
+- Drachen als Stammesthema nur in diesem Deck.
+
+### Ms. Bumbleflower
+
+**Strategie:** Bant-Politik: Jeder eigene Zauber lässt einen Gegner ziehen und macht eine Kreatur größer und fliegend; beim zweiten Auslösen pro Zug ziehst du selbst zwei Karten. Deals und Tempt-Karten lenken den Tisch, gewonnen wird über eigenes Kartenziehen (Psychosis Crawler, Triskaidekaphile) und Kreaturen mit Countern.
+
+**Regeln:**
+
+- Precon – bleibt so; keine Änderungsvorschläge, außer Simon fragt ausdrücklich.
+- Sol Ring bleibt (Precon).
+
+### Nicol Bolas
+
+**Strategie:** Grixis-Superfriends: Nicol Bolas, the Ravager führt eine Planeswalker-Armee an, geschützt durch Counter, Sweeper und Discard; The Chain Veil, Rings of Brighthearth und Spark Double holen mehr aus den Fähigkeiten. Die übrigen Bolas-Versionen sind kein Muss – sie dürfen weichen, wenn schnellere Planeswalker-Synergien das Deck flüssiger machen.
+
+**Regeln:**
+
+- Bevorzugt: Planeswalker-Synergien, Schutz für Planeswalker und Board Wipes, die eigene Planeswalker verschonen.
+- Teure, schwerfällige Bolas-Versionen dürfen als Cuts vorgeschlagen werden; ein großer Bolas bleibt.
+- Reality Fracture (FRA) auf Planeswalker-Synergien prüfen.
+
+### Prossh
+
+**Strategie:** Jund-Kobold-Aristokraten: Prossh bringt beim Wirken X Kobolde, Doubling Season und Parallel Lives vervielfachen die Token. Gewonnen wird über Schaden pro Token und Opfer: Impact Tremors, Goblin Bombardment, Goblin Sharpshooter, Blood Artist und Grave Pact.
+
+**Regeln:**
+
+- Effekte, die vom erneuten Wirken von Prossh profitieren, sind willkommen.
+- Abgrenzung zu Elas/Lurrus (Rekursion, kein Token-Deck) und The Mycotyrant (Friedhof/Länder).
+
+### Talrand
+
+**Strategie:** Monoblaues Spellslinger-Deck (Wichtelgeschenk): viele billige Cantrips, Spontanzauber und Hexereien, jeder davon macht über Talrand einen 2/2-Drachen. Counter und Bounce halten den Tisch klein; die Drachenarmee und Day of the Dragons gewinnen in der Luft.
+
+**Regeln:**
+
+- Geschenk (Wichteldeck): DNA erhalten – nur wenige, gezielte Änderungen.
+- Sol Ring bleibt (Geschenk).
+- Wenige Kreaturen – Instants und Sorceries sind der Motor; billige Cantrips vor teuren Zaubern.
+
+### The Mycotyrant
+
+**Strategie:** Golgari-Descend-Bestie: Jede Runde kommen möglichst viele bleibende Karten in den Friedhof (Self-Mill, Länder opfern, Kreaturen opfern); The Mycotyrant macht daraus Fungus-Token und wächst mit ihnen. Die Token füttern Opfer- und Drain-Effekte, Smokestack und Oppression halten den Tisch klein. Das Deck darf richtig zuschlagen.
+
+**Regeln:**
+
+- Darf eine Bestie werden – hohes Power-Level ist erwünscht.
+- Neue Karten sind bleibende Karten (nur sie zählen fürs Descend); Spontanzauber und Hexereien nur mit sehr guter Begründung.
+- Land Destruction nur situativ.
+- Abgrenzung zu Disa (Goyfs) und Prossh (Token-Verdoppler).
+
+## Commander – Builds
+
+### K’rrik fair
+
+**Strategie:** Mono-Schwarz mit Leben als Mana: K'rrik lässt jedes {B} mit 2 Leben bezahlen, Lifelink und Gray Merchant füllen das Leben wieder auf. Ziel ist ein Combo-Sieg über Tutoren, Bolas's Citadel und Drain-Effekte – budgetbewusst, nicht cEDH.
+
+**Regeln:**
+
+- Combo-Sieg ja, cEDH nein.
+- Nicht zu teuer: teure Einzelkarten nur, wenn sie das Konzept tragen (dann als Proxy).
+- Tutoren sind erlaubt.
+- Klare Abgrenzung zu Iname (Spirits/Friedhof) und Tinybones (Discard-Lock): K'rrik = Leben als Ressource + Combo.
+
+### Norin Confusion
+
+**Strategie:** Rotes Chaos aus dem Binder: Die Kontrolle über Karten wechselt ständig (Confusion in the Ranks, Thieves' Auction, Insurrection, Bedlam). Norin ist kaum zu erwischen und löst bei jedem Zurückkommen Effekte aus. Hier finden die weirden roten Binder-Karten ein Zuhause – Simon nutzt das Chaos am besten.
+
+**Regeln:**
+
+- Zweck: rote Binder-Karten verwenden – zuerst freie Originale, Zukauf nur wenig.
+- Spaß vor Effizienz, aber das Deck braucht einen erkennbaren Weg, aus dem Chaos zu gewinnen.
+- Bevorzugt: Karten, die auf Zauber aller Spieler oder auf Norins Kommen und Gehen reagieren.
+
+### Tinybones Erzfeind
+
+**Strategie:** Hand-Lock als Erzfeind-Deck: Discard und Stax leeren die Hände der Gegner und halten sie leer; The Rack, Megrim und Waste Not bestrafen leere Hände. Tinybones zieht für jeden Abwurf und nimmt jedem Gegner ohne Handkarten 10 Leben. Zuhause für die schwarzen Discard-Karten und Artefakte aus dem Binder.
+
+**Regeln:**
+
+- Darf hart sperren (für Marc & Co.).
+- Zweck: Binder-Karten verwenden – zuerst freie Originale; die Hauptliste ist vorhanden, Kaufkarten kommen in die Includes.
+- Abgrenzung: Tinybones sperrt über die Hände; K'rrik (Combo) und Iname (Spirits) sind die anderen Schwarzdecks.
+
+### Tom Bombadil Saga
+
+**Strategie:** Fünffarbiges Saga-Deck mit Tom als Geschichtenerzähler: Jede abgeschlossene Saga deckt die nächste auf, ab vier Lore-Countern ist Tom geschützt. Zu jeder Saga gibt es eine kleine Geschichte, die man am Tisch erzählen kann, wenn es sich anbietet.
+
+**Regeln:**
+
+- Bevorzugt: Sagas oder Karten, die Sagas beschleunigen oder wiederholen (Proliferate, Lore-Counter, Zurückholen).
+- Fremdwelten erlaubt (bewusste Ausnahme): Tom erzählt Geschichten aus allen Welten.
+- Zu jeder Saga soll eine kurze Geschichte entstehen – beim Schreiben unterstützen.
+
+### Toski Weapon
+
+**Strategie:** Monogrünes Equipment als Deckbau-Challenge der Gruppe (bricht mit den üblichen Archetypen): Toski ist unzerstörbar und muss angreifen; Schwerter und andere Ausrüstung machen ihn zur Bedrohung, jeder Treffer zieht eine Karte. Geschützt wird Toski mit Antworten, die man in Grün nicht erwartet (grüne Counter, Schutzzauber).
+
+**Regeln:**
+
+- Monogrün + Equipment bleibt (Gruppen-Challenge).
+- Die Schwerter laufen als Proxy-Set (Aquarell) – Proxies sind hier ausdrücklich okay.
+- Ausrüstung mit Evasion, Schutz oder Kartenvorteil vor reinem Kraftzuwachs.
+- Bevorzugt: grüne Counter und überraschende Schutzkarten für Toski; Reality Fracture (FRA) darauf prüfen.
+
+## Küchentischdecks (Einsteiger)
+
+### Colourless Mashine
+
+**Strategie:** Kleine Myr bauen Mana und Masse auf, Steel Overseer und Myr Galvanizer machen sie größer, Myr Battlesphere ist das Finale.
+
+**Regeln:**
+
+- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+- Keine Bibliothekssuche und keine Tutoren.
+- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+### Mono black Zombies
+
+**Strategie:** Zombies kommen immer wieder (Jadar, Cemetery Reaper), Blood Artist und Carrion Feeder belohnen das Opfern, Grave Titan ist die Bombe.
+
+**Regeln:**
+
+- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+- Keine Bibliothekssuche und keine Tutoren.
+- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+### Mono blue See Tempo
+
+**Strategie:** Counter und Bounce bremsen den Gegner früh, danach übernehmen große Seeungeheuer.
+
+**Regeln:**
+
+- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+- Keine Bibliothekssuche und keine Tutoren.
+- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+### Mono green Dino
+
+**Strategie:** Mana-Elfen beschleunigen, große Dinosaurier mit Trample überrennen den Gegner, Kampfkarten wie Ram Through dienen als Removal.
+
+**Regeln:**
+
+- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+- Keine Bibliothekssuche und keine Tutoren.
+- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+### Mono red Burn
+
+**Strategie:** Looten wirft Madness-Karten ab, die dann billig gewirkt werden. Torbran verstärkt jeden roten Schaden, Drakuseth ist das Finale.
+
+**Regeln:**
+
+- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+- Keine Bibliothekssuche und keine Tutoren.
+- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+### Mono white Angels
+
+**Strategie:** Kleine Engel und Lebensgewinn bauen eine Luftflotte auf, Giada macht neue Engel größer, Lyra Dawnbringer ist die Bombe.
+
+**Regeln:**
+
+- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+- Keine Bibliothekssuche und keine Tutoren.
+- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+### Mono white Knights
+
+**Strategie:** Ritter tragen Schwerter und Rüstungen, Sun Titan holt gefallene Ritter und Ausrüstung zurück.
+
+**Regeln:**
+
+- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+- Keine Bibliothekssuche und keine Tutoren.
+- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
+## Andere Formate
+
+### Dandan
+
+**Strategie:** Forgetful Fish: Zwei Spieler teilen sich Bibliothek und Friedhof, Dandân greift an. Interaktives Monoblau, in dem Counter, Bibliothek-Manipulation und Extrazüge entscheiden.
+
+**Regeln:**
+
+- Die finale Liste ist bestätigt: keine Änderungen vorschlagen, nur Regelfragen beantworten.
