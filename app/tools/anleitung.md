@@ -17,3 +17,6 @@ Arbeitsordner anlegen: `W=$(mktemp -d)`.
 
 Nur `cardinfo`, `oracle`, `prints`, `images` schreiben. Decks und Sammlung nie verändern.
 Bei Netzfehlern (403 vom Proxy) abbrechen und den Host nennen.
+
+## Import-Stapel ergänzen
+`python3 $W/sync.py enrich --doc <imports-dokument.json> --out <neu.json> --id <id>` ergänzt Zeilen ohne `cands` über Scryfall (englischer Name, alle Editionen, Bild, DE-Verfügbarkeit). Zurückschreiben in `imports` nur nach Freigabe (Details: `app/README.md` im Repo mtg).

@@ -44,3 +44,15 @@ Ansicht im Regal: „Import prüfen“ (Zähler = noch offene Karten). Neue Kart
 `addToCollection` speichert die Sprache (`lang`, nur wenn nicht Englisch) mit und fasst Zeilen verschiedener Sprachen nicht mehr zusammen.
 
 Gesicherte Stapel: `sammlung/importe/` (Kartenliste als Markdown + Rohdaten als JSON).
+
+## Import-Stapel über Scryfall ergänzen (`sync.py enrich`)
+
+Für Stapel, die in der App per Texteinfügen entstanden sind (`cands` leer):
+
+1. Dokument lesen: `ArtifactData` `get`, `collection: "imports"`, `doc_id: "<id>"`, `out_dir: "$W/dump"`.
+2. `python3 app/tools/sync.py enrich --doc $W/dump/imports/<id>.json --out $W/<id>.json --id <id>`
+   - Englischer Name über `/cards/named`. Schlägt das fehl, wird der Name als gedruckter Name gesucht (`lang:<Sprache>` bzw. `lang:de`, `include_multilingual=true`). Der gedruckte Name landet dann in `dn` und die Sprache wird gesetzt.
+   - `cands` = alle Papier-Editionen (neueste zuerst) mit Scryfall-EUR-Preis, Bild-URL und dem Kennzeichen, ob es die Edition auf Deutsch gab; dazu `t` und `mc`.
+   - Gibt es nur eine Edition, wird sie vorausgewählt (nicht als geprüft markiert).
+   - Zeilen mit vorhandenen `cands` oder `done` bleiben unverändert (`--all` lädt die `cands` neu).
+3. Zurückschreiben **nur nach Simons Freigabe**: `ArtifactData` `set`, `collection: "imports"`, `doc_id: "<id>"`, `file_path` = Ausgabedatei, `if_version` = gelesene Version (das Skript gibt den Aufruf aus).

@@ -15,7 +15,7 @@ Ablauf (siehe .claude/skills/deckkasten-sync/SKILL.md):
 Generierte Dokumente werden nie überschrieben, sondern pro Lauf neu angelegt (Feld gen);
 die Seite nimmt jeweils die neueste vollständige Generation.
 """
-import argparse, gzip, io, json, os, re, sys, time, unicodedata, urllib.request, concurrent.futures as cf
+import argparse, gzip, io, json, os, re, sys, time, unicodedata, urllib.request, urllib.parse, urllib.error, concurrent.futures as cf
 from datetime import datetime, timezone
 
 UA = {"User-Agent": "deckkasten/1.0", "Accept": "application/json"}
@@ -252,6 +252,63 @@ def finalize(a):
     json.dump(dels, open(os.path.join(a.out, "deletes.json"), "w"), indent=1)
     print(f"{len(batches)} Batches in {bdir}, {len(dels)} alte Dokumente in deletes.json")
 
+# ---------- Import-Stapel ergänzen ----------
+SF = "https://api.scryfall.com"
+def sf(path, **params):
+    """Scryfall-Abfrage mit Pause (Rate-Limit); liefert None bei 404."""
+    url = path if path.startswith("http") else SF + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    time.sleep(0.11)
+    try: return get(url, tries=3)
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return None
+        raise
+def sf_all(path, **params):
+    j, out = sf(path, **params), []
+    while j:
+        out += j.get("data", [])
+        j = sf(j["next_page"]) if j.get("has_more") else None
+    return out
+def face_img(c):
+    f = c if "image_uris" in c else (c.get("card_faces") or [{}])[0]
+    return (f.get("image_uris") or {}).get("normal", "")
+def find_card(n, lang):
+    """Englische Karte zu einem Namen; deutsche (oder andere) gedruckte Namen über lang:xx + include_multilingual."""
+    c = sf("/cards/named", exact=n)
+    if c: return c, ""
+    for lg in dict.fromkeys([l for l in (lang, "de") if l and l != "en"]):
+        res = sf_all("/cards/search", q=f'"{n}" lang:{lg}', include_multilingual="true", unique="prints")
+        hit = [x for x in res if norm(x.get("printed_name") or "") == norm(n)] or res
+        if hit: return sf("/cards/named", exact=hit[0]["name"]), hit[0].get("printed_name") or n
+    c = sf("/cards/named", fuzzy=n)
+    return (c, "") if c else (None, "")
+def enrich(a):
+    raw = json.load(open(a.doc, encoding="utf-8"))
+    doc = raw.get("data", raw) if isinstance(raw, dict) and "rows" not in raw else raw
+    ver = raw.get("version") if doc is not raw else None
+    done, missing = [], []
+    for r in doc.get("rows", []):
+        if r.get("cands") and not a.all or r.get("done"): continue
+        card, printed = find_card(r["n"], r.get("lang", "en"))
+        if not card: missing.append(r["n"]); continue
+        oid = card.get("oracle_id") or (card.get("card_faces") or [{}])[0].get("oracle_id")
+        prints = [x for x in sf_all("/cards/search", q=f"oracleid:{oid}", unique="prints", order="released", dir="desc") if "paper" in x.get("games", [])]
+        de = {(x["set"], x["collector_number"]) for x in sf_all("/cards/search", q=f"oracleid:{oid} lang:de", unique="prints", include_multilingual="true")}
+        cands = [[x["set"], x["collector_number"], (x.get("released_at") or "")[:4], x.get("set_name", ""),
+                  float(x["prices"]["eur"]) if (x.get("prices") or {}).get("eur") else None, face_img(x),
+                  1 if (x["set"], x["collector_number"]) in de else 0] for x in prints]
+        old = r["n"]
+        if printed and not r.get("dn"): r["dn"] = printed
+        r["n"] = card["name"]; r["cands"] = cands
+        r["t"] = r.get("t") or card.get("type_line", "")
+        r["mc"] = r.get("mc") or card.get("mana_cost") or " // ".join(f.get("mana_cost", "") for f in card.get("card_faces", []) if f.get("mana_cost"))
+        if printed and r.get("lang", "en") == "en": r["lang"] = "de"
+        if len(cands) == 1 and not r.get("s"): r["s"], r["c"] = cands[0][0].upper(), cands[0][1]
+        done.append(f"{old} -> {r['n']} ({len(cands)} Editionen)")
+    out = os.path.abspath(a.out)
+    json.dump(doc, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("\n".join(done)); print(f"{len(done)} ergänzt, nicht gefunden: {missing}")
+    print(f"Zurückschreiben (nur nach Freigabe): ArtifactData set, collection imports, doc_id {a.id or '<id>'}, file_path {out}, if_version {ver or '<version>'}")
+
 FOLDER = {"commander": "commander/decks", "build": "commander/builds", "andere": "andere-formate", "andere-build": "andere-formate", "cube": "cube"}
 SECTEXT = {"SIDEBOARD": "GEPLANTE INCLUDES"}
 def deck_text(d):
@@ -294,6 +351,10 @@ if __name__ == "__main__":
     p1 = sp.add_parser("prepare"); p1.add_argument("--dump", required=True); p1.add_argument("--out", required=True); p1.add_argument("--images-seed")
     p2 = sp.add_parser("finalize"); p2.add_argument("--out", required=True)
     p3 = sp.add_parser("backup"); p3.add_argument("--dump", required=True); p3.add_argument("--repo", default=os.path.join(os.path.dirname(__file__), "..", ".."))
+    p4 = sp.add_parser("enrich", help="Import-Stapel ohne cands über Scryfall ergänzen")
+    p4.add_argument("--doc", required=True, help="imports-Dokument (ArtifactData get mit out_dir)"); p4.add_argument("--out", required=True)
+    p4.add_argument("--id", default=""); p4.add_argument("--all", action="store_true", help="auch Zeilen mit vorhandenen cands neu laden")
     a = ap.parse_args()
     if a.cmd == "backup": backup(a)
+    elif a.cmd == "enrich": enrich(a)
     else: os.makedirs(a.out, exist_ok=True); prepare(a) if a.cmd == "prepare" else finalize(a)
