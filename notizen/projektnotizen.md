@@ -9,6 +9,7 @@ Stand: 15.11.2026. Zusammengetragen aus den bisherigen Gesprächen. Wo sich ält
 - Fast alle Karten einer Deckliste außerhalb des SIDEBOARD sind vorhanden, gesleevt und spielbereit.
 - Früher in ManaBox: Ordner „Pioneer“ = Küchentischdecks (eigene Session), Liste „proxy's“ = Druckliste für fehlende Proxies – beide noch nicht im Repo.
 - Dandân ist bisher das einzige Nicht-Commander-Deck. Unfertige Commander-Decks werden getrennt von fertigen geführt.
+- Import prüfen (26.11.2026): Neue Karten kommen zuerst als Import-Stapel in die App (Collection `imports`), werden dort mit Edition, Sprache, Anzahl und Foil geprüft und erst dann in einen Ordner der Sammlung übernommen. Die Sammlung speichert jetzt die Sprache je Zeile. Erster Stapel: 69 Karten von drei Fotos (`sammlung/importe/imp-20261126-fotos.md`), noch nicht übernommen. Details und Datenformat: `app/README.md`.
 
 ## Allgemeine Deckbau-Vorlieben
 - Staples dürfen in mehreren Decks stehen. Einzigartige Karten oder gleicher Finisher/gleiche Strategie nicht mehrfach – gilt nur innerhalb einer Gruppe (Commander untereinander, 60-Karten-Decks untereinander). Zwischen Commander, 60-Karten-Decks und Cube spielen Doppelungen keine Rolle.

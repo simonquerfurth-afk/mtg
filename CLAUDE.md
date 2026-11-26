@@ -10,9 +10,11 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 - `andere-formate/` – Nicht-Commander-Decks (Dandân, 60-Karten-Builds)
 - `cube/Cube.txt` – Cube-Liste
 - `notizen/projektnotizen.md` – bisherige Entscheidungen und Deck-Konzepte
+- `app/` – Sicherung des Deckkastens (HTML, Abgleich-Skript, Anleitung; Doku in `app/README.md`)
+- `sammlung/importe/` – Sicherungen der Import-Stapel aus der App (Markdown-Liste + JSON)
 
 ## Bestand & Listen
-- Hauptquelle für Decks, Builds, Cube und Sammlung ist die App **Simons Deckkasten** (https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C, Datenbank über `ArtifactData`, Collections `decks` und `collection`). Simon arbeitet in der App; Claude liest vor jeder Arbeit den aktuellen Stand aus der App.
+- Hauptquelle für Decks, Builds, Cube und Sammlung ist die App **Simons Deckkasten** (https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C, Datenbank über `ArtifactData`, Collections `decks`, `collection` und `imports`). Simon arbeitet in der App; Claude liest vor jeder Arbeit den aktuellen Stand aus der App.
 - ManaBox wird nicht mehr verwendet. Die Dateien im Repo sind nur Sicherungen der App.
 - Die jeweils neueste vollständig übermittelte Sammlungs-/Ordnerliste gilt als aktueller Bestand und ersetzt alle früheren Versionen.
 - Der Sammlungsexport ist der physische Bestand (nur Originale). Decks, die nur als Listen existieren, sind Planungslisten.

@@ -1,0 +1,19 @@
+# Deckkasten-Abgleich (geplante Aufgabe)
+
+Deckkasten: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C
+Diese Anleitung und das Skript liegen als Dateien im Artefakt selbst (kein Repo nötig).
+
+Arbeitsordner anlegen: `W=$(mktemp -d)`.
+
+0. **Skript holen** – `Artifact` `action: "read"`, `url` wie oben, `path: "tools/sync.py.txt"`, `out_dir: "$W"`; Datei nach `$W/sync.py` kopieren.
+   Pillow prüfen mit `python3 -c "from PIL import Image"`. Schlägt das fehl (vorinstalliertes Pillow ist teils defekt): `python3 -m venv $W/venv && $W/venv/bin/pip install -q pillow` und alle folgenden Befehle mit `$W/venv/bin/python` statt `python3` ausführen.
+1. **Dump lesen** – je ein `ArtifactData` `action: "list"`, `query.limit: 1000`, `out_dir: "$W/dump"` für `decks`, `collection`, `images`, `cardinfo`, `oracle`, `prints`.
+2. **Vorbereiten** – `python3 $W/sync.py prepare --dump $W/dump --out $W/out` (lädt Scryfall- und Cardmarket-Daten, dauert einige Minuten).
+3. **Bilder hochladen** (nur wenn `upload_files` in der Ausgabe nicht leer ist) – `Artifact` mit `url`, `asset: true`, `file_paths` = Dateien aus `$W/out/upload/` (max. 25 pro Aufruf).
+   Die Ergebniszeilen unverändert nach `$W/out/assets.txt` schreiben, dann `python3 $W/sync.py finalize --out $W/out`.
+4. **Schreiben** – jede Datei `$W/out/batches/batch_NN.json` als `ArtifactData` `action: "batch"`, `writes` = Dateiinhalt.
+5. **Aufräumen** – danach `$W/out/deletes.json` als `ArtifactData` `batch` (bei mehr als 50 Einträgen in Portionen). Fehler beim Löschen sind harmlos.
+6. **Bericht** – kurz auf Deutsch: neue Bilder, Preisstand, unbekannte Karten (`missing` aus der Ausgabe).
+
+Nur `cardinfo`, `oracle`, `prints`, `images` schreiben. Decks und Sammlung nie verändern.
+Bei Netzfehlern (403 vom Proxy) abbrechen und den Host nennen.
