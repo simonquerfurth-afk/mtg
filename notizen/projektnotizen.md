@@ -64,8 +64,12 @@ Rot Madness/Burn (Torbran + Drakuseth), Weiß Ritter mit Ausrüstung (Bombe Sun 
 Regeln: einfach spielbar, Karten erklären sich selbst, kein Bibliothek-Durchsuchen, ohne Vorkenntnis verständlich, Power-Level ausgeglichen. Jedes Deck hat eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
 
 ## Cube
-- Interaktiver Cube, Zielgröße 450 Karten, keine Poison-Mechanik.
-- Nostalgische Karten wie Opposition, Isochron Scepter und Sneak Attack willkommen; Kiki-Jiki akzeptiert. Skullclamp, Umezawa's Jitte und Dockside Extortionist als Cuts betrachtet.
+- Strategie und KI-Regeln seit 26.11.2026 in der App (Sicherung: `notizen/deck-strategien.md`); offene Punkte im Notizfeld des Cubes. Weiterarbeit über die KI-Werkstatt der App.
+- Interaktiver, kampfbetonter Draft-Cube für 4–8 Spieler, 450 Karten, kein Power-Cube; wird auch im Team gespielt (Two-Headed Giant / 2 gegen 2). Oberste Frage bei jeder Karte: Spiele ich gern mit und gegen sie?
+- Farben: 59 je Farbe ± 5, Hybridkarten zählen je halb. Monofarbige Karten sollen in mehrere Archetypen passen.
+- Keine Zwei-Karten-Endlos-Combos, kein Lock/Stax; Poison/Toxic nur beiläufig. Opposition bleibt in Kykar.
+- 26.11.2026: Kiki-Jiki → Norin (SIDEBOARD), Sneak Attack raus (Original bleibt in Miirym), Kodama's Reach und Harrow raus; neu Bonecrusher Giant, Growth Spiral, Repudiate // Replicate, Kitesail Freebooter, Ram Through, Duress.
+- Budget nicht oberste Prämisse; Gesamtrahmen grob 100–500 €.
 
 ## Ältere Ideen
 - Wild Pair: nur bei sehr besonderem Konzept als Secret Commander, sonst werden die 4 Kopien verkauft.

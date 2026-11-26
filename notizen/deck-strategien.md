@@ -2,7 +2,7 @@
 
 Sicherung der Felder „Strategie“, „Regeln für KI-Vorschläge“ und „Power-Level“ aus der App (Stand 23.11.2026). Hauptquelle ist die App.
 
-Noch offen: Cube (eigene Sitzung).
+Cube eingetragen am 26.11.2026 (eigene Sitzung).
 
 ## Commander – Decks
 
@@ -388,3 +388,29 @@ Noch offen: Cube (eigene Sitzung).
 **Regeln:**
 
 - Die finale Liste ist bestätigt: keine Änderungen vorschlagen, nur Regelfragen beantworten.
+
+## Cube
+
+### Cube
+
+**Strategie:** Interaktiver Draft-Cube für 4–8 Spieler mit 450 Karten, damit auch zu sechst oder acht möglichst viel davon gedraftet wird. Oberstes Ziel ist Spielspaß – bei jeder Karte zuerst fragen: Spiele ich gern mit und gegen diese Karte? Eher langsamere Partien mit vielen Entscheidungen, in denen Combat eine zentrale Rolle spielt. Aggro darf schneller sein, aber man soll ein paar Züge spielen können. Kein Power-Cube; Karten, die das Spiel verhindern (Lock, Stax, Opposition), gehören nicht hinein.
+
+Archetypen je Farbpaar: WU Blink/Kontrolle, UB Reanimator, BR Aristocrats, RG Ramp/Big, GW Tokens, WB Lebensgewinn/Opfern, UR Spells, BG Friedhof, RW Ausrüstung/Aggro, UG Kopien/Value; dazu farblose Artefakte, die vor allem mit Blau zusammenspielen. Am wichtigsten: Monofarbige Karten sollen in mehrere Archetypen ihrer Farbe passen, damit der Draft offen bleibt; reine Synergie-Karten gibt es nur als begrenzten Kern.
+
+Mana-Fixing ist wichtig: Myr, Signets und Talismane in den Farben, mehr Ramp-Zauber in Grün. Der Cube wird auch im Team gespielt (Two-Headed Giant bzw. 2 gegen 2 mit wechselnden Paaren); Karten sollen dort funktionieren. Nostalgie-Karten wie Isochron Scepter sind willkommen.
+
+**Regeln:**
+
+- Spielspaß zuerst: Spiele ich gern mit und gegen diese Karte? Alle Karten zählen gleichwertig – egal ob vorhanden, bestellt oder im SIDEBOARD geplant. Nicht auf billig oder bequem optimieren.
+- Kein Power-Cube: keine Karten, die eine Partie allein entscheiden. Keine Endlos-Combos aus zwei Karten (wird eine entdeckt → Cut-Kandidat). Combos aus mehreren Teilen, auf die man sich hinspielen muss, sind okay.
+- Nichts, was das Spiel verhindert: kein Stax, kein Lock. Einzelner Discard ist okay, aber keine Discard-Strategie.
+- Poison/Toxic wird nicht gesucht; beiläufig okay, aber keine eigene Siegstrategie.
+- Combat ist zentral: Kreaturen und kampfbezogene Interaktion haben Gewicht.
+- Wichtigstes Auswahlkriterium: Monofarbige Karten sollen in mehrere Archetypen ihrer Farbe einspielen. Karten für nur einen Archetyp nur als begrenzter Kern.
+- Farben: Richtwert 59 Karten je Farbe, Korridor ±5 (54–64). Hybridkarten zählen je halb für beide Farben, nicht als mehrfarbig. Die zehn Farbpaare haben ungefähr gleich viele mehrfarbige Karten.
+- Jede Farbe braucht billiges Removal und etwas Value/Kartenvorteil (kein reiner Topdeck-Modus).
+- Fixing: Myr, Signets und Talismane bleiben als Fixer; Grün darf dafür mehr Ramp-Zauber haben. Reiner Ramp kostet höchstens 2 Mana; 3-Mana-Ramp nur mit Zusatznutzen (Karte, Körper, Synergie), z. B. Cultivate oder Palladium Myr.
+- Planeswalker sparsam (etwa 5) und nur moderat starke.
+- Teamtauglich: Bei negativen Effekten „each opponent“ statt „each other player“ bevorzugen. Positive Effekte für alle anderen Spieler sind im Teamspiel sogar gut und nicht ausgeschlossen.
+- Größe 450: Cuts nur vorschlagen, wenn 450 erreicht sind; jeder Vorschlag mit Begründung (Tausch 1:1).
+- Beschaffung: zuerst freie Originale aus der Sammlung prüfen – aber nur, wenn sie wirklich passen. Budget ist nicht die oberste Prämisse; 10–20 € für eine perfekt passende Karte sind okay, deutlich Teureres eher als Proxy. Gesamtrahmen für Zukäufe grob 100–500 €.

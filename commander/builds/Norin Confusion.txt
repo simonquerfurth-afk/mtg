@@ -1,5 +1,6 @@
 // STATUS: BUILD – unfertig, noch nicht gespielt
 // Idee: rote Binder-Karten verbauen; daraus wurde ein komplett verrücktes Chaos-Deck
+// Kiki-Jiki, Mirror Breaker aus dem Cube (26.11.2026): kopiert geklaute Kreaturen (Insurrection, Twist Allegiance) und Kreaturen mit Einsteige-Effekt; die Kopien bleiben. Risiko: Confusion in the Ranks kann ihn an Gegner geben.
 
 [COMMANDER]
 1 Norin the Wary (TSP) 171
@@ -72,6 +73,7 @@
 1 Jinxed Idol (M11) 208
 1 Kher Keep (MKC) 270
 1 Khârn the Betrayer (40K) 79
+1 Kiki-Jiki, Mirror Breaker (IMA) 136
 1 Liquimetal Torque (MH2) 228
 1 Mogg Infestation (STH) 93
 1 Mogg War Marshal (DMR) 131
