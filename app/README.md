@@ -2,7 +2,7 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 31 „Alle Karten auf Englisch“, Artifact-Version 1795725186-fb86).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 33 „Bilder aus eigenen Bildbögen“).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
@@ -16,6 +16,8 @@ Vorschläge in der KI-Werkstatt (`ai/<deck-id>`, Felder `quick` und `deep`) zeig
 3. sonst die Scryfall-Namenssuche als Bild (`api.scryfall.com/cards/named?format=image&exact=…`).
 
 Bei Vorschlägen von Claude wird `bild` deshalb immer mitgeliefert (siehe CLAUDE.md).
+
+**Wichtig:** Externe Bilder (Scryfall) werden in der App nicht angezeigt. Verlässlich sind nur die Bildbögen aus dem Abgleich. `sync.py prepare` nimmt deshalb auch alle Karten aus `ai` (Vorschläge) und `imports` (Import-Stapel) auf, wenn diese im Dump liegen. Die Import-Ansicht nutzt ebenfalls zuerst den Bildbogen.
 
 ## Import prüfen (seit 26.11.2026)
 

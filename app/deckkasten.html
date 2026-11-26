@@ -2000,7 +2000,9 @@ function impRowHtml(r, i) {
   const cs = impCands(r), cur = impCur(r), ed = canWrite && !r.done;
   // Bild: gewählte Edition, sonst neueste Edition mit Bild als Vorschau, sonst direkt von Scryfall (Set/Nr. oder Name).
   const sfImg = r.s && r.c ? `https://api.scryfall.com/cards/${encodeURIComponent(r.s.toLowerCase())}/${encodeURIComponent(r.c)}?format=image&version=normal` : `https://api.scryfall.com/cards/named?format=image&version=normal&exact=${encodeURIComponent(String(r.n).split(" // ")[0])}`;
-  const img = (cur?.[5] || (!r.s ? cs.find(x => x[5])?.[5] : "") || sfImg).trim(), preview = !cur?.[5] && !r.s && cs.length > 1;
+  const img = (cur?.[5] || (!r.s ? cs.find(x => x[5])?.[5] : "") || sfImg).trim(), preview = !r.s && cs.length > 1;
+  // Zuerst das Bild aus den eigenen Bildbögen (Abgleich), das lädt immer; externe Bilder nur als Notlösung.
+  const sprite = spriteStyle({ n: r.n, s: r.s, c: r.c, q: 1 }, "imports");
   const cls = r.done ? "done" : r.skip ? "skip" : r.ok ? "ok" : "warn";
   const warn = [];
   if (!r.done && !r.skip) {
@@ -2011,11 +2013,11 @@ function impRowHtml(r, i) {
     + cs.map(x => `<option value="${esc(x[0] + "|" + x[1])}" ${x === cur ? "selected" : ""}>${esc(String(x[0]).toUpperCase())} · ${esc(x[3])} (${esc(x[2])}) #${esc(x[1])}${x[4] != null ? " · " + eur(x[4]) : ""}</option>`).join("");
   const own = owned(r.n), dis = ed ? "" : "disabled";
   return `<div class="imrow ${cls} ${impBig.has(i) ? "big" : ""}">
-    <button type="button" class="imimg" data-imp="big" data-i="${i}" aria-label="Bild ${impBig.has(i) ? "verkleinern" : "vergrößern"}">${/^https:\/\//.test(img) ? `<img src="${esc(img)}" alt="${esc(r.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.textContent='kein Bild'">` : r.s ? "Bild nach dem nächsten Abgleich" : "Edition wählen"}</button>
+    <button type="button" class="imimg" data-imp="big" data-i="${i}" aria-label="Bild ${impBig.has(i) ? "verkleinern" : "vergrößern"}"${sprite ? ` style="${sprite};background-repeat:no-repeat;border-style:solid"` : ""}>${sprite ? "" : /^https:\/\//.test(img) ? `<img src="${esc(img)}" alt="${esc(r.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.textContent='kein Bild'">` : r.s ? "Bild nach dem nächsten Abgleich" : "Edition wählen"}</button>
     <div style="min-width:0">
       <h3>${esc(r.n)}${r.done ? '<span class="flag inc">übernommen</span>' : ""}</h3>
       <div class="muted" style="font-size:12.5px">${esc([r.t, r.mc].filter(Boolean).join(" · "))}${r.src ? ` · ${esc(r.src)}` : ""}${own ? ` · schon ${own}× in der Sammlung` : ""}</div>
-      ${warn.length ? `<div style="color:var(--warn);font-size:12.5px;margin-top:4px">${warn.map(esc).join(" · ")}</div>` : ""}${preview ? `<div class="hint">Bild zeigt die neueste Edition – nach der Wahl die gewählte.</div>` : ""}
+      ${warn.length ? `<div style="color:var(--warn);font-size:12.5px;margin-top:4px">${warn.map(esc).join(" · ")}</div>` : ""}${preview ? `<div class="hint">Bild zeigt eine Edition der Karte – zum Vergleichen der Editionen das Bild antippen oder die Auswahl ansehen.</div>` : ""}
       <div class="line"><select class="ed" data-impf="s" data-i="${i}" aria-label="Edition" ${dis}>${opts}</select></div>
       ${!cs.length || (r.s && !cur) ? `<div class="line"><label>Set <input type="text" data-impf="ms" data-i="${i}" value="${esc(r.s || "")}" size="5" ${dis}></label><label>Nr. <input type="text" data-impf="mc" data-i="${i}" value="${esc(r.c || "")}" size="5" ${dis}></label></div>` : ""}
       <div class="line"><label>Anzahl <input type="number" min="1" data-impf="q" data-i="${i}" value="${r.q}" ${dis}></label>

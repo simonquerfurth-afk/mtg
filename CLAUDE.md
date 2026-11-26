@@ -37,7 +37,7 @@ Alle Karten immer auf Englisch – auch wenn Simon eine deutsche Karte nennt ode
 - Zuerst freie Originale aus der Sammlung prüfen, danach Zukauf (mit groben Preisen).
 - Power-Level-Ziel des Decks einhalten; keine Game Changer über das Ziel hinaus.
 - Precons und Geschenke (Disa, Ms. Bumbleflower, Talrand) behalten ihren Sol Ring und ihre DNA.
-- Kartenvorschläge legt Claude als Vorschläge in die KI-Werkstatt der App (Dokument `ai/<deck-id>`, Feld `deep` im Format der Tiefenrecherche, dazu `deepState` = fertig), statt sie nur im Chat zu nennen. Jeder Vorschlag (Include und Cut) bekommt das Feld `bild` mit der Scryfall-Bild-URL (`image_uris.normal`, bei doppelseitigen Karten `card_faces[0]`), damit die App das Kartenbild direkt zeigt. Simon übernimmt oder lehnt sie in der App ab. Der Chat dient vor allem den Strategien.
+- Kartenvorschläge legt Claude als Vorschläge in die KI-Werkstatt der App (Dokument `ai/<deck-id>`, Feld `deep` im Format der Tiefenrecherche, dazu `deepState` = fertig), statt sie nur im Chat zu nennen. Jeder Vorschlag (Include und Cut) bekommt das Feld `bild` mit der Scryfall-Bild-URL (`image_uris.normal`, bei doppelseitigen Karten `card_faces[0]`), damit die App das Kartenbild direkt zeigt. Externe Bilder lädt die App nicht zuverlässig: Nach dem Anlegen von Vorschlägen oder Import-Stapeln läuft deshalb immer der Abgleich (`app/tools/anleitung.md`, inkl. `ai` und `imports`), damit die Karten in den eigenen Bildbögen stehen. Simon übernimmt oder lehnt sie in der App ab. Der Chat dient vor allem den Strategien.
 
 ## Deckbau
 - Ungewöhnliche, interaktive Konzepte mit relevanten Entscheidungen bevorzugen, keine monotonen Strategien.

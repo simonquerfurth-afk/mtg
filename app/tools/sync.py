@@ -80,8 +80,18 @@ def read_bulk(path):
             line = line.strip().rstrip(",")
             if line and line not in ("[", "]"): yield json.loads(line)
 
-def card_rows(decks, coll):
+def card_rows(decks, coll, ai=None, imports=None):
     rows = []  # (name, set, num, group)
+    # KI-Vorschläge (ai/<deck-id>: quick/deep) und Import-Stapel bekommen ebenfalls Bilder und Kartendaten,
+    # damit die App sie ohne externe Bilder zeigen kann.
+    for did, doc in (ai or {}).items():
+        for k in ("quick", "deep"):
+            for lst in ("includes", "cuts"):
+                for x in ((doc or {}).get(k) or {}).get(lst) or []:
+                    if x.get("name"): rows.append((x["name"], "", "", did, None))
+    for iid, doc in (imports or {}).items():
+        for r in (doc or {}).get("rows", []):
+            if r.get("n") and not r.get("skip"): rows.append((r["n"], r.get("s", ""), r.get("c", ""), "imports", None))
     for did, d in decks.items():
         for s in d.get("sections", []):
             for c in s["cards"]: rows.append((c["n"], c.get("s", ""), c.get("c", ""), did, c.get("sid")))
@@ -92,12 +102,13 @@ def card_rows(decks, coll):
 def prepare(a):
     gen = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
     decks, coll = load_dir(os.path.join(a.dump, "decks")), load_dir(os.path.join(a.dump, "collection"))
+    ai_docs, imp_docs = load_dir(os.path.join(a.dump, "ai")), load_dir(os.path.join(a.dump, "imports"))
     imgs = load_dir(os.path.join(a.dump, "images"))
     cur = max(imgs.values(), key=lambda x: x.get("gen", ""), default=None) if imgs else None
     if a.images_seed: cur = json.load(open(a.images_seed))
     sheets = list(cur["sheets"]) if cur else []
     pos = dict(cur.get("pos", {})) if cur else {}
-    rows = card_rows(decks, coll)
+    rows = card_rows(decks, coll, ai_docs, imp_docs)
     names = {front(r[0]) for r in rows} | {norm(r[0]) for r in rows}
     bulk, tags = download_sources()
     by_sn, by_id, by_name, sets = {}, {}, {}, {}
