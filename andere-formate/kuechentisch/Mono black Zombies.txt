@@ -21,9 +21,9 @@
 
 [INCLUDES]
 1 Cryptbreaker (EMN) 86
-1 Ghoulcaller Gisa (CC2) 2
 1 Gray Merchant of Asphodel (THS) 89
 1 Reassembling Skeleton (PLST) M19-116 #original
+1 Nether Traitor (TSR) 127 #original
 
 [CUTS]
 3 Lazotep Reaver (WAR) 96
