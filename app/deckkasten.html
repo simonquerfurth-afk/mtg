@@ -616,7 +616,7 @@ function addToCollection(cards, binder) {
   const byCh = {};
   for (const c of cards) {
     const ch = chunkOf(c.n), rows = byCh[ch] ||= clone(coll[ch] || []);
-    const lang = c.lang && c.lang !== "en" ? c.lang : "";
+    const lang = "";   // alle Karten auf Englisch
     const same = rows.find(r => norm(r.n) === norm(c.n) && (r.s || "") === (c.s || "") && (r.c || "") === (c.c || "") && !!r.f === !!c.f && (r.b || "") === binder && (r.lang || "") === lang);
     if (same) same.q += c.q; else rows.push({ n: c.n, q: c.q, ...(c.s ? { s: c.s } : {}), ...(c.c ? { c: c.c } : {}), ...(c.f ? { f: true } : {}), ...(c.e ? { e: true } : {}), ...(lang ? { lang } : {}), b: binder, add: new Date().toISOString().slice(0, 10) });
   }
@@ -966,12 +966,12 @@ function renderModal() {
   const edit = canWrite ? `<div class="blk"><span class="lbl">Bearbeiten</span>
       <label class="line">Edition <select id="dprint" style="flex:1 1 240px">${printOptions(r)}</select></label>
       <div class="line"><label>Anzahl <input type="number" min="0" id="dq" value="${r.q}"></label><label>Set <input type="text" id="ds" value="${esc(r.s || "")}" size="5"></label><label>Nr. <input type="text" id="dc" value="${esc(r.c || "")}" size="5"></label><label><input type="checkbox" id="df" ${r.f ? "checked" : ""}> Foil</label></div>
-      <div class="line"><label>Ordner <select id="dbinder">${binders.map(b => `<option ${b === (r.b || "Sammlung") ? "selected" : ""}>${esc(b)}</option>`).join("")}<option value="__new">Neuer Ordner …</option></select></label><label>Sprache <input type="text" id="dlang" value="${esc(r.lang || "en")}" size="3"></label></div>
+      <div class="line"><label>Ordner <select id="dbinder">${binders.map(b => `<option ${b === (r.b || "Sammlung") ? "selected" : ""}>${esc(b)}</option>`).join("")}<option value="__new">Neuer Ordner …</option></select></label></div>
       <div class="line"><button class="btn small primary" data-act="savecoll">Übernehmen</button><button class="btn small danger" data-act="delcoll">Aus Sammlung entfernen</button></div></div>
     <div class="blk"><span class="lbl">In ein Deck legen</span>
       <div class="line"><select id="cdeck" data-secs="cdsec" aria-label="Deck">${deckOptions(null, wantDeckOf(r.n))}</select><select id="cdsec" aria-label="Sektion">${targetSecOptions(wantDeckOf(r.n) || Object.keys(decks).sort((a, b) => decks[a].name.localeCompare(decks[b].name, "de"))[0], r.n)}</select><label>Anzahl <input type="number" min="1" max="${r.q}" id="cdq" value="1"></label><button class="btn small primary" data-act="colltodeck">In Deck legen</button></div>
       <span class="hint">${freeOrig(r.n)}× frei. Fehlt die Karte im Deck oder ist sie dort ein Proxy, wird genau diese Anzahl Kopien zum Original – der Rest bleibt, wie er ist. Sonst kommt sie als Original in die gewählte Sektion.</span></div>` : "";
-  $("#modal").innerHTML = sheetHtml(r, "binder-" + slug(r.b || "Sammlung"), r.n, `${r.s || "ohne Set"}${r.c ? " " + r.c : ""}${r.f ? " · Foil" : ""}${r.e ? " · Etched" : ""} · ${r.q}× im Ordner ${r.b || "Sammlung"}${r.lang && r.lang !== "en" ? " · " + r.lang.toUpperCase() : ""}`, "", edit);
+  $("#modal").innerHTML = sheetHtml(r, "binder-" + slug(r.b || "Sammlung"), r.n, `${r.s || "ohne Set"}${r.c ? " " + r.c : ""}${r.f ? " · Foil" : ""}${r.e ? " · Etched" : ""} · ${r.q}× im Ordner ${r.b || "Sammlung"}`, "", edit);
   decorateNav();
 }
 function renderWantSheet() {
@@ -1997,7 +1997,7 @@ function impCands(r) {
 }
 function impCur(r) { return impCands(r).find(x => String(x[0]).toLowerCase() === (r.s || "").toLowerCase() && String(x[1]).toLowerCase() === (r.c || "").toLowerCase()) || null; }
 function impRowHtml(r, i) {
-  const cs = impCands(r), cur = impCur(r), ed = canWrite && !r.done, hasDe = cs.some(x => x[6]);
+  const cs = impCands(r), cur = impCur(r), ed = canWrite && !r.done;
   // Bild: gewählte Edition, sonst neueste Edition mit Bild als Vorschau, sonst direkt von Scryfall (Set/Nr. oder Name).
   const sfImg = r.s && r.c ? `https://api.scryfall.com/cards/${encodeURIComponent(r.s.toLowerCase())}/${encodeURIComponent(r.c)}?format=image&version=normal` : `https://api.scryfall.com/cards/named?format=image&version=normal&exact=${encodeURIComponent(String(r.n).split(" // ")[0])}`;
   const img = (cur?.[5] || (!r.s ? cs.find(x => x[5])?.[5] : "") || sfImg).trim(), preview = !cur?.[5] && !r.s && cs.length > 1;
@@ -2005,22 +2005,20 @@ function impRowHtml(r, i) {
   const warn = [];
   if (!r.done && !r.skip) {
     if (!r.s) warn.push(cs.length ? `Edition wählen (${cs.length} zur Auswahl)` : "Keine Editionsdaten – Set und Nummer von Hand eintragen");
-    if (r.lang === "de" && cur && hasDe && !cur[6]) warn.push("Diese Edition gab es nicht auf Deutsch – Sprache oder Edition prüfen");
     if (r.s && !cur && cs.length) warn.push("Set/Nr. passt zu keiner bekannten Edition");
   }
   const opts = (cur ? "" : `<option value="" selected>${r.s ? esc(r.s + " " + (r.c || "")) + " (eigene Angabe)" : cs.length ? "Edition wählen …" : "keine Editionsdaten"}</option>`)
-    + cs.map(x => `<option value="${esc(x[0] + "|" + x[1])}" ${x === cur ? "selected" : ""}>${hasDe && r.lang === "de" ? (x[6] ? "DE ✓ · " : "nur EN · ") : ""}${esc(String(x[0]).toUpperCase())} · ${esc(x[3])} (${esc(x[2])}) #${esc(x[1])}${x[4] != null ? " · " + eur(x[4]) : ""}</option>`).join("");
+    + cs.map(x => `<option value="${esc(x[0] + "|" + x[1])}" ${x === cur ? "selected" : ""}>${esc(String(x[0]).toUpperCase())} · ${esc(x[3])} (${esc(x[2])}) #${esc(x[1])}${x[4] != null ? " · " + eur(x[4]) : ""}</option>`).join("");
   const own = owned(r.n), dis = ed ? "" : "disabled";
   return `<div class="imrow ${cls} ${impBig.has(i) ? "big" : ""}">
     <button type="button" class="imimg" data-imp="big" data-i="${i}" aria-label="Bild ${impBig.has(i) ? "verkleinern" : "vergrößern"}">${/^https:\/\//.test(img) ? `<img src="${esc(img)}" alt="${esc(r.n)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.textContent='kein Bild'">` : r.s ? "Bild nach dem nächsten Abgleich" : "Edition wählen"}</button>
     <div style="min-width:0">
-      <h3>${esc(r.n)}${r.dn ? `<small>gedruckt: „${esc(r.dn)}“</small>` : ""}${r.done ? '<span class="flag inc">übernommen</span>' : ""}</h3>
+      <h3>${esc(r.n)}${r.done ? '<span class="flag inc">übernommen</span>' : ""}</h3>
       <div class="muted" style="font-size:12.5px">${esc([r.t, r.mc].filter(Boolean).join(" · "))}${r.src ? ` · ${esc(r.src)}` : ""}${own ? ` · schon ${own}× in der Sammlung` : ""}</div>
       ${warn.length ? `<div style="color:var(--warn);font-size:12.5px;margin-top:4px">${warn.map(esc).join(" · ")}</div>` : ""}${preview ? `<div class="hint">Bild zeigt die neueste Edition – nach der Wahl die gewählte.</div>` : ""}
       <div class="line"><select class="ed" data-impf="s" data-i="${i}" aria-label="Edition" ${dis}>${opts}</select></div>
       ${!cs.length || (r.s && !cur) ? `<div class="line"><label>Set <input type="text" data-impf="ms" data-i="${i}" value="${esc(r.s || "")}" size="5" ${dis}></label><label>Nr. <input type="text" data-impf="mc" data-i="${i}" value="${esc(r.c || "")}" size="5" ${dis}></label></div>` : ""}
-      <div class="line"><label>Sprache <select data-impf="lang" data-i="${i}" ${dis}>${LANGS.map(([k, l]) => `<option value="${k}" ${k === (r.lang || "en") ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>
-        <label>Anzahl <input type="number" min="1" data-impf="q" data-i="${i}" value="${r.q}" ${dis}></label>
+      <div class="line"><label>Anzahl <input type="number" min="1" data-impf="q" data-i="${i}" value="${r.q}" ${dis}></label>
         <label><input type="checkbox" data-impf="f" data-i="${i}" ${r.f ? "checked" : ""} ${dis}> Foil</label></div>
       ${r.done ? "" : `<div class="line" style="gap:6px 16px"><label class="imchk"><input type="checkbox" data-impf="ok" data-i="${i}" ${r.ok ? "checked" : ""} ${r.skip || !ed ? "disabled" : ""}> geprüft</label><label class="muted"><input type="checkbox" data-impf="skip" data-i="${i}" ${r.skip ? "checked" : ""} ${dis}> nicht importieren</label></div>`}
     </div></div>`;
@@ -2038,15 +2036,15 @@ function renderImport() {
     <div class="dhead"><div><h1 class="t">Import prüfen</h1><p class="muted" style="margin:0;max-width:72ch">Neue Karten vor dem Übernehmen prüfen: stimmt der Name, welche Edition, welche Sprache, Foil? Geprüfte Karten kommen mit einem Klick in die Sammlung, in den gewählten Ordner.</p></div></div>`;
   if (ids.length) h += `<div class="imbatches" role="group" aria-label="Import-Stapel">${ids.map(id => { const x = imps[id], n = (x.rows || []).filter(r => impLive(r) && !r.ok).length; return `<button class="tchip" data-imp="pick" data-id="${esc(id)}" aria-pressed="${id === impSel}">${esc(x.name || id)}<span class="n">${n ? n + " offen" : "fertig"}</span></button>`; }).join("")}</div>`;
   if (canWrite) h += `<details style="margin-top:12px" ${ids.length ? "" : "open"}><summary class="link" style="text-decoration:none">+ Neuen Import anlegen (Liste einfügen)</summary>
-    <form class="form" id="impnew" style="max-width:760px"><label>Karten, eine pro Zeile (englische Namen; Set und Nummer optional) <textarea id="imptext" rows="6" style="font:13px var(--f-mono)" placeholder="1 Dispel&#10;2 Putrefy (GPT) 136&#10;Fling"></textarea></label>
-      <div class="line" style="gap:10px"><label>Name <input id="impname" placeholder="z. B. Booster-Abend" style="min-width:12em"></label><label>Sprache <select id="implang">${LANGS.map(([k, l]) => `<option value="${k}">${esc(l)}</option>`).join("")}</select></label><button class="btn primary" type="submit">Anlegen</button></div>
+    <form class="form" id="impnew" style="max-width:760px"><label>Karten, eine pro Zeile (englische Namen – deutsche Karten bitte mit englischem Namen; Set und Nummer optional) <textarea id="imptext" rows="6" style="font:13px var(--f-mono)" placeholder="1 Dispel&#10;2 Putrefy (GPT) 136&#10;Fling"></textarea></label>
+      <div class="line" style="gap:10px"><label>Name <input id="impname" placeholder="z. B. Booster-Abend" style="min-width:12em"></label><button class="btn primary" type="submit">Anlegen</button></div>
       <p class="hint">Editionen kommen aus deinen Kartendaten. Karten, die dort noch fehlen, bekommen Set und Nummer von Hand – oder du bittest Claude, den Stapel mit Scryfall-Daten (Bilder, alle Editionen) zu ergänzen.</p></form></details>`;
   if (!b) return $("#main").innerHTML = h + `<p class="empty">Noch kein Import. Füge oben eine Liste ein.</p></div>`;
   h += `<div class="tally"><div><b>${rows.length}</b><span>Einträge</span></div><div class="${open ? "off" : "ok"}"><b>${open}</b><span>noch offen</span></div><div class="ok"><b>${ready.length}</b><span>geprüft, bereit</span></div><div><b>${rows.filter(r => r.done).length}</b><span>übernommen</span></div>${rows.some(r => r.skip && !r.done) ? `<div><b>${rows.filter(r => r.skip && !r.done).length}</b><span>übersprungen</span></div>` : ""}</div>
     ${b.note ? `<p class="notes">${esc(b.note)}</p>` : ""}
     <div class="imfilter"><span class="lbl" style="font:600 11px var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)">Zeigen</span><div class="tchips">${Object.entries(IMPF).map(([k, [l, f]]) => { const n = rows.filter(f).length; return n || k === impFlt || k === "all" ? `<button class="tchip" data-imp="flt" data-k="${k}" aria-pressed="${impFlt === k}">${esc(l)}<span class="n">${n}</span></button>` : ""; }).join("")}</div>
       ${canWrite && withEd ? `<button class="btn small" data-imp="okall" title="Alle Karten, bei denen eine Edition gewählt ist, als geprüft markieren">${withEd} mit Edition als geprüft markieren</button>` : ""}</div>
-    <p class="hint" style="margin-top:8px">Bild antippen: groß ansehen. Eine Edition wählen markiert die Karte als geprüft (Häkchen lässt sich wieder entfernen). Bei deutschen Karten steht „DE ✓“ vor Editionen, die es auf Deutsch gab.</p>
+    <p class="hint" style="margin-top:8px">Bild antippen: groß ansehen. Eine Edition wählen markiert die Karte als geprüft (Häkchen lässt sich wieder entfernen). Alle Karten werden auf Englisch geführt, auch wenn das Original deutsch ist.</p>
     <div class="imlist">${shown.length ? shown.map(([r, i]) => impRowHtml(r, i)).join("") : `<p class="empty">Keine Karten in dieser Auswahl.</p>`}</div>`;
   if (canWrite) h += `<div class="imbar"><label class="line">Ordner <select id="impbinder">${binders.map(x => `<option ${x === bsel ? "selected" : ""}>${esc(x)}</option>`).join("")}<option value="__new">Neuer Ordner …</option></select></label>
       <button class="btn primary" data-imp="commit" ${ready.length ? "" : "disabled"}>${readyQ} geprüfte Karte${readyQ === 1 ? "" : "n"} in die Sammlung</button>
@@ -2097,7 +2095,7 @@ document.addEventListener("click", async e => {
     if (binder === "__new") { binder = $("#impbinder").parentElement.querySelector(".secname")?.value.trim(); if (!binder) return toast("Bitte einen Ordnernamen eingeben."); }
     const id = impSel, x = clone(imps[id]), ready = x.rows.filter(r => impLive(r) && r.ok);
     if (!ready.length) return toast("Noch keine Karte als geprüft markiert.");
-    const cards = ready.map(r => ({ n: r.n, q: r.q, ...(r.s ? { s: r.s } : {}), ...(r.c ? { c: r.c } : {}), ...(r.f ? { f: true } : {}), lang: r.lang || "en" }));
+    const cards = ready.map(r => ({ n: r.n, q: r.q, ...(r.s ? { s: r.s } : {}), ...(r.c ? { c: r.c } : {}), ...(r.f ? { f: true } : {}), lang: "en" }));
     const now = new Date().toISOString();
     ready.forEach(r => { r.done = now; r.ok = true; });
     x.binder = binder; addBinder = binder; imps[id] = x;
@@ -2110,7 +2108,7 @@ document.addEventListener("submit", async e => {
   if (e.target.id !== "impnew") return;
   e.preventDefault(); e.stopImmediatePropagation();
   const raw = $("#imptext").value.trim(); if (!raw) return;
-  const lang = $("#implang").value, rows = [], bad = [];
+  const lang = "en", rows = [], bad = [];
   raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean).forEach(l => {
     const c = parseLine(/^\d/.test(l) ? l : "1 " + l); if (!c) return bad.push(l);
     const o = oracle(c.n);
@@ -2302,7 +2300,7 @@ document.addEventListener("click", async e => {
       let binder = $("#dbinder").value; if (binder === "__new") { binder = $("#dbinder").parentElement.querySelector(".secname")?.value.trim(); if (!binder) { toast("Bitte einen Ordnernamen eingeben."); return; } }
       r.q = Math.max(0, parseInt($("#dq").value) || 0); const s = $("#ds").value.trim().toUpperCase(), cn = $("#dc").value.trim();
       if (s) r.s = s; else delete r.s; if (cn) r.c = cn; else delete r.c; if ($("#df").checked) r.f = true; else delete r.f; delete r.sid;
-      r.b = binder; const lang = $("#dlang").value.trim().toLowerCase(); if (lang && lang !== "en") r.lang = lang; else delete r.lang;
+      r.b = binder; delete r.lang;   // alle Karten auf Englisch
       closeModal(); return saveChunk(ch, rows, r.q ? "Karte aktualisiert" : `${r.n} entfernt`);
     }
     return;

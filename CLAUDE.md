@@ -2,6 +2,8 @@
 
 Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 
+Alle Karten immer auf Englisch – auch wenn Simon eine deutsche Karte nennt oder fotografiert: englischen Namen ermitteln (Scryfall) und die Karte überall (Decks, Sammlung, Imports, Vorschläge) als englische Karte führen, ohne Sprache Deutsch und ohne deutschen Namen.
+
 ## Ordnerstruktur
 - `sammlung/ManaBox_Collection.csv` – Sammlungsbestand (letzter Export vom 13.11.2026) = physischer Bestand (nur Originale)
 - `sammlung/Zugänge seit Export.txt` – Karten, die seitdem dazugekommen sind (laufend fortgeführt)

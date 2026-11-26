@@ -1,10 +1,10 @@
 {
  "at": "2026-11-26T18:30:00Z",
  "name": "Fotos 26.11. (69 Karten)",
- "note": "Aus drei Fotos erkannt. Deutsche Karten sind als Sprache Deutsch eingetragen, der englische Name steht oben, der gedruckte darunter. Vorausgewählte Editionen stammen von Set-Symbol/Sammlernummer auf dem Foto oder es gibt nur eine.",
+ "note": "Aus drei Fotos erkannt. Alle Karten sind auf Englisch eingetragen, auch die deutschen Originale. Vorausgewählte Editionen stammen von Set-Symbol/Sammlernummer auf dem Foto oder es gibt nur eine.",
  "rows": [
   {
-   "c": "",
+   "c": "90",
    "cands": [
     [
      "clb",
@@ -34,13 +34,12 @@
      0
     ]
    ],
-   "dn": "Renari die Wunderhändlerin",
-   "lang": "de",
+   "lang": "en",
    "mc": "{3}{U}",
    "n": "Renari, Merchant of Marvels",
-   "ok": false,
+   "ok": true,
    "q": 1,
-   "s": "",
+   "s": "CLB",
    "src": "Foto 1",
    "t": "Legendary Creature — Dragon Artificer"
   },
@@ -57,11 +56,10 @@
      1
     ]
    ],
-   "dn": "Lapislazulikugel der Drachen",
-   "lang": "de",
+   "lang": "en",
    "mc": "{2}{U}",
    "n": "Lapis Orb of Dragonkind",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "CLB",
    "src": "Foto 1",
@@ -80,11 +78,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{4}{U}{U}",
    "n": "Archive Dragon",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "WOE",
    "src": "Foto 1",
@@ -193,7 +190,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{3}{U}{U}{U}",
    "n": "Arcanis the Omnipotent",
@@ -225,8 +221,7 @@
      1
     ]
    ],
-   "dn": "Drakonisches Wissen",
-   "lang": "de",
+   "lang": "en",
    "mc": "{5}{U}",
    "n": "Draconic Lore",
    "ok": false,
@@ -266,11 +261,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{5}{U}",
    "n": "Mass Polymorph",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "M11",
    "src": "Foto 1",
@@ -316,7 +310,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{U}",
    "n": "Dispel",
@@ -348,7 +341,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{3}{U}",
    "n": "Pirate's Prize",
@@ -380,7 +372,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{U}",
    "n": "Tamiyo's Logbook",
@@ -421,7 +412,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{U}",
    "n": "Nimble Obstructionist",
@@ -471,11 +461,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{U}{U}",
    "n": "Sinister Sabotage",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "GRN",
    "src": "Foto 1",
@@ -530,11 +519,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{3}{U}",
    "n": "March of the Machines",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "MRD",
    "src": "Foto 1",
@@ -562,7 +550,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{4}{U}{U}",
    "n": "Overwhelming Intellect",
@@ -594,8 +581,7 @@
      1
     ]
    ],
-   "dn": "Serras Wächterin",
-   "lang": "de",
+   "lang": "en",
    "mc": "{4}{W}{W}",
    "n": "Serra's Guardian",
    "ok": false,
@@ -617,11 +603,10 @@
      1
     ]
    ],
-   "dn": "Loxodon-Bestrafer",
-   "lang": "de",
+   "lang": "en",
    "mc": "{3}{W}",
    "n": "Loxodon Punisher",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "MRD",
    "src": "Foto 1",
@@ -640,11 +625,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{W}",
    "n": "Aura Blast",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "PLS",
    "src": "Foto 1",
@@ -663,11 +647,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{3}{W}",
    "n": "Auriok Windwalker",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "5DN",
    "src": "Foto 1",
@@ -686,11 +669,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{W}",
    "n": "Auriok Steelshaper",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "MRD",
    "src": "Foto 1",
@@ -736,11 +718,10 @@
      0
     ]
    ],
-   "dn": "Ungebärdige Meute",
-   "lang": "de",
+   "lang": "en",
    "mc": "{1}{W}",
    "n": "Unruly Mob",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "SOI",
    "src": "Foto 1",
@@ -759,11 +740,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}",
    "n": "Myr Moonvessel",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "DST",
    "src": "Foto 2",
@@ -782,11 +762,10 @@
      1
     ]
    ],
-   "dn": "Stromdiener",
-   "lang": "de",
+   "lang": "en",
    "mc": "{2}",
    "n": "Voltaic Servant",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "DOM",
    "src": "Foto 2",
@@ -823,7 +802,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{4}",
    "n": "Lodestone Myr",
@@ -846,11 +824,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}",
    "n": "Short Bow",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "BLB",
    "src": "Foto 2",
@@ -878,8 +855,7 @@
      1
     ]
    ],
-   "dn": "Wimpelklinge",
-   "lang": "de",
+   "lang": "en",
    "mc": "{3}",
    "n": "Pennon Blade",
    "ok": false,
@@ -973,7 +949,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{7}",
    "n": "Sandstone Oracle",
@@ -1005,11 +980,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{5}",
    "n": "Dragon Arch",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "2X2",
    "src": "Foto 2",
@@ -1046,7 +1020,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{R}",
    "n": "Runaway Steam-Kin",
@@ -1087,7 +1060,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{R}",
    "n": "Raid Bombardment",
@@ -1254,8 +1226,7 @@
      1
     ]
    ],
-   "dn": "Flugstunde",
-   "lang": "de",
+   "lang": "en",
    "mc": "{1}{R}",
    "n": "Fling",
    "ok": false,
@@ -1295,7 +1266,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{R}",
    "n": "Frostling",
@@ -1345,7 +1315,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{R}",
    "n": "Vindictive Flamestoker",
@@ -1404,8 +1373,7 @@
      0
     ]
    ],
-   "dn": "Mogg-Wachposten",
-   "lang": "de",
+   "lang": "en",
    "mc": "{R}",
    "n": "Mogg Sentry",
    "ok": false,
@@ -1427,11 +1395,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{R}",
    "n": "Cinderclasm",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "ZNR",
    "src": "Foto 2",
@@ -1450,11 +1417,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{R}",
    "n": "Cavalcade of Calamity",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "RNA",
    "src": "Foto 2",
@@ -1482,7 +1448,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{R}",
    "n": "Rhuk, Hexgold Nabber",
@@ -1523,7 +1488,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{R}",
    "n": "Goblin Assault",
@@ -1555,8 +1519,7 @@
      1
     ]
    ],
-   "dn": "Kampfinstinkt",
-   "lang": "de",
+   "lang": "en",
    "mc": "{2}{R}",
    "n": "Bestial Fury",
    "ok": false,
@@ -1587,8 +1550,7 @@
      1
     ]
    ],
-   "dn": "Schlachtruf der Gorillas",
-   "lang": "de",
+   "lang": "en",
    "mc": "{1}{R}",
    "n": "Gorilla War Cry",
    "ok": false,
@@ -1610,11 +1572,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{R}",
    "n": "Shattering Pulse",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "EXO",
    "src": "Foto 2",
@@ -1660,11 +1621,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{3}{B}",
    "n": "Price of Fame",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "GRN",
    "src": "Foto 2",
@@ -1719,7 +1679,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{3}{B}",
    "n": "Vindictive Vampire",
@@ -1832,7 +1791,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{B}",
    "n": "Festering Goblin",
@@ -1855,11 +1813,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{B}",
    "n": "Bilious Skulldweller",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "ONE",
    "src": "Foto 2",
@@ -1896,7 +1853,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{B}",
    "n": "Marauding Blight-Priest",
@@ -2126,8 +2082,7 @@
      1
     ]
    ],
-   "dn": "Zu Staub zurückkehren",
-   "lang": "de",
+   "lang": "en",
    "mc": "{2}{W}{W}",
    "n": "Return to Dust",
    "ok": false,
@@ -2149,11 +2104,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{3}{W}",
    "n": "Lagonna-Band Storyteller",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "THB",
    "src": "Foto 2",
@@ -2190,7 +2144,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{W}",
    "n": "Reciprocate",
@@ -2231,11 +2184,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{W}{W}",
    "n": "Ajani's Last Stand",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "M19",
    "src": "Foto 2",
@@ -2263,11 +2215,10 @@
      0
     ]
    ],
-   "dn": "Neue Grenzen",
-   "lang": "de",
+   "lang": "en",
    "mc": "{X}{G}",
    "n": "New Frontiers",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "ODY",
    "src": "Foto 3",
@@ -2286,11 +2237,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{G}",
    "n": "Jade Orb of Dragonkind",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "CLB",
    "src": "Foto 3",
@@ -2336,8 +2286,7 @@
      1
     ]
    ],
-   "dn": "Efeuelementar",
-   "lang": "de",
+   "lang": "en",
    "mc": "{X}{G}",
    "n": "Ivy Elemental",
    "ok": false,
@@ -2368,8 +2317,7 @@
      1
     ]
    ],
-   "dn": "Augen im Dickicht",
-   "lang": "de",
+   "lang": "en",
    "mc": "{1}{G}{G}",
    "n": "Waiting in the Weeds",
    "ok": false,
@@ -2409,7 +2357,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{R/G}{R/G}",
    "n": "Giant Solifuge",
@@ -2459,8 +2406,7 @@
      0
     ]
    ],
-   "dn": "Jan Jansen, Chaosschöpfer",
-   "lang": "de",
+   "lang": "en",
    "mc": "{R}{W}{B}",
    "n": "Jan Jansen, Chaos Crafter",
    "ok": false,
@@ -2482,11 +2428,10 @@
      1
     ]
    ],
-   "dn": "Rhystische Höhle",
-   "lang": "de",
+   "lang": "en",
    "mc": "",
    "n": "Rhystic Cave",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "PCY",
    "src": "Foto 3",
@@ -2505,11 +2450,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{G}",
    "n": "Winds of Qal Sisma",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "FRF",
    "src": "Foto 3",
@@ -2555,8 +2499,7 @@
      0
     ]
    ],
-   "dn": "Wiedererwachen der Natur",
-   "lang": "de",
+   "lang": "en",
    "mc": "{2}{G}{G}",
    "n": "Nature's Resurgence",
    "ok": false,
@@ -2587,7 +2530,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{1}{G}",
    "n": "Kronch Wrangler",
@@ -2610,11 +2552,10 @@
      1
     ]
    ],
-   "dn": "Symbiotische Aufstellung",
-   "lang": "de",
+   "lang": "en",
    "mc": "{2}{G}",
    "n": "Symbiotic Deployment",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "APC",
    "src": "Foto 3",
@@ -2660,7 +2601,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{B/R}",
    "n": "Rakdos Cackler",
@@ -2719,11 +2659,10 @@
      0
     ]
    ],
-   "dn": "Karneolkugel der Drachen",
-   "lang": "de",
+   "lang": "en",
    "mc": "{2}{R}",
    "n": "Carnelian Orb of Dragonkind",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "CLB",
    "src": "Foto 3",
@@ -2769,7 +2708,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{G}{U}",
    "n": "Zegana, Utopian Speaker",
@@ -2819,7 +2757,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{W}{W}{U}{U}",
    "n": "Dream Trawler",
@@ -3103,8 +3040,7 @@
      1
     ]
    ],
-   "dn": "Verfaulen lassen",
-   "lang": "de",
+   "lang": "en",
    "mc": "{1}{B}{G}",
    "n": "Putrefy",
    "ok": false,
@@ -3153,7 +3089,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{G}{W}",
    "n": "Bronzehide Lion",
@@ -3194,7 +3129,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{2}{G}{U}",
    "n": "Sharktocrab",
@@ -3226,7 +3160,6 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{R/G}{R/G}{R/G}{R/G}{R/G}",
    "n": "Deus of Calamity",
@@ -3267,8 +3200,7 @@
      0
     ]
    ],
-   "dn": "Korlessa die Drachensängerin",
-   "lang": "de",
+   "lang": "en",
    "mc": "{G}{U}",
    "n": "Korlessa, Scale Singer",
    "ok": false,
@@ -3290,11 +3222,10 @@
      0
     ]
    ],
-   "dn": "",
    "lang": "en",
    "mc": "{5}{W}",
    "n": "Plea for Guidance",
-   "ok": false,
+   "ok": true,
    "q": 1,
    "s": "BNG",
    "src": "Foto 3",

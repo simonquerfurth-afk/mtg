@@ -2,7 +2,7 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 29 „Import-Karten immer mit Bild“, Artifact-Version 1795723430-76e0).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 30 „Alle Karten auf Englisch“, Artifact-Version 1795725125-f22d).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
@@ -34,8 +34,8 @@ Ansicht im Regal: „Import prüfen“ (Zähler = noch offene Karten). Neue Kart
 | `binder` | zuletzt gewählter Zielordner (wird beim Übernehmen gesetzt) |
 | `n` | englischer Kartenname |
 | `q` | Anzahl |
-| `lang` | Sprache (`en`, `de`, `fr`, `it`, `es`, `pt`, `ja`, `ru`, `zhs`, `ko`) |
-| `dn` | gedruckter (z. B. deutscher) Name |
+| `lang` | immer `en` – alle Karten werden auf Englisch geführt, auch deutsche Originale |
+| `dn` | (nicht mehr verwendet) |
 | `src` | Herkunft, z. B. „Foto 2“ oder „eingefügt“ |
 | `s`, `c` | gewählte Edition: Set-Code, Sammlernummer (leer = noch nicht gewählt) |
 | `f` | Foil |
@@ -48,11 +48,11 @@ Ansicht im Regal: „Import prüfen“ (Zähler = noch offene Karten). Neue Kart
 **Bilder** – jede Import-Karte zeigt sofort ein Bild: gewählte Edition (`cands`-Bild-URL), ohne gewählte Edition die neueste Edition mit Bild als Vorschau, sonst direkt von Scryfall (`/cards/<set>/<nr>?format=image` bzw. Namenssuche). Claude legt Stapel immer mit vollständigen `cands` inkl. Bild-URL an.
 
 **Ablauf**
-1. Stapel anlegen: entweder per Texteinfügen in der App (eine Karte pro Zeile, englische Namen, Set/Nummer optional, eine Sprache für alle) – `cands` bleibt dann leer und die Editionen kommen aus `prints` – oder Claude legt einen Stapel mit vollständigen `cands` an (z. B. aus Fotos).
-2. Pro Karte Edition, Sprache, Anzahl, Foil wählen; „geprüft“ oder „nicht importieren“ setzen. Bei deutschen Karten zeigt die Auswahl „DE ✓“ für Editionen, die es auf Deutsch gab, und warnt sonst.
+1. Stapel anlegen: entweder per Texteinfügen in der App (eine Karte pro Zeile, englische Namen, Set/Nummer optional) – `cands` bleibt dann leer und die Editionen kommen aus `prints` – oder Claude legt einen Stapel mit vollständigen `cands` an (z. B. aus Fotos).
+2. Pro Karte Edition, Anzahl, Foil wählen; „geprüft“ oder „nicht importieren“ setzen. Eine Sprachauswahl gibt es nicht: alles ist Englisch.
 3. Unten den Ordner wählen (oder neuen anlegen) → alle geprüften Karten gehen über `addToCollection` in die Sammlung; sie werden im Stapel als `done` markiert. Offene Karten bleiben im Stapel.
 
-`addToCollection` speichert die Sprache (`lang`, nur wenn nicht Englisch) mit und fasst Zeilen verschiedener Sprachen nicht mehr zusammen.
+`addToCollection` speichert keine Sprache: alle Karten in der Sammlung gelten als englisch (Simons Regel seit 26.11.2026).
 
 Gesicherte Stapel: `sammlung/importe/` (Kartenliste als Markdown + Rohdaten als JSON).
 
@@ -62,8 +62,8 @@ Für Stapel, die in der App per Texteinfügen entstanden sind (`cands` leer):
 
 1. Dokument lesen: `ArtifactData` `get`, `collection: "imports"`, `doc_id: "<id>"`, `out_dir: "$W/dump"`.
 2. `python3 app/tools/sync.py enrich --doc $W/dump/imports/<id>.json --out $W/<id>.json --id <id>`
-   - Englischer Name über `/cards/named`. Schlägt das fehl, wird der Name als gedruckter Name gesucht (`lang:<Sprache>` bzw. `lang:de`, `include_multilingual=true`). Der gedruckte Name landet dann in `dn` und die Sprache wird gesetzt.
-   - `cands` = alle Papier-Editionen (neueste zuerst) mit Scryfall-EUR-Preis, Bild-URL und dem Kennzeichen, ob es die Edition auf Deutsch gab; dazu `t` und `mc`.
+   - Englischer Name über `/cards/named`. Schlägt das fehl, wird der Name als gedruckter Name gesucht (`lang:<Sprache>` bzw. `lang:de`, `include_multilingual=true`). Die Karte wird mit dem englischen Namen und `lang: en` eingetragen.
+   - `cands` = alle Papier-Editionen (neueste zuerst) mit Scryfall-EUR-Preis, Bild-URL; das letzte Feld (gab es auf Deutsch) wird nicht mehr ausgewertet; dazu `t` und `mc`.
    - Gibt es nur eine Edition, wird sie vorausgewählt (nicht als geprüft markiert).
    - Zeilen mit vorhandenen `cands` oder `done` bleiben unverändert (`--all` lädt die `cands` neu).
 3. Zurückschreiben **nur nach Simons Freigabe**: `ArtifactData` `set`, `collection: "imports"`, `doc_id: "<id>"`, `file_path` = Ausgabedatei, `if_version` = gelesene Version (das Skript gibt den Aufruf aus).

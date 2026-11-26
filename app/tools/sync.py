@@ -272,7 +272,7 @@ def face_img(c):
     f = c if "image_uris" in c else (c.get("card_faces") or [{}])[0]
     return (f.get("image_uris") or {}).get("normal", "")
 def find_card(n, lang):
-    """Englische Karte zu einem Namen; deutsche (oder andere) gedruckte Namen über lang:xx + include_multilingual."""
+    """Englische Karte zu einem Namen; deutsche (oder andere) gedruckte Namen werden über lang:xx + include_multilingual ins Englische übersetzt."""
     c = sf("/cards/named", exact=n)
     if c: return c, ""
     for lg in dict.fromkeys([l for l in (lang, "de") if l and l != "en"]):
@@ -297,11 +297,10 @@ def enrich(a):
                   float(x["prices"]["eur"]) if (x.get("prices") or {}).get("eur") else None, face_img(x),
                   1 if (x["set"], x["collector_number"]) in de else 0] for x in prints]
         old = r["n"]
-        if printed and not r.get("dn"): r["dn"] = printed
         r["n"] = card["name"]; r["cands"] = cands
         r["t"] = r.get("t") or card.get("type_line", "")
         r["mc"] = r.get("mc") or card.get("mana_cost") or " // ".join(f.get("mana_cost", "") for f in card.get("card_faces", []) if f.get("mana_cost"))
-        if printed and r.get("lang", "en") == "en": r["lang"] = "de"
+        r["lang"] = "en"; r.pop("dn", None)   # alle Karten auf Englisch (Simons Regel)
         if len(cands) == 1 and not r.get("s"): r["s"], r["c"] = cands[0][0].upper(), cands[0][1]
         done.append(f"{old} -> {r['n']} ({len(cands)} Editionen)")
     out = os.path.abspath(a.out)
