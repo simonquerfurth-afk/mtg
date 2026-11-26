@@ -2,7 +2,7 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 27 „KI-Vorschläge mit Kartenbild“, Artifact-Version 1795723161-6f1a).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 29 „Import-Karten immer mit Bild“, Artifact-Version 1795723430-76e0).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
@@ -44,6 +44,8 @@ Ansicht im Regal: „Import prüfen“ (Zähler = noch offene Karten). Neue Kart
 | `ok` | geprüft (Edition wählen setzt es automatisch) |
 | `skip` | nicht importieren |
 | `done` | übernommen (Zeitpunkt) |
+
+**Bilder** – jede Import-Karte zeigt sofort ein Bild: gewählte Edition (`cands`-Bild-URL), ohne gewählte Edition die neueste Edition mit Bild als Vorschau, sonst direkt von Scryfall (`/cards/<set>/<nr>?format=image` bzw. Namenssuche). Claude legt Stapel immer mit vollständigen `cands` inkl. Bild-URL an.
 
 **Ablauf**
 1. Stapel anlegen: entweder per Texteinfügen in der App (eine Karte pro Zeile, englische Namen, Set/Nummer optional, eine Sprache für alle) – `cands` bleibt dann leer und die Editionen kommen aus `prints` – oder Claude legt einen Stapel mit vollständigen `cands` an (z. B. aus Fotos).

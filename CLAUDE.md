@@ -15,6 +15,7 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 
 ## Bestand & Listen
 - Hauptquelle für Decks, Builds, Cube und Sammlung ist die App **Simons Deckkasten** (https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C, Datenbank über `ArtifactData`, Collections `decks`, `collection` und `imports`). Simon arbeitet in der App; Claude liest vor jeder Arbeit den aktuellen Stand aus der App.
+- Import-Stapel (Collection `imports`) legt Claude immer mit Bildern an: jede Zeile mit vollständigen `cands` inkl. Scryfall-Bild-URL (bei per Text angelegten Stapeln `app/tools/sync.py enrich`). Die App zeigt zusätzlich jede Import-Karte sofort mit Scryfall-Bild, auch ohne gewählte Edition.
 - ManaBox wird nicht mehr verwendet. Die Dateien im Repo sind nur Sicherungen der App.
 - Die jeweils neueste vollständig übermittelte Sammlungs-/Ordnerliste gilt als aktueller Bestand und ersetzt alle früheren Versionen.
 - Der Sammlungsexport ist der physische Bestand (nur Originale). Decks, die nur als Listen existieren, sind Planungslisten.

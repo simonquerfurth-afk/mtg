@@ -1998,7 +1998,9 @@ function impCands(r) {
 function impCur(r) { return impCands(r).find(x => String(x[0]).toLowerCase() === (r.s || "").toLowerCase() && String(x[1]).toLowerCase() === (r.c || "").toLowerCase()) || null; }
 function impRowHtml(r, i) {
   const cs = impCands(r), cur = impCur(r), ed = canWrite && !r.done, hasDe = cs.some(x => x[6]);
-  const img = (cur?.[5] || (cs.length === 1 ? cs[0][5] : "") || "").trim();
+  // Bild: gewählte Edition, sonst neueste Edition mit Bild als Vorschau, sonst direkt von Scryfall (Set/Nr. oder Name).
+  const sfImg = r.s && r.c ? `https://api.scryfall.com/cards/${encodeURIComponent(r.s.toLowerCase())}/${encodeURIComponent(r.c)}?format=image&version=normal` : `https://api.scryfall.com/cards/named?format=image&version=normal&exact=${encodeURIComponent(String(r.n).split(" // ")[0])}`;
+  const img = (cur?.[5] || (!r.s ? cs.find(x => x[5])?.[5] : "") || sfImg).trim(), preview = !cur?.[5] && !r.s && cs.length > 1;
   const cls = r.done ? "done" : r.skip ? "skip" : r.ok ? "ok" : "warn";
   const warn = [];
   if (!r.done && !r.skip) {
@@ -2014,7 +2016,7 @@ function impRowHtml(r, i) {
     <div style="min-width:0">
       <h3>${esc(r.n)}${r.dn ? `<small>gedruckt: „${esc(r.dn)}“</small>` : ""}${r.done ? '<span class="flag inc">übernommen</span>' : ""}</h3>
       <div class="muted" style="font-size:12.5px">${esc([r.t, r.mc].filter(Boolean).join(" · "))}${r.src ? ` · ${esc(r.src)}` : ""}${own ? ` · schon ${own}× in der Sammlung` : ""}</div>
-      ${warn.length ? `<div style="color:var(--warn);font-size:12.5px;margin-top:4px">${warn.map(esc).join(" · ")}</div>` : ""}
+      ${warn.length ? `<div style="color:var(--warn);font-size:12.5px;margin-top:4px">${warn.map(esc).join(" · ")}</div>` : ""}${preview ? `<div class="hint">Bild zeigt die neueste Edition – nach der Wahl die gewählte.</div>` : ""}
       <div class="line"><select class="ed" data-impf="s" data-i="${i}" aria-label="Edition" ${dis}>${opts}</select></div>
       ${!cs.length || (r.s && !cur) ? `<div class="line"><label>Set <input type="text" data-impf="ms" data-i="${i}" value="${esc(r.s || "")}" size="5" ${dis}></label><label>Nr. <input type="text" data-impf="mc" data-i="${i}" value="${esc(r.c || "")}" size="5" ${dis}></label></div>` : ""}
       <div class="line"><label>Sprache <select data-impf="lang" data-i="${i}" ${dis}>${LANGS.map(([k, l]) => `<option value="${k}" ${k === (r.lang || "en") ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>
