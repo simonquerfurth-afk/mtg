@@ -3,12 +3,14 @@
 1 Aetherize (ZNC) 23
 2 Barrin, Tolarian Archmage (M21) 45
 3 Brineborn Cutthroat (FDN) 152
+1 Chasm Skulker (MOC) 218
 2 Counterspell (5ED) 77
 1 Dungeon Geists (M20) 57
 1 Equilibrium (EXO) 32
 1 Exclude (CMM) 90
 1 Frantic Search (PLST) UMA-57
 2 Frogify (2XM) 52
+1 Grappling Kraken (FDN) 39
 2 Into the Roil (CMR) 397
 24 Island (SOS) 274
 2 Mulldrifter (2X2) 60
@@ -20,13 +22,7 @@
 3 Tolarian Terror (FDN) 167
 1 Tromokratis (CMR) 408
 1 Vapor Snag (MM2) 66
+1 Wizard's Retort (DOM) 75
 
 [INCLUDES]
 1 Quick Study (SOS) 65
-1 Grappling Kraken (FDN) 39 #original
-1 Chasm Skulker (MOC) 218 #original
-1 Wizard's Retort (DOM) 75 #original
-
-[CUTS]
-2 Fog Bank (FDN) 591
-1 Forbid (EXO) 35
