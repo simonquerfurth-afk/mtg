@@ -3,24 +3,29 @@
 3 Carrion Feeder (SCG) 59
 2 Cemetery Reaper (DRC) 87
 1 Cemetery Recruitment (FDN) 517
+1 Corrupted Conviction
 1 Cover of Darkness (ONS) 133
 2 Fleshbag Marauder (ALA) 76
 1 Grave Titan (DRC) 42
 2 Jadar, Ghoulcaller of Nephalia (SOC) 217
 1 Nether Traitor (TSR) 127
 1 Oversold Cemetery (DMR) 428
+1 Phyrexian Plaguelord
 2 Putrid Goblin (MH1) 101
 1 Reassembling Skeleton (PLST) M19-116
 4 Shambling Ghast (AFR) 119
+20 Swamp (SOS) 276
 3 Tattered Mummy (M19) 295
 2 Tragic Slip (INR) 134
 2 Undead Augur (DRC) 100
+1 Unholy Grotto (ONS) 327
 1 Vampiric Rites (WOT) 37
 2 Victim of Night (DDQ) 67
 2 Victimize (C14) 169
-22 Swamp (SOS) 276
-1 Unholy Grotto (ONS) 327
 
 [INCLUDES]
 1 Cryptbreaker (EMN) 86
 1 Gray Merchant of Asphodel (THS) 89
+
+[CUTS]
+1 Swamp (SOS) 276
