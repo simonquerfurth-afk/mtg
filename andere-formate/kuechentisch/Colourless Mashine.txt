@@ -18,7 +18,7 @@
 1 Myr Matrix (DST) 132
 2 Myr Retriever (2XM) 277
 3 Palladium Myr (CMM) 967
-4 Signal Pest (MBS) 131
+2 Signal Pest (MBS) 131
 1 Silver Myr (NEC) 158
 2 Spatial Contortion (CMM) 809
 2 Steel Overseer (DDF) 44
@@ -31,4 +31,8 @@
 
 [INCLUDES]
 1 Frogmite (MM2) 215
-1 Meteor Golem
+2 Meteor Golem
+1 Triskelion
+
+[CUTS]
+2 Signal Pest (MBS) 131
