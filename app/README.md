@@ -2,11 +2,17 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 34 „Abgleich mit Vorschlägen und Imports“, Artifact-Version 1795725788-4ff5).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 35 „Plus/Minus, weitere Kopie, erledigte Vorschläge“, Artifact-Version 1795728860-5d91).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Kartenblatt und KI-Werkstatt (Version 35)
+
+- Kartenblatt (Deck und Sammlung): oben links auf dem Bild `+` / `−` für die Anzahl (`−` endet bei 1; ganz entfernen weiter über „Entfernen“).
+- KI-Vorschlag für eine Karte, die schon im Deck ist: Knopf „+1 Kopie“ bzw. „Weitere Kopie als Include“.
+- Übernommene Vorschläge stehen in `ai/<deck-id>.handled` (`"<quick|deep>:<inc|cut>:<Name>": {at}`) und verschwinden aus der Liste; abgelehnte (Zeilen „Nicht vorschlagen/cutten“ in den Deck-Regeln) ebenfalls. Beide stehen unten in aufklappbaren Listen „Abgelehnte Vorschläge“ („Wieder anzeigen“ entfernt die Regelzeile) und „Übernommene Vorschläge“ („Wieder in die Liste“).
 
 ## KI-Vorschläge mit Kartenbild (seit 26.11.2026)
 

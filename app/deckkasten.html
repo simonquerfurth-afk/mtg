@@ -171,7 +171,7 @@ table.res tfoot td { font-weight: 600; border-bottom: 0 }
   h1.t { font-size: 24px }
   .card { padding: 14px }
   .grid { grid-template-columns: repeat(auto-fill, minmax(min(var(--tile-m, 96px), 100%), 1fr)); gap: 8px }
-  .sheet { grid-template-columns: minmax(0,1fr) } .sheet .big { margin: 0 auto; width: 200px }
+  .sheet { grid-template-columns: minmax(0,1fr) } .sheet .big { margin: 0 auto; width: 200px } .bigwrap { margin: 0 auto; width: 200px } .bigwrap .big { width: 100% }
   .prices { grid-template-columns: repeat(2, minmax(0,1fr)) }
 }
 /* Kartentext, Filter, Sammlung */
@@ -330,6 +330,20 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .aisug .rejform { grid-column: 1 / -1 }
 .aisug .aith img, .sheet .big img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit }
 .sheet .big.web { background: var(--line); overflow: hidden }
+/* Kartenblatt: Anzahl mit + / − oben links auf dem Bild */
+.bigwrap { position: relative; width: 244px; max-width: 100% }
+.qctl { position: absolute; top: 8px; left: 8px; display: grid; justify-items: center; gap: 4px; padding: 5px; border-radius: 24px; background: rgba(10,12,18,.74); color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.35) }
+.qctl button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.55); background: rgba(255,255,255,.12); color: #fff; font: 700 21px/1 var(--f-body); padding: 0; display: grid; place-items: center }
+.qctl button:hover { background: rgba(255,255,255,.26) }
+.qctl button[disabled] { opacity: .35; cursor: not-allowed }
+.qctl b { font: 600 14px/1 var(--f-mono); font-variant-numeric: tabular-nums; padding: 5px 0 }
+.qctl .qm { margin-top: 6px }
+/* KI-Werkstatt: erledigte und abgelehnte Vorschläge */
+.aidone { margin-top: 12px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px }
+.aidone summary { cursor: pointer; font-size: 13px; color: var(--muted) }
+.aidone ul { list-style: none; padding: 0; margin: 8px 0 2px; display: grid; gap: 6px }
+.aidone li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 6px; font-size: 13px }
+.aidone li:last-child { border-bottom: 0 }
 /* Diskussion zu einem Vorschlag */
 .talk { display: grid; gap: 8px; max-height: min(52vh, 460px); overflow: auto; padding: 2px; overscroll-behavior: contain }
 .msg { padding: 8px 11px; border-radius: 12px; white-space: pre-wrap; font-size: 13.5px; line-height: 1.5; overflow-wrap: anywhere }
@@ -907,14 +921,15 @@ function printOptions(c) {
   }).join("");
   return (found ? "" : `<option value="" selected>${c.s ? esc(c.s + " " + (c.c || "")) + " (aktuell)" : "Edition wählen …"}</option>`) + opts;
 }
-function sheetHtml(c, ctx, title, sub, statusBlock, editBlock, webImg) {
+function qtyCtl(q, min) { return canWrite ? `<div class="qctl" role="group" aria-label="Anzahl"><button type="button" data-act="qplus" aria-label="Eine Kopie mehr" title="Eine Kopie mehr">+</button><b aria-live="polite">${q}×</b><button type="button" class="qm" data-act="qminus" aria-label="Eine Kopie weniger" title="Eine Kopie weniger" ${q <= min ? "disabled" : ""}>−</button></div>` : ""; }
+function sheetHtml(c, ctx, title, sub, statusBlock, editBlock, webImg, qty) {
   const e = info(c), o = oracle(c.n), style = spriteStyle(c, ctx), foil = c.f || c.e, prod = cmProduct(c);
   const big = style ? `<div class="big" style="${style}"></div>` : webImg ? `<div class="big web">${webImgTag(webImg, c.n)}</div>` : `<div class="big noimg">Bild folgt mit dem nächsten Abgleich</div>`;
   const p30 = foil ? e?.a30f : e?.a30, ptr = foil ? e?.trf : e?.tr;
   const uses = usage(c.n), own = owned(c.n);
   return `<div class="scrim" data-act="closemodal"><div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(c.n)}">
     <button class="x" data-act="closemodal" aria-label="Schließen">×</button>
-    <div>${big}</div>
+    <div><div class="bigwrap">${big}${qty || ""}</div></div>
     <div style="min-width:0">
       <h2>${esc(title)} ${manaHtml(o?.mc)}</h2>
       <div class="muted">${esc(o?.t || "")}${o?.t ? " · " : ""}${esc(sub)}</div>
@@ -958,7 +973,7 @@ function renderModal() {
         <div class="line"><label>Sektion <select id="dmove">${sectionOptions(d, s.name)}</select></label><button class="btn small" data-act="movecard">Verschieben</button><button class="btn small danger" data-act="delcard">Entfernen</button></div>
         <div class="line"><label>Anderes Deck <select id="xdeck" data-secs="xsec">${deckOptions(modalRef.id)}</select></label><select id="xsec" aria-label="Sektion im Zieldeck">${targetSecOptions(Object.keys(decks).filter(i => i !== modalRef.id).sort((a, b) => decks[a].name.localeCompare(decks[b].name, "de"))[0], c.n)}</select><button class="btn small" data-act="xmove">Verschieben</button><button class="btn small" data-act="xcopy" title="Kopie im Zieldeck; ein Original bleibt hier und wird dort als fehlend eingetragen">Kopieren</button></div>
       </div>` : "";
-    $("#modal").innerHTML = sheetHtml(c, modalRef.id, c.n, `${c.s || "ohne Set"}${c.c ? " " + c.c : ""}${c.f ? " · Foil" : ""}${c.e ? " · Etched" : ""} · ${d.name} → ${SECLABEL[s.name] || s.name}`, status, edit);
+    $("#modal").innerHTML = sheetHtml(c, modalRef.id, c.n, `${c.s || "ohne Set"}${c.c ? " " + c.c : ""}${c.f ? " · Foil" : ""}${c.e ? " · Etched" : ""} · ${d.name} → ${SECLABEL[s.name] || s.name}`, status, edit, null, qtyCtl(c.q, 1));
     decorateNav(); return;
   }
   const r = coll[modalRef.ch]?.[modalRef.ri]; if (!r) return closeModal();
@@ -971,7 +986,7 @@ function renderModal() {
     <div class="blk"><span class="lbl">In ein Deck legen</span>
       <div class="line"><select id="cdeck" data-secs="cdsec" aria-label="Deck">${deckOptions(null, wantDeckOf(r.n))}</select><select id="cdsec" aria-label="Sektion">${targetSecOptions(wantDeckOf(r.n) || Object.keys(decks).sort((a, b) => decks[a].name.localeCompare(decks[b].name, "de"))[0], r.n)}</select><label>Anzahl <input type="number" min="1" max="${r.q}" id="cdq" value="1"></label><button class="btn small primary" data-act="colltodeck">In Deck legen</button></div>
       <span class="hint">${freeOrig(r.n)}× frei. Fehlt die Karte im Deck oder ist sie dort ein Proxy, wird genau diese Anzahl Kopien zum Original – der Rest bleibt, wie er ist. Sonst kommt sie als Original in die gewählte Sektion.</span></div>` : "";
-  $("#modal").innerHTML = sheetHtml(r, "binder-" + slug(r.b || "Sammlung"), r.n, `${r.s || "ohne Set"}${r.c ? " " + r.c : ""}${r.f ? " · Foil" : ""}${r.e ? " · Etched" : ""} · ${r.q}× im Ordner ${r.b || "Sammlung"}`, "", edit);
+  $("#modal").innerHTML = sheetHtml(r, "binder-" + slug(r.b || "Sammlung"), r.n, `${r.s || "ohne Set"}${r.c ? " " + r.c : ""}${r.f ? " · Foil" : ""}${r.e ? " · Etched" : ""} · ${r.q}× im Ordner ${r.b || "Sammlung"}`, "", edit, null, qtyCtl(r.q, 1));
   decorateNav();
 }
 function renderWantSheet() {
@@ -1818,31 +1833,62 @@ function aiResultHtml(r, src) {
   const no = aiNoSet(d), done = (kind, n) => ai.done.has(src + ":" + kind + ":" + n);
   const rej = (kind, n) => !canWrite || done(kind, n) ? "" : `<button class="btn small" data-aiadd="rej" data-kind="${kind}" data-name="${esc(n)}" data-src="${esc(src)}" title="Ablehnen und Begründung für dieses Deck merken">Ablehnen</button>`;
   const form = (kind, n) => ai.rej && ai.rej.src === src && ai.rej.kind === kind && ai.rej.name === n ? `<div class="rejform"><label class="ailabel">Warum nicht? Die KI merkt sich das für dieses Deck. ${taMic("airej", ai.rejWhy, 2, kind === "cut" ? "z. B. bleibt drin: schützt meinen Friedhof gegen Graveyard-Hate (Bojuka Bog)" : "z. B. passt nicht zum Thema / zu teuer")}</label><div class="line"><button class="btn small primary" data-act="airejok">Ablehnen & merken</button><button class="btn small" data-act="airejno">Abbrechen</button></div></div>` : "";
-  const cuts = (r.cuts || []).filter(x => !no.cut.has(front(x.name))), incs = (r.includes || []).filter(x => !no.inc.has(front(x.name)));
-  const hidden = (r.cuts?.length || 0) - cuts.length + (r.includes?.length || 0) - incs.length;
+  const taken = (kind, n) => done(kind, n) || !!ai.saved?.handled?.[src + ":" + kind + ":" + n];
+  const cuts = (r.cuts || []).filter(x => !no.cut.has(front(x.name)) && !taken("cut", x.name)), incs = (r.includes || []).filter(x => !no.inc.has(front(x.name)) && !taken("inc", x.name));
+  const rejList = aiRejList(d).filter(z => ((z.kind === "cut" ? r.cuts : r.includes) || []).some(x => front(x.name) === front(z.name)));
+  const takenList = [...(r.cuts || []).filter(x => taken("cut", x.name)).map(x => ["cut", x.name]), ...(r.includes || []).filter(x => taken("inc", x.name)).map(x => ["inc", x.name])];
   const sug = (kind, x, extra, acts) => { const key = `${src}|${kind}|${x.name}`, ci = aiCardInfo(x);
     return `<li class="aisug">${aiThumb(x, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${extra}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div></div><span class="aibtns">${acts}${talkBtn(key, kind, x.name)}${rej(kind, x.name)}</span>${form(kind, x.name)}</li>`; };
   if (cuts.length) h += `<h3>Vorgeschlagene Cuts</h3><ul class="ailist">${cuts.map(x => sug("cut", x, "", inDeck(x.name) ? btn("cut", x.name, "→ Cut") : `<span class="muted">nicht im Deck</span>`)).join("")}</ul>`;
-  if (incs.length) h += `<h3>Vorgeschlagene Includes</h3><ul class="ailist">${incs.map(x => sug("inc", x, ownBadge(x.name) + (x.ersetzt ? `<span class="muted"> · für ${esc(x.ersetzt)}</span>` : ""), inDeck(x.name) ? `<span class="muted">schon im Deck</span>` : btn("inc", x.name, "→ Include"))).join("")}</ul>`;
-  if (cuts.length || incs.length) h += `<p class="hint">Bild oder Name antippen: Karte groß ansehen, mit Kartentext – dort kannst du übernehmen, ablehnen und mit den Pfeilen durch alle Vorschläge blättern. „Diskutieren“: mit der KI über genau diese Karte sprechen, z. B. wenn du einen Grund siehst, sie zu behalten.</p>`;
-  if (hidden) h += `<p class="hint">${hidden} Vorschlag${hidden > 1 ? "e" : ""} ausgeblendet, weil du ${hidden > 1 ? "sie" : "ihn"} abgelehnt hast (siehe „Regeln für Vorschläge“).</p>`;
+  if (incs.length) h += `<h3>Vorgeschlagene Includes</h3><ul class="ailist">${incs.map(x => sug("inc", x, ownBadge(x.name) + (x.ersetzt ? `<span class="muted"> · für ${esc(x.ersetzt)}</span>` : ""), inDeck(x.name) ? btn("inc", x.name, "+1 Kopie") + `<span class="muted"> schon ${deckCount(d, x.name)}× im Deck</span>` : btn("inc", x.name, "→ Include"))).join("")}</ul>`;
+  if (cuts.length || incs.length) h += `<p class="hint">Bild oder Name antippen: Karte groß ansehen, mit Kartentext – dort kannst du übernehmen, ablehnen und mit den Pfeilen durch alle Vorschläge blättern. Übernommene und abgelehnte Vorschläge verschwinden aus der Liste; unten findest du sie wieder. „Diskutieren“: mit der KI über genau diese Karte sprechen, z. B. wenn du einen Grund siehst, sie zu behalten.</p>`;
+  if (rejList.length) h += `<details class="aidone"><summary>Abgelehnte Vorschläge (${rejList.length})</summary><ul>${rejList.map(z => `<li><span><b>${esc(z.name)}</b> <span class="muted">${z.kind === "cut" ? "Cut" : "Include"}${z.why ? " – " + esc(z.why) : ""}</span></span>${canWrite ? `<button class="btn small" data-aiadd="unrej" data-kind="${z.kind}" data-name="${esc(z.name)}" data-src="${esc(src)}" title="Ablehnung zurücknehmen, Vorschlag wieder anzeigen">Wieder anzeigen</button>` : ""}</li>`).join("")}</ul><p class="hint">„Wieder anzeigen“ nimmt die Ablehnung zurück (auch aus den Regeln dieses Decks).</p></details>`;
+  if (takenList.length) h += `<details class="aidone"><summary>Übernommene Vorschläge (${takenList.length})</summary><ul>${takenList.map(([kind, n]) => `<li><span><b>${esc(n)}</b> <span class="muted">${kind === "cut" ? "als Cut markiert" : "als Include eingetragen"}</span></span>${canWrite ? `<button class="btn small" data-aiadd="unhandle" data-kind="${kind}" data-name="${esc(n)}" data-src="${esc(src)}">Wieder in die Liste</button>` : ""}</li>`).join("")}</ul></details>`;
   if (r.combos?.length) h += `<h3>Kombos & Synergien</h3><ul class="ailist">${r.combos.map(x => `<li><div><b>${(x.karten || []).map(esc).join(" + ")}</b><div class="muted">${esc(x.ergebnis || "")}${x.fehlt?.length ? ` · fehlt noch: ${x.fehlt.map(esc).join(", ")}` : ""}</div></div></li>`).join("")}</ul>`;
   if (r.quellen?.length) h += `<p class="hint">Quellen: ${r.quellen.map(u => /^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 50))}</a>` : esc(u)).join(" · ")}</p>`;
   return h;
 }
+function deckCount(d, n) { const k = front(n); return sum((d?.sections || []).filter(s => s.name !== "MAYBEBOARD").flatMap(s => s.cards.filter(c => front(c.n) === k))); }
+// Abgelehnte Vorschläge stehen als Zeilen in den Deck-Regeln; hier mit Grund als Liste.
+function aiRejList(d) {
+  const out = [];
+  for (const l of String((ai.rules ?? d?.aiRules) || "").split("\n")) {
+    const m = l.match(/^\s*[•\-*]?\s*Nicht (cutten|vorschlagen)\s*:\s*(.+?)(?:\s+[–-]\s+(.*))?$/i);
+    if (m) out.push({ kind: m[1].toLowerCase() === "cutten" ? "cut" : "inc", name: m[2].trim(), why: (m[3] || "").trim() });
+  }
+  return out;
+}
+function aiMark(src, kind, name, on) {
+  const id = ai.id, handled = { ...(ai.saved?.handled || {}) }, k = src + ":" + kind + ":" + name;
+  if (on) handled[k] = { at: new Date().toISOString() }; else delete handled[k];
+  ai.saved = { ...(ai.saved || {}), handled };
+  return write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}), handled }));
+}
+async function aiUnreject(kind, name) {
+  aiReadDrafts(); const id = ai.id, d = decks[id]; if (!d) return;
+  const re = new RegExp("^\\s*[•\\-*]?\\s*Nicht " + (kind === "cut" ? "cutten" : "vorschlagen") + "\\s*:\\s*(.+?)(?:\\s+[–-]\\s+.*)?$", "i");
+  const rules = String((ai.rules ?? d.aiRules) || "").split("\n").filter(l => { const m = l.match(re); return !(m && front(m[1].trim()) === front(name)); }).join("\n").trim();
+  ai.rules = rules; const ta = $("#airules"); if (ta) ta.value = rules;
+  await saveDeck(id, { ...d, goal: (ai.goal ?? d.goal ?? "").trim(), aiRules: rules }, `Ablehnung zurückgenommen: ${name}`, `${name} wird wieder vorgeschlagen`, true);
+  render();
+}
 async function aiApply(b) {
   const kind = b.dataset.aiadd, name = b.dataset.name, id = ai.id, d = decks[id]; if (!d) return;
+  if (kind === "unrej") return aiUnreject(b.dataset.kind, name);
+  if (kind === "unhandle") { ai.done.delete(b.dataset.src + ":" + b.dataset.kind + ":" + name); await aiMark(b.dataset.src, b.dataset.kind, name, false); return renderAi(); }
   if (kind === "rej") { aiReadDrafts(); ai.rej = { kind: b.dataset.kind, name, src: b.dataset.src }; ai.rejWhy = ai.lastWhy || ""; renderAi(); setTimeout(() => { const w = $("#airej"); if (w) { w.focus(); w.select(); } }, 0); return; }
   const n = clone(d); ai.done.add(b.dataset.src + ":" + kind + ":" + name);
   if (kind === "pl") return saveDeck(id, { ...n, plNow: +name }, "Power-Level", "Power-Level übernommen");
   if (kind === "inc") {
-    const fr = freeOrig(name), card = { n: name, q: 1 }; putCard(n, "SIDEBOARD", card);
-    return saveDeck(id, n, `KI: ${name} als Include`, `${name} als Include eingetragen${fr ? " – " + fr + "× frei in der Sammlung: im Kartenblatt „Original aus Sammlung ins Hauptdeck“" : ""}`);
+    const fr = freeOrig(name), had = deckCount(d, name), card = { n: name, q: 1 }; putCard(n, "SIDEBOARD", card);
+    aiMark(b.dataset.src, "inc", name, true);
+    return saveDeck(id, n, `KI: ${name} als Include`, `${name} als Include eingetragen${had ? ` (jetzt ${had + 1}× im Deck)` : ""}${fr ? " – " + fr + "× frei in der Sammlung: im Kartenblatt „Original aus Sammlung ins Hauptdeck“" : ""}`);
   }
   if (kind === "cut") {
     let at = null; n.sections.forEach((s, si) => { if (at || MAINSKIP.includes(s.name)) return; const ci = s.cards.findIndex(c => front(c.n) === front(name)); if (ci >= 0) at = [si, ci]; });
     if (!at) { ai.done.delete(b.dataset.src + ":cut:" + name); return toast(`${name} steht nicht in der Hauptliste.`); }
     const [card] = takeCards(n, [[at[0], at[1], 1]]); normSt(card, "MAYBEBOARD"); putCard(n, "MAYBEBOARD", card);
+    aiMark(b.dataset.src, "cut", name, true);
     return saveDeck(id, n, `KI: ${name} als Cut`, `${name} als Cut markiert`);
   }
 }
@@ -1898,10 +1944,10 @@ function renderAiCard() {
   const x = aiFind(src, kind, name) || { name }, ci = aiCardInfo(x), o = oracle(name), k = front(name);
   let inDeck = null; d?.sections.forEach(s => s.cards.forEach(c => { if (!inDeck && front(c.n) === k) inDeck = c; }));
   const u = usage(name)[0], card = inDeck || (u ? decks[u.id]?.sections[u.si]?.cards[u.ci] : null) || collRows().find(r => front(r.n) === k) || { n: name, q: 1 };
-  const done = ai.done.has(src + ":" + kind + ":" + name);
+  const done = ai.done.has(src + ":" + kind + ":" + name) || !!ai.saved?.handled?.[src + ":" + kind + ":" + name];
   const acts = !canWrite ? "" : done ? `<span class="muted">✓ übernommen</span>` : kind === "cut"
     ? (inDeck ? `<button class="btn small primary" data-aiadd="cut" data-name="${esc(name)}" data-src="${esc(src)}">Als Cut markieren</button>` : `<span class="muted">steht nicht im Deck</span>`)
-    : (inDeck ? `<span class="muted">schon im Deck</span>` : `<button class="btn small primary" data-aiadd="inc" data-name="${esc(name)}" data-src="${esc(src)}">Als Include eintragen</button>`);
+    : `<button class="btn small primary" data-aiadd="inc" data-name="${esc(name)}" data-src="${esc(src)}">${inDeck ? "Weitere Kopie als Include" : "Als Include eintragen"}</button>${inDeck ? `<span class="muted">schon ${deckCount(d, name)}× im Deck</span>` : ""}`;
   const rejB = canWrite && !done ? `<button class="btn small" data-aiadd="rej" data-kind="${esc(kind)}" data-name="${esc(name)}" data-src="${esc(src)}">Ablehnen …</button>` : "";
   const scry = `https://scryfall.com/search?q=${encodeURIComponent('!"' + name.split(" // ")[0] + '"')}`;
   const status = `<div class="blk"><span class="lbl">KI-Vorschlag · ${kind === "cut" ? "Cut" : "Include"}${x.quelle ? " · " + esc(x.quelle) : ""}${src === "deep" ? " · Tiefenrecherche" : ""}</span>
@@ -2292,6 +2338,7 @@ document.addEventListener("click", async e => {
   if (!modalRef) return;
   if (modalRef.kind === "coll") {
     const { ch, ri } = modalRef, rows = clone(coll[ch] || []), r = rows[ri]; if (!r) return;
+    if (a === "qplus" || a === "qminus") { r.q = Math.max(1, r.q + (a === "qplus" ? 1 : -1)); return saveChunk(ch, rows, `${r.n}: ${r.q}×`); }
     if (a === "delcoll") { rows.splice(ri, 1); closeModal(); return saveChunk(ch, rows, `${r.n} entfernt`); }
     if (a === "colltodeck") {
       const tid = $("#cdeck").value; if (!tid || !decks[tid]) return toast("Bitte ein Deck wählen.");
@@ -2311,6 +2358,7 @@ document.addEventListener("click", async e => {
   const n = clone(md), sec = n.sections[si], c = sec?.cards[ci]; if (!c) return;
   const q0 = c.q, k = Math.min(c.q, Math.max(1, parseInt($("#dn")?.value) || c.q));
   if (a === "dnall") { if ($("#dn")) $("#dn").value = c.q; return; }
+  if (a === "qplus" || a === "qminus") { c.q = Math.max(1, c.q + (a === "qplus" ? 1 : -1)); if (c.q === q0) return; await saveDeck(id, n, `${c.n}: ${q0}× → ${c.q}×`, `${c.n}: ${c.q}×`); return; }
   if (a === "setst") {
     const st = b.dataset.st, piece = splitOff(sec, ci, k); setSt(piece, st, sec.name); mergeSec(sec);
     await saveDeck(id, n, `${c.n}: ${STLABEL[st]}`, `${q0 > 1 ? k + "× " : ""}${c.n}: ${STLABEL[st]}`); return;
