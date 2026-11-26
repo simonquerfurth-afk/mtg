@@ -34,7 +34,7 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 - Zuerst freie Originale aus der Sammlung prüfen, danach Zukauf (mit groben Preisen).
 - Power-Level-Ziel des Decks einhalten; keine Game Changer über das Ziel hinaus.
 - Precons und Geschenke (Disa, Ms. Bumbleflower, Talrand) behalten ihren Sol Ring und ihre DNA.
-- Kartenvorschläge legt Claude als Vorschläge in die KI-Werkstatt der App (Dokument `ai/<deck-id>`, Feld `deep` im Format der Tiefenrecherche, dazu `deepState` = fertig), statt sie nur im Chat zu nennen. Simon übernimmt oder lehnt sie in der App ab. Der Chat dient vor allem den Strategien.
+- Kartenvorschläge legt Claude als Vorschläge in die KI-Werkstatt der App (Dokument `ai/<deck-id>`, Feld `deep` im Format der Tiefenrecherche, dazu `deepState` = fertig), statt sie nur im Chat zu nennen. Jeder Vorschlag (Include und Cut) bekommt das Feld `bild` mit der Scryfall-Bild-URL (`image_uris.normal`, bei doppelseitigen Karten `card_faces[0]`), damit die App das Kartenbild direkt zeigt. Simon übernimmt oder lehnt sie in der App ab. Der Chat dient vor allem den Strategien.
 
 ## Deckbau
 - Ungewöhnliche, interaktive Konzepte mit relevanten Entscheidungen bevorzugen, keine monotonen Strategien.

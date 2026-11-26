@@ -328,6 +328,8 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .aisug .ainame { background: none; border: 0; padding: 0; font-weight: 700; text-align: left; color: var(--ink); text-decoration: underline dotted; text-underline-offset: 3px }
 .aisug .aityp { font-size: 12px; color: var(--muted) }
 .aisug .rejform { grid-column: 1 / -1 }
+.aisug .aith img, .sheet .big img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit }
+.sheet .big.web { background: var(--line); overflow: hidden }
 /* Diskussion zu einem Vorschlag */
 .talk { display: grid; gap: 8px; max-height: min(52vh, 460px); overflow: auto; padding: 2px; overscroll-behavior: contain }
 .msg { padding: 8px 11px; border-radius: 12px; white-space: pre-wrap; font-size: 13.5px; line-height: 1.5; overflow-wrap: anywhere }
@@ -905,13 +907,14 @@ function printOptions(c) {
   }).join("");
   return (found ? "" : `<option value="" selected>${c.s ? esc(c.s + " " + (c.c || "")) + " (aktuell)" : "Edition wählen …"}</option>`) + opts;
 }
-function sheetHtml(c, ctx, title, sub, statusBlock, editBlock) {
+function sheetHtml(c, ctx, title, sub, statusBlock, editBlock, webImg) {
   const e = info(c), o = oracle(c.n), style = spriteStyle(c, ctx), foil = c.f || c.e, prod = cmProduct(c);
+  const big = style ? `<div class="big" style="${style}"></div>` : webImg ? `<div class="big web">${webImgTag(webImg, c.n)}</div>` : `<div class="big noimg">Bild folgt mit dem nächsten Abgleich</div>`;
   const p30 = foil ? e?.a30f : e?.a30, ptr = foil ? e?.trf : e?.tr;
   const uses = usage(c.n), own = owned(c.n);
   return `<div class="scrim" data-act="closemodal"><div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(c.n)}">
     <button class="x" data-act="closemodal" aria-label="Schließen">×</button>
-    <div><div class="big ${style ? "" : "noimg"}" ${style ? `style="${style}"` : ""}>${style ? "" : "Bild folgt mit dem nächsten Abgleich"}</div></div>
+    <div>${big}</div>
     <div style="min-width:0">
       <h2>${esc(title)} ${manaHtml(o?.mc)}</h2>
       <div class="muted">${esc(o?.t || "")}${o?.t ? " · " : ""}${esc(sub)}</div>
@@ -1753,7 +1756,8 @@ function deepPrompt(d, id) {
    - weitere gute Quellen nach Bedarf (Scryfall für Kartentexte und Regeln).
 4. Simons deck-spezifische Regeln (siehe Kurzfassung unten) haben Vorrang. Erstelle Vorschläge: 4–15 Includes (freie Sammlungskarten bevorzugt, sonst Kauf) und Cuts nur, soweit der Ziel-Build die Zielgröße erreicht oder überschreitet (sonst füllen Includes zuerst freie Plätze), Kombos, Power-Level-Schätzung (1–10) und Bracket (offizielles System inkl. Game Changers). Deckziel, Power-Level-Ziel und Simons Regeln beachten. Kartentexte prüfen.
 5. Schreibe das Ergebnis mit ArtifactData in das Dokument ai/${id} als Feld "deep" (vorher get; existiert es, "update" mit if_version, sonst "set"). Format von deep:
-   {"at":"ISO-Zeit","analyse":"…","powerlevel":{"schaetzung":6,"bracket":3,"begruendung":"…"},"cuts":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","grund":"…"}],"includes":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","text":"Oracle-Text gekürzt (max. 220 Zeichen)","grund":"…","quelle":"Sammlung|Kauf","ersetzt":"optional"}],"combos":[{"karten":["…"],"ergebnis":"…","fehlt":["…"]}],"quellen":["URLs"]}
+   {"at":"ISO-Zeit","analyse":"…","powerlevel":{"schaetzung":6,"bracket":3,"begruendung":"…"},"cuts":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","bild":"Scryfall-Bild-URL","grund":"…"}],"includes":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","text":"Oracle-Text gekürzt (max. 220 Zeichen)","bild":"Scryfall-Bild-URL (image_uris.normal, bei doppelseitigen Karten card_faces[0].image_uris.normal)","grund":"…","quelle":"Sammlung|Kauf","ersetzt":"optional"}],"combos":[{"karten":["…"],"ergebnis":"…","fehlt":["…"]}],"quellen":["URLs"]}
+   Jeder Include und jeder Cut bekommt das Feld "bild" (Scryfall-API /cards/named?exact=…, Bild-URL von cards.scryfall.io), damit die App das Kartenbild direkt zeigt.
    Setze zusätzlich das Feld "deepState" auf {"status":"fertig","at":"ISO-Zeit"}.
 6. Das Deck selbst NICHT ändern, nichts committen. Simon übernimmt Vorschläge in der App.
 ${ai.focus ? "\nSimons Wunsch für diese Runde: " + ai.focus : ""}
@@ -1817,7 +1821,7 @@ function aiResultHtml(r, src) {
   const cuts = (r.cuts || []).filter(x => !no.cut.has(front(x.name))), incs = (r.includes || []).filter(x => !no.inc.has(front(x.name)));
   const hidden = (r.cuts?.length || 0) - cuts.length + (r.includes?.length || 0) - incs.length;
   const sug = (kind, x, extra, acts) => { const key = `${src}|${kind}|${x.name}`, ci = aiCardInfo(x);
-    return `<li class="aisug">${aiThumb(x.name, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${extra}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div></div><span class="aibtns">${acts}${talkBtn(key, kind, x.name)}${rej(kind, x.name)}</span>${form(kind, x.name)}</li>`; };
+    return `<li class="aisug">${aiThumb(x, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${extra}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div></div><span class="aibtns">${acts}${talkBtn(key, kind, x.name)}${rej(kind, x.name)}</span>${form(kind, x.name)}</li>`; };
   if (cuts.length) h += `<h3>Vorgeschlagene Cuts</h3><ul class="ailist">${cuts.map(x => sug("cut", x, "", inDeck(x.name) ? btn("cut", x.name, "→ Cut") : `<span class="muted">nicht im Deck</span>`)).join("")}</ul>`;
   if (incs.length) h += `<h3>Vorgeschlagene Includes</h3><ul class="ailist">${incs.map(x => sug("inc", x, ownBadge(x.name) + (x.ersetzt ? `<span class="muted"> · für ${esc(x.ersetzt)}</span>` : ""), inDeck(x.name) ? `<span class="muted">schon im Deck</span>` : btn("inc", x.name, "→ Include"))).join("")}</ul>`;
   if (cuts.length || incs.length) h += `<p class="hint">Bild oder Name antippen: Karte groß ansehen, mit Kartentext – dort kannst du übernehmen, ablehnen und mit den Pfeilen durch alle Vorschläge blättern. „Diskutieren“: mit der KI über genau diese Karte sprechen, z. B. wenn du einen Grund siehst, sie zu behalten.</p>`;
@@ -1873,9 +1877,16 @@ function renderAi() {
 
 /* ---------- KI-Vorschlag als Karte ---------- */
 function aiCardInfo(x) { const o = oracle(x.name); return { typ: o?.t || x.typ || "", mana: o?.mc || x.mana || "", text: o?.o || x.text || "" }; }
-function aiThumb(name, key) {
-  const style = spriteStyle({ n: name, q: 1 }, ai.id);
-  return `<button type="button" class="aith ${style ? "" : "noimg"}" ${style ? `style="${style}"` : ""} data-aicard="${esc(key)}" aria-label="${esc(name)} als Karte ansehen">${style ? "" : "Karte"}</button>`;
+// Bild für KI-Vorschläge: Sprite aus dem Abgleich, sonst Scryfall (Feld "bild" vom Vorschlag oder Scryfall-Namenssuche).
+function aiImg(x) {
+  const u = String(x?.bild || "").trim();
+  if (/^https:\/\/[^\s"'<>]+$/.test(u)) return u;
+  return x?.name ? `https://api.scryfall.com/cards/named?format=image&version=normal&exact=${encodeURIComponent(String(x.name).split(" // ")[0])}` : "";
+}
+function webImgTag(url, name) { return `<img src="${esc(url)}" alt="${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.parentNode.textContent='kein Bild'">`; }
+function aiThumb(x, key) {
+  const name = x.name, style = spriteStyle({ n: name, q: 1 }, ai.id), web = style ? "" : aiImg(x);
+  return `<button type="button" class="aith ${style || web ? "" : "noimg"}" ${style ? `style="${style}"` : ""} data-aicard="${esc(key)}" aria-label="${esc(name)} als Karte ansehen">${style ? "" : web ? webImgTag(web, name) : "Karte"}</button>`;
 }
 function aiFind(src, kind, name) {
   const sv = ai.saved || {}, r = src === "deep" ? sv.deep : (ai.res || sv.quick);
@@ -1895,9 +1906,9 @@ function renderAiCard() {
   const scry = `https://scryfall.com/search?q=${encodeURIComponent('!"' + name.split(" // ")[0] + '"')}`;
   const status = `<div class="blk"><span class="lbl">KI-Vorschlag · ${kind === "cut" ? "Cut" : "Include"}${x.quelle ? " · " + esc(x.quelle) : ""}${src === "deep" ? " · Tiefenrecherche" : ""}</span>
     <div>${esc(x.grund || "")}</div>${x.ersetzt ? `<div class="muted">ersetzt: ${esc(x.ersetzt)}</div>` : ""}
-    ${!o && (ci.typ || ci.text) ? `<div class="oracle">${esc([ci.typ, ci.mana].filter(Boolean).join(" · "))}${ci.text ? "\n\n" + esc(ci.text) : ""}</div><span class="hint">Kartentext laut KI – die Karte ist noch nicht in deinen Kartendaten, deshalb ohne Bild. Auf Scryfall siehst du sie sofort.</span>` : ""}
+    ${!o && (ci.typ || ci.text) ? `<div class="oracle">${esc([ci.typ, ci.mana].filter(Boolean).join(" · "))}${ci.text ? "\n\n" + esc(ci.text) : ""}</div><span class="hint">Kartentext laut KI – die Karte ist noch nicht in deinen Kartendaten; das Bild kommt direkt von Scryfall.</span>` : ""}
     <div class="line">${acts}${rejB}<a class="btn small" href="${scry}" target="_blank" rel="noopener">Auf Scryfall ansehen</a></div></div>`;
-  $("#modal").innerHTML = sheetHtml(card, ai.id, name, `Vorschlag für ${d?.name || "das Deck"}`, status + talkHtml(kind, name), "");
+  $("#modal").innerHTML = sheetHtml(card, ai.id, name, `Vorschlag für ${d?.name || "das Deck"}`, status + talkHtml(kind, name), "", aiImg(x));
   scrollTalk();
   decorateNav();
 }
