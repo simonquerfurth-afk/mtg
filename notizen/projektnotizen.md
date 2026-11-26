@@ -62,6 +62,7 @@ Es wird neu entschieden, welche Builds am Ende wirklich gebaut werden.
 Sieben einsteigerfreundliche monofarbene 60-Karten-Decks, Format egal (nicht Pioneer):
 Rot Madness/Burn (Torbran + Drakuseth), Weiß Ritter mit Ausrüstung (Bombe Sun Titan), Weiß Engel, Grün Dinosaurier, Schwarz Zombies (Bombe Grave Titan), Blau Seeungeheuer, Farblos Konstrukte/Myr.
 Regeln: einfach spielbar, Karten erklären sich selbst, kein Bibliothek-Durchsuchen, ohne Vorkenntnis verständlich, Power-Level ausgeglichen. Jedes Deck hat eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+- Überarbeitung 26.11.2026 (Sicherung: `andere-formate/kuechentisch/`): Blau und Grün abgehakt und spielbereit. Blau: Clone, Mischievous Mystic, Dream Fracture, Grappling Kraken, Chasm Skulker neu; 2 Tolarian Terror, 3 Brineborn Cutthroat; Equilibrium bleibt (Lieblingskarte, Synergie mit Barrin). Grün: Ghalta als Bombe. Burn: 2× Aftershock als harte Antwort auf große Bomben. Zombies: Gisa gestrichen, Nether Traitor statt Lazotep Reaver. Jedes Deck soll mindestens eine Antwort auf Bomben wie Ghalta oder Lyra haben.
 
 ## Cube
 - Strategie und KI-Regeln seit 26.11.2026 in der App (Sicherung: `notizen/deck-strategien.md`); offene Punkte im Notizfeld des Cubes. Weiterarbeit über die KI-Werkstatt der App.

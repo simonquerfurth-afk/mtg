@@ -2,7 +2,7 @@
 2 Aether Channeler (BLC) 160
 1 Aetherize (ZNC) 23
 2 Barrin, Tolarian Archmage (M21) 45
-2 Brineborn Cutthroat (FDN) 152
+3 Brineborn Cutthroat (FDN) 152
 1 Chasm Skulker (MOC) 218
 1 Clone (M14) 47
 2 Counterspell (5ED) 77
@@ -20,7 +20,7 @@
 2 Snap (WOC) 110
 2 Thirst for Discovery (DBL) 352
 1 Tolarian Kraken (M21) 80
-3 Tolarian Terror (FDN) 167
+2 Tolarian Terror (FDN) 167
 1 Tromokratis (CMR) 408
 1 Vapor Snag (MM2) 66
 24 Island (SOS) 274
