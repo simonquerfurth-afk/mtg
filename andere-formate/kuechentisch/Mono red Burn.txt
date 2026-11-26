@@ -13,8 +13,7 @@
 3 Grab the Prize (DSK) 138
 1 Lightning Axe (TSR) 174
 1 Lightning Axe (INR) 162
-1 Lightning Bolt (4ED) 208
-1 Magmatic Insight (ORI) 155
+3 Lightning Bolt (4ED) 208
 22 Mountain (FDN) 278
 3 Reckless Wurm (TSR) 181
 2 Thrill of Possibility (FDN) 210
@@ -24,6 +23,3 @@
 
 [INCLUDES]
 1 Aftershock
-
-[CUTS]
-1 Lava Axe (M19) 150

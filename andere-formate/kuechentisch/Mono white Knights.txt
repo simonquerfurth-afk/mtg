@@ -3,7 +3,7 @@
 1 Attended Knight (MM3) 1
 1 Balan, Wandering Knight (CMM) 16
 1 Buried Ruin (BRC) 177
-2 Cavalry Drillmaster (M19) 8
+1 Cavalry Drillmaster (M19) 8
 2 Condemn (RVR) 14
 2 Danitha Capashen, Paragon (WOC) 64
 1 Danitha, Benalia's Hope (DMU) 287
@@ -30,3 +30,9 @@
 1 Valorous Stance (INR) 352
 1 Venerable Knight (ELD) 35
 22 Plains (FDN) 272
+
+[INCLUDES]
+1 Blackblade Reforged (ZNC) 107 #original
+
+[CUTS]
+1 Cavalry Drillmaster (M19) 8
