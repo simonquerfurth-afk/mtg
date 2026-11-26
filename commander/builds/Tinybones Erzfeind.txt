@@ -23,7 +23,7 @@
 1 Burglar Rat (FDN) 170
 1 Ravenous Rats (GVL) 37
 1 Platinum Angel (MRD) 228
-1 Triskelion (MRD) 269 *F*
+1 Triskelion (MRD) 269 *F* #fehlt
 1 Tetravus (REN) 161
 
 [ABWERFEN]
