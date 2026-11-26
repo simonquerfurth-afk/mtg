@@ -1,0 +1,27 @@
+[DECK]
+1 Angel of Sanctions (AKH) 1
+3 Angel of Vitality (M20) 4
+1 Angelic Accord (M14) 3
+2 Angelic Ascension (M21) 3
+1 Banishing Light (CM2) 18
+2 Bishop of Wings (PLST) M20-8
+1 Boon-Bringer Valkyrie (MOM) 9
+1 Brave the Elements (M14) 10
+2 Giada, Font of Hope (FDN) 141
+4 Inspiring Overseer (FDN) 496
+1 Lyra Dawnbringer (FDN) 707
+1 Oblivion Ring (CMD) 23
+2 Pacifism (DVD) 17
+23 Plains (UND) 87
+2 Rally of Wings (WAR) 27
+4 Segovian Angel (MH1) 25
+1 Seraph of Dawn (AVR) 35
+1 Shelter (EMA) 29
+1 Speaker of the Heavens (M21) 38
+1 Valkyrie Harbinger (KHM) 374
+1 Youthful Valkyrie (KHM) 382
+2 Youthful Valkyrie (J25) 280
+
+[INCLUDES]
+1 Shelter (EMA) 29
+1 Speaker of the Heavens (M21) 38

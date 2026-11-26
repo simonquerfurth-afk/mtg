@@ -1,0 +1,38 @@
+[DECK]
+2 Chief of the Foundry (2XM) 238
+1 Copper Myr (MRD) 158
+3 Darksteel Citadel (2XM) 315
+1 Darksteel Citadel (C21) 285
+2 Endless Atlas (CMM) 947
+2 Foundry Inspector (CMM) 385
+3 Frogmite (MRD) 172
+1 Gold Myr (NEC) 153
+1 Hangarback Walker (EOC) 139
+1 Hangarback Walker (SOC) 348
+1 Introduction to Annihilation (STX) 3
+1 Iron Myr (MRD) 187
+1 Leaden Myr (MRD) 191
+1 Myr Battlesphere (MOC) 366
+1 Myr Enforcer (MM2) 224
+1 Myr Galvanizer (SOM) 181
+1 Myr Matrix (DST) 132
+2 Myr Retriever (2XM) 277
+3 Palladium Myr (CMM) 967
+4 Signal Pest (MBS) 131
+1 Silver Myr (NEC) 158
+2 Spatial Contortion (CMM) 809
+2 Steel Overseer (DDF) 44
+1 Traxos, Scourge of Kroog (DMC) 195
+7 Wastes (OGW) 184
+5 Wastes (OGW) 183
+2 Wastes (CMM) 1055
+4 Wastes (EOC) 191
+
+[INCLUDES]
+1 Frogmite (MM2) 215
+1 Bloodline Pretender (KHM) 235 #original
+1 Meteor Golem
+
+[CUTS]
+1 Symmetry Matrix (BRO) 252
+1 Thopter Assembly (PMBS) 140★

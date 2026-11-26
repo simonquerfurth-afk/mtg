@@ -1,0 +1,29 @@
+[DECK]
+2 Blood Artist (VOC) 119
+3 Carrion Feeder (SCG) 59
+2 Cemetery Reaper (DRC) 87
+2 Fleshbag Marauder (ALA) 76
+1 Grave Titan (DRC) 42
+2 Jadar, Ghoulcaller of Nephalia (SOC) 217
+2 Putrid Goblin (MH1) 101
+4 Shambling Ghast (AFR) 119
+3 Tattered Mummy (M19) 295
+2 Undead Augur (DRC) 100
+2 Tragic Slip (INR) 134
+2 Victim of Night (DDQ) 67
+1 Cemetery Recruitment (FDN) 517
+2 Victimize (C14) 169
+1 Cover of Darkness (ONS) 133
+1 Oversold Cemetery (DMR) 428
+1 Vampiric Rites (WOT) 37
+22 Swamp (SOS) 276
+1 Unholy Grotto (ONS) 327
+
+[INCLUDES]
+1 Cryptbreaker (EMN) 86
+1 Ghoulcaller Gisa (CC2) 2
+1 Gray Merchant of Asphodel (THS) 89
+1 Reassembling Skeleton (PLST) M19-116 #original
+
+[CUTS]
+3 Lazotep Reaver (WAR) 96

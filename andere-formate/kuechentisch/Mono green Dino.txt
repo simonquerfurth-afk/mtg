@@ -1,0 +1,31 @@
+[DECK]
+3 Colossal Dreadmaw (M21) 176
+2 Curious Altisaur (LCC) 90
+2 Drover of the Mighty (LCC) 239
+2 Earthshaker Dreadmaw (LCI) 183
+22 Forest (CM2) 308
+1 Goreclaw, Terror of Qal Sisma (CMM) 293
+2 Hunter's Insight (CMM) 296
+1 Kavu Lair (INV) 193
+2 Khalni Ambush (ZNR) 192
+2 Leafkin Druid (NCC) 299
+4 Llanowar Elves (5ED) 313
+2 Priest of Titania (MH3) 286
+1 Pugnacious Hammerskull (LCI) 328
+2 Pugnacious Hammerskull (PLCI) 208p
+2 Ram Through (CMM) 314
+1 Ravenous Sailback (MOM) 202
+1 Return of the Wildspeaker (C21) 205
+1 Rishkar's Expertise (M3C) 411
+1 Silvos, Rogue Elemental (ONS) 282
+1 Snapping Sailback (XLN) 208
+2 Thrashing Brontodon (FDN) 560
+
+[INCLUDES]
+1 Territorial Allosaurus (DOM) 184
+1 Forest
+1 Ghalta, Primal Hunger
+
+[CUTS]
+1 Blighted Woodland (MIC) 166
+1 Runic Armasaur (M19) 200
