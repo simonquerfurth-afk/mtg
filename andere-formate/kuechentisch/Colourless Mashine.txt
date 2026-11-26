@@ -22,6 +22,7 @@
 1 Silver Myr (NEC) 158
 2 Spatial Contortion (CMM) 809
 2 Steel Overseer (DDF) 44
+1 Symmetry Matrix (BRO) 252
 1 Traxos, Scourge of Kroog (DMC) 195
 7 Wastes (OGW) 184
 5 Wastes (OGW) 183
@@ -30,9 +31,4 @@
 
 [INCLUDES]
 1 Frogmite (MM2) 215
-1 Bloodline Pretender (KHM) 235 #original
 1 Meteor Golem
-
-[CUTS]
-1 Symmetry Matrix (BRO) 252
-1 Thopter Assembly (PMBS) 140★
