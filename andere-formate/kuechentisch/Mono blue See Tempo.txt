@@ -2,17 +2,18 @@
 2 Aether Channeler (BLC) 160
 1 Aetherize (ZNC) 23
 2 Barrin, Tolarian Archmage (M21) 45
-3 Brineborn Cutthroat (FDN) 152
+2 Brineborn Cutthroat (FDN) 152
 1 Chasm Skulker (MOC) 218
+1 Clone (M14) 47
 2 Counterspell (5ED) 77
-1 Dungeon Geists (M20) 57
+1 Dream Fracture (EVE) 19
 1 Equilibrium (EXO) 32
 1 Exclude (CMM) 90
 1 Frantic Search (PLST) UMA-57
 2 Frogify (2XM) 52
 1 Grappling Kraken (FDN) 39
 2 Into the Roil (CMR) 397
-24 Island (SOS) 274
+1 Mischievous Mystic (FDN) 47
 2 Mulldrifter (2X2) 60
 1 Nadir Kraken (MKC) 112
 1 Quick Study (SOS) 65
@@ -22,7 +23,7 @@
 3 Tolarian Terror (FDN) 167
 1 Tromokratis (CMR) 408
 1 Vapor Snag (MM2) 66
-1 Wizard's Retort (DOM) 75
+24 Island (SOS) 274
 
 [INCLUDES]
 1 Quick Study (SOS) 65
