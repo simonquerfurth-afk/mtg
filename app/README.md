@@ -2,7 +2,7 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 33 „Bilder aus eigenen Bildbögen“).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 34 „Abgleich mit Vorschlägen und Imports“, Artifact-Version 1795725788-4ff5).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
