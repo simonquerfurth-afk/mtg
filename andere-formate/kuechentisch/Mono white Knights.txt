@@ -14,11 +14,11 @@
 1 Kinsbaile Cavalier (PLST) MOR-15
 1 Moonsilver Spear (AFC) 212
 2 Novice Knight (M19) 30
-22 Plains (FDN) 272
 2 Puresteel Paladin (CMM) 51
 2 Ring of Thune (CMR) 468
 1 Shelter (CMM) 56
 1 Shelter (PLST) ODY-46
+2 Shining Armor (ELD) 29
 1 Sigiled Sword of Valeron (MOC) 377
 1 Skyhunter Prowler (10E) 42
 1 Skyhunter Skirmisher (MM2) 32
@@ -29,10 +29,4 @@
 1 Valorous Stance (INR) 352
 1 Valorous Stance (INR) 352
 1 Venerable Knight (ELD) 35
-
-[INCLUDES]
-1 Balan, Wandering Knight (C17) 2 #original
-1 Skyhunter Cub (MRD) 21 #original
-
-[CUTS]
-2 Shining Armor (ELD) 29
+22 Plains (FDN) 272
