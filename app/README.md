@@ -2,11 +2,17 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 35 „Plus/Minus, weitere Kopie, erledigte Vorschläge“, Artifact-Version 1795728860-5d91).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 36 „Eigene Kartenidee einschätzen lassen“, Artifact-Version 1795758400-b381).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Eigene Kartenidee (Version 36)
+
+KI-Werkstatt, Abschnitt „Eigene Kartenidee einschätzen lassen“: Kartenname (Vorschlagsliste aus den Kartendaten, deutscher Name geht auch – die KI ermittelt den englischen), optional „statt …“ (Karte aus dem Deck) und Begründung. Die KI (`sample`, mit den Werkzeugen `karteninfo`/`freie_karten`, falls verfügbar) liefert Urteil, Note 1–10, Einschätzung, Stärken, Schwächen, was dafür raus könnte und Alternativen.
+
+Gespeichert in `ai/<deck-id>.own` (neueste zuerst, höchstens 30): `{ name, typ, mana, text, urteil, note, einschaetzung, staerken[], schwaechen[], ersetzt, alternativen[{name, grund}], frage: {statt, why}, at }`. Übernehmen markiert `handled["own:inc:<Name>"]`; „Diskutieren“ nutzt dieselben Gespräche wie die KI-Vorschläge; „Entfernen“ löscht die Idee aus der Liste. Bild und Preis neuer Karten kommen mit dem nächsten Abgleich (der `ai` mit einliest).
 
 ## Kartenblatt und KI-Werkstatt (Version 35)
 

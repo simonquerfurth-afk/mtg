@@ -344,6 +344,16 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .aidone ul { list-style: none; padding: 0; margin: 8px 0 2px; display: grid; gap: 6px }
 .aidone li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 6px; font-size: 13px }
 .aidone li:last-child { border-bottom: 0 }
+/* KI-Werkstatt: eigene Kartenidee einschätzen lassen */
+.aiidea { background: var(--bg); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px }
+.aiidea h3 { font: 600 11px var(--f-body); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 0 }
+.aiidea input[type=text] { width: 100%; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink) }
+.aiidea textarea { background: var(--panel) }
+.aiidea .ailist { margin-top: 4px }
+.aiidea .ailist li.aisug { grid-template-columns: 46px minmax(0,1fr) } .aiidea .aisug .aibtns { grid-column: 2; justify-content: flex-start }
+.verdict { font: 600 10.5px var(--f-body); padding: 1px 7px; border-radius: 99px; white-space: nowrap; background: var(--warn-soft); color: var(--warn) }
+.verdict.pos { background: var(--plus-soft); color: var(--plus) } .verdict.neg { background: var(--cut-soft); color: var(--cut) }
+.pc { margin: 4px 0 0; padding-left: 18px; font-size: 13px } .pc li { margin: 2px 0 }
 /* Diskussion zu einem Vorschlag */
 .talk { display: grid; gap: 8px; max-height: min(52vh, 460px); overflow: auto; padding: 2px; overscroll-behavior: contain }
 .msg { padding: 8px 11px; border-radius: 12px; white-space: pre-wrap; font-size: 13.5px; line-height: 1.5; overflow-wrap: anywhere }
@@ -1610,7 +1620,7 @@ function renderStats(d) {
 
 /* ---------- KI-Werkstatt ---------- */
 const AI_ENV = "env_01AsoVXzzy19mCkM895RQdhY", AI_REPO = "https://github.com/simonquerfurth-afk/mtg", APP_URL = "https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C";
-let ai = { open: false, id: null, busy: false, err: "", text: "", prog: "", res: null, saved: null, unsub: null, focus: "", collFirst: true, done: new Set(), deepMsg: "", goal: null, rules: null, talkLocal: {}, drafts: {}, talkBusy: false, talkKey: "", talkLive: "", talkErr: "" };
+let ai = { open: false, id: null, busy: false, err: "", text: "", prog: "", idea: { name: "", statt: "", why: "" }, ideaBusy: false, ideaErr: "", res: null, saved: null, unsub: null, focus: "", collFirst: true, done: new Set(), deepMsg: "", goal: null, rules: null, talkLocal: {}, drafts: {}, talkBusy: false, talkKey: "", talkLive: "", talkErr: "" };
 let sampleFn, mcpNs;
 function closeAi() { ai.open = false; try { ai.unsub?.(); } catch (e) {} ai.unsub = null; ai.id = null; const el = $("#aipanel"); if (el) el.innerHTML = ""; document.body.classList.remove("aiopen"); }
 function openAi() {
@@ -1697,6 +1707,7 @@ function aiReadDrafts() {
   const g = $("#aigoal"), r = $("#airules"), f = $("#aifocus");
   if (g) ai.goal = g.value; if (r) ai.rules = r.value; if (f) ai.focus = f.value.trim(); const c = $("#aicoll"); if (c) ai.collFirst = c.checked;
   const w = $("#airej"); if (w) ai.rejWhy = w.value;
+  const iN = $("#ideaname"), iS = $("#ideastatt"), iW = $("#ideawhy"); if (iN) ai.idea = { name: iN.value, statt: iS?.value || "", why: iW?.value || "" };
 }
 // Abgelehnte Vorschläge stehen als Zeilen in den Deck-Regeln: „• Nicht cutten: Karte – Grund“ / „• Nicht vorschlagen: Karte – Grund“.
 function aiNoSet(d) {
@@ -1736,11 +1747,77 @@ async function aiAction(b) {
   if (a === "airejok") return aiReject();
   if (a === "airejno") { ai.rej = null; return renderAi(); }
   if (a === "aiquick") return aiQuick();
+  if (a === "aiidea") return aiIdea();
   if (a === "aideep") return aiDeep();
   if (a === "aimanage") return aiManage();
   if (a === "aitalksend") return aiTalkSend();
   if (a === "aitalkclear") return aiTalkClear();
   if (a === "aicopydeep") { const d = decks[ai.id]; if (!d) return; aiReadDrafts(); return copyText(deepPrompt(d, ai.id), "Auftrag kopiert – in einer neuen Claude-Code-Sitzung mit dem Repo mtg einfügen"); }
+}
+/* ---------- Eigene Kartenidee: Simon schlägt vor, die KI schätzt ein ---------- */
+function ideaPrompt(d, idea, withTools) {
+  return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App. Simon schlägt selbst eine Karte für dieses Deck vor und möchte deine ehrliche Einschätzung – nichts schönreden, aber auch kein reflexhaftes Nein. Antworte auf Deutsch, Kartennamen auf Englisch.
+${RULES}
+
+Simons Idee: ${idea.name}${idea.statt ? `\nStatt (von Simon gewünscht): ${idea.statt}` : ""}${idea.why ? `\nSimons Begründung: ${idea.why}` : ""}
+
+So gehst du vor:
+- Ermittle den korrekten englischen Kartennamen, auch wenn Simon einen deutschen oder ungenauen Namen nennt. Prüfe den Kartentext genau${withTools ? " (Werkzeug karteninfo)" : ""} und erfinde keine Regeltexte.
+- Bewerte: Passung zur Strategie und zu Simons Deckregeln, Rolle im Deck, Manakurve, Synergien mit Karten, die schon im Deck sind, Power-Level-Ziel und Game Changer, Farbidentität und Singleton (bei Commander), Budget, und ob Simon die Karte frei in der Sammlung hat.
+- Nennt Simon keinen Tausch und ist der Ziel-Build schon auf Zielgröße, schlag eine passende Karte aus der Hauptliste vor, die dafür rausgehen könnte. Liegt der Ziel-Build darunter, füllt die Karte einen freien Platz.
+- Nenne bis zu zwei Alternativen, falls es bessere oder günstigere Karten mit derselben Rolle gibt – bevorzugt freie Karten aus Simons Sammlung${withTools ? " (Werkzeug freie_karten)" : ""}.
+
+${deckBrief(d)}
+
+Antworte ausschließlich mit JSON in diesem Format:
+{"name":"korrekter englischer Kartenname","typ":"Typzeile englisch","mana":"Manakosten, z. B. {2}{U}","text":"Oracle-Text, gekürzt auf höchstens 220 Zeichen","urteil":"aufnehmen" oder "eher ja" oder "offen" oder "eher nein" oder "nicht aufnehmen","note":7,"einschaetzung":"3–6 Sätze","staerken":["…"],"schwaechen":["…"],"ersetzt":"Karte aus der Hauptliste oder leer","alternativen":[{"name":"…","grund":"…"}]}
+note = 1 bis 10: wie gut die Karte in genau dieses Deck passt.`;
+}
+async function aiIdea() {
+  if (ai.ideaBusy || !decks[ai.id]) return;
+  aiReadDrafts(); const id = ai.id, d = decks[id], idea = { ...ai.idea }, name = (idea.name || "").trim();
+  if (!name) { ai.ideaErr = "Bitte einen Kartennamen eingeben."; return renderAi(); }
+  if (sampleFn === undefined) sampleFn = await claude.use("sample").catch(() => null);
+  if (!sampleFn) { ai.ideaErr = "Die KI ist in dieser Ansicht nicht verfügbar (nur angemeldet auf claude.ai)."; return renderAi(); }
+  ai.ideaBusy = true; ai.ideaErr = ""; renderAi();
+  const lim = await sampleFn.limits?.().catch(() => null), withTools = !!lim?.tools;
+  try {
+    const res = await sampleFn.json(ideaPrompt(d, { ...idea, name }, withTools), { modelTier: "complex", cache: false, ...(withTools ? { tools: aiTools() } : {}) });
+    const entry = { ...res, name: String(res?.name || name).trim(), frage: { statt: (idea.statt || "").trim(), why: (idea.why || "").trim() }, at: new Date().toISOString() };
+    const own = [entry, ...((ai.saved?.own) || []).filter(x => front(x.name) !== front(entry.name))].slice(0, 30);
+    ai.saved = { ...(ai.saved || {}), own }; ai.idea = { name: "", statt: "", why: "" }; ai.ideaBusy = false;
+    ["ideaname", "ideastatt", "ideawhy"].forEach(f => { const el = $("#" + f); if (el) el.value = ""; });   // sonst liest das Neuzeichnen die alte Eingabe zurück
+    ai.done.delete("own:inc:" + entry.name); renderAi();
+    write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}), own }));
+  } catch (e) {
+    ai.ideaBusy = false;
+    ai.ideaErr = e?.code === "not_granted" ? "Du hast den KI-Zugriff für diese Seite abgelehnt." : e?.code === "rate_limited" ? "Gerade zu viele Anfragen – bitte in ein paar Minuten erneut." : "Die Einschätzung ist fehlgeschlagen" + (e?.message ? ": " + e.message : ".") + " Deine Eingabe steht noch im Feld.";
+    renderAi();
+  }
+}
+const verdictCls = u => /^(aufnehmen|eher ja)/i.test(u || "") ? "pos" : /nein|nicht/i.test(u || "") ? "neg" : "";
+const verdictHtml = x => x.urteil || x.note ? `<span class="verdict ${verdictCls(x.urteil)}">${esc(x.urteil || "?")}${x.note ? " · " + esc(x.note) + "/10" : ""}</span>` : "";
+let ideaNames = { n: -1, html: "" };
+function ideaDatalists(d) {
+  if (ideaNames.n !== oracleMap.size) { ideaNames = { n: oracleMap.size, html: [...new Set([...oracleMap.values()].map(o => o.n).filter(Boolean))].sort().map(n => `<option value="${esc(n)}">`).join("") }; }
+  const deckNames = [...new Set(d.sections.filter(s => !["COMMANDER", "COMPANION", "MAYBEBOARD"].includes(s.name)).flatMap(s => s.cards.map(c => c.n)))].sort();
+  return `<datalist id="ideanames">${ideaNames.html}</datalist><datalist id="ideadeck">${deckNames.map(n => `<option value="${esc(n)}">`).join("")}</datalist>`;
+}
+function ideaHtml(d) {
+  const own = ai.saved?.own || [];
+  const list = own.map(x => {
+    const key = `own|inc|${x.name}`, ci = aiCardInfo(x), k = "own:inc:" + x.name, taken = ai.done.has(k) || !!ai.saved?.handled?.[k], inD = deckCount(d, x.name);
+    return `<li class="aisug">${aiThumb(x, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${verdictHtml(x)} ${ownBadge(x.name)}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.einschaetzung || "")}</div>${x.ersetzt ? `<div class="muted">dafür raus: ${esc(x.ersetzt)}</div>` : ""}${x.alternativen?.length ? `<div class="muted">Alternativen: ${x.alternativen.map(a => `<b>${esc(a.name)}</b>${a.grund ? " (" + esc(a.grund) + ")" : ""}`).join(" · ")}</div>` : ""}</div>
+      <span class="aibtns">${taken ? `<span class="muted">✓ übernommen</span>` : canWrite ? `<button class="btn small" data-aiadd="inc" data-name="${esc(x.name)}" data-src="own">${inD ? "+1 Kopie" : "→ Include"}</button>` : ""}${talkBtn(key, "inc", x.name)}${canWrite ? `<button class="btn small" data-aiadd="owndel" data-name="${esc(x.name)}" data-src="own" title="Idee aus der Liste entfernen">Entfernen</button>` : ""}</span></li>`;
+  }).join("");
+  return `<section class="aiidea"><h3>Eigene Kartenidee einschätzen lassen</h3>
+    <input type="text" id="ideaname" list="ideanames" value="${esc(ai.idea.name)}" placeholder="Karte, z. B. Rhystic Study" aria-label="Kartenname" autocomplete="off">
+    <input type="text" id="ideastatt" list="ideadeck" value="${esc(ai.idea.statt)}" placeholder="statt … (optional, Karte aus dem Deck)" aria-label="Statt welcher Karte" autocomplete="off">
+    ${taMic("ideawhy", ai.idea.why, 2, "Warum? (optional) z. B. mehr Schutz für den Commander")}
+    <div class="line"><button class="btn small primary" data-act="aiidea" ${ai.ideaBusy ? "disabled" : ""}>${ai.ideaBusy ? "Claude prüft …" : "Einschätzen lassen"}</button><span class="hint">Urteil, Note 1–10, Stärken, Schwächen, was dafür raus könnte und Alternativen.</span></div>
+    ${ai.ideaErr ? `<p class="status err">${esc(ai.ideaErr)}</p>` : ""}
+    ${list ? `<ul class="ailist">${list}</ul>` : ""}
+    ${ideaDatalists(d)}</section>`;
 }
 async function aiQuick() {
   if (ai.busy || !decks[ai.id]) return;
@@ -1875,6 +1952,7 @@ async function aiUnreject(kind, name) {
 async function aiApply(b) {
   const kind = b.dataset.aiadd, name = b.dataset.name, id = ai.id, d = decks[id]; if (!d) return;
   if (kind === "unrej") return aiUnreject(b.dataset.kind, name);
+  if (kind === "owndel") { const own = (ai.saved?.own || []).filter(x => x.name !== name); ai.saved = { ...(ai.saved || {}), own }; renderAi(); return write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}), own })); }
   if (kind === "unhandle") { ai.done.delete(b.dataset.src + ":" + b.dataset.kind + ":" + name); await aiMark(b.dataset.src, b.dataset.kind, name, false); return renderAi(); }
   if (kind === "rej") { aiReadDrafts(); ai.rej = { kind: b.dataset.kind, name, src: b.dataset.src }; ai.rejWhy = ai.lastWhy || ""; renderAi(); setTimeout(() => { const w = $("#airej"); if (w) { w.focus(); w.select(); } }, 0); return; }
   const n = clone(d); ai.done.add(b.dataset.src + ":" + kind + ":" + name);
@@ -1906,6 +1984,7 @@ function renderAi() {
         <label class="ailabel">Regeln für Vorschläge (abgelehnte Vorschläge landen hier) ${taMic("airules", ai.rules ?? d.aiRules, 3, "z. B. keine Tutoren · max. 5 € pro Karte · Thema vor Effizienz")}</label>
         <div class="line"><button class="btn small" data-act="aisave">Speichern</button><span class="hint">Wird auch beim Start der Vorschläge gespeichert. Gilt dauerhaft für dieses Deck.</span></div>
       </section>
+      ${ideaHtml(d)}
       <label class="ailabel">Wunsch nur für diese Runde (optional) ${taMic("aifocus", ai.focus, 2, "z. B. mehr Removal, günstiger, stärker auf Saga-Synergien")}</label>
       <label class="line" style="font-size:13px"><input type="checkbox" id="aicoll" ${ai.collFirst ? "checked" : ""}> Karten aus meiner Sammlung bevorzugen</label>
       <div class="line"><button class="btn primary" data-act="aiquick" ${ai.busy ? "disabled" : ""}>Schnelle Vorschläge</button><button class="btn" data-act="aideep" ${ai.busy ? "disabled" : ""} title="Startet eine Claude-Code-Sitzung mit Internetrecherche">Tiefenrecherche (EDHREC, Kombos)</button></div>
@@ -1935,6 +2014,7 @@ function aiThumb(x, key) {
   return `<button type="button" class="aith ${style || web ? "" : "noimg"}" ${style ? `style="${style}"` : ""} data-aicard="${esc(key)}" aria-label="${esc(name)} als Karte ansehen">${style ? "" : web ? webImgTag(web, name) : "Karte"}</button>`;
 }
 function aiFind(src, kind, name) {
+  if (src === "own") { const x = (ai.saved?.own || []).find(y => y.name === name); return x ? { ...x, grund: x.einschaetzung || "", own: true } : null; }
   const sv = ai.saved || {}, r = src === "deep" ? sv.deep : (ai.res || sv.quick);
   return ((kind === "cut" ? r?.cuts : r?.includes) || []).find(x => x.name === name) || null;
 }
@@ -1948,11 +2028,12 @@ function renderAiCard() {
   const acts = !canWrite ? "" : done ? `<span class="muted">✓ übernommen</span>` : kind === "cut"
     ? (inDeck ? `<button class="btn small primary" data-aiadd="cut" data-name="${esc(name)}" data-src="${esc(src)}">Als Cut markieren</button>` : `<span class="muted">steht nicht im Deck</span>`)
     : `<button class="btn small primary" data-aiadd="inc" data-name="${esc(name)}" data-src="${esc(src)}">${inDeck ? "Weitere Kopie als Include" : "Als Include eintragen"}</button>${inDeck ? `<span class="muted">schon ${deckCount(d, name)}× im Deck</span>` : ""}`;
-  const rejB = canWrite && !done ? `<button class="btn small" data-aiadd="rej" data-kind="${esc(kind)}" data-name="${esc(name)}" data-src="${esc(src)}">Ablehnen …</button>` : "";
+  const rejB = canWrite && !done && src !== "own" ? `<button class="btn small" data-aiadd="rej" data-kind="${esc(kind)}" data-name="${esc(name)}" data-src="${esc(src)}">Ablehnen …</button>` : "";
   const scry = `https://scryfall.com/search?q=${encodeURIComponent('!"' + name.split(" // ")[0] + '"')}`;
-  const status = `<div class="blk"><span class="lbl">KI-Vorschlag · ${kind === "cut" ? "Cut" : "Include"}${x.quelle ? " · " + esc(x.quelle) : ""}${src === "deep" ? " · Tiefenrecherche" : ""}</span>
-    <div>${esc(x.grund || "")}</div>${x.ersetzt ? `<div class="muted">ersetzt: ${esc(x.ersetzt)}</div>` : ""}
-    ${!o && (ci.typ || ci.text) ? `<div class="oracle">${esc([ci.typ, ci.mana].filter(Boolean).join(" · "))}${ci.text ? "\n\n" + esc(ci.text) : ""}</div><span class="hint">Kartentext laut KI – die Karte ist noch nicht in deinen Kartendaten; das Bild kommt direkt von Scryfall.</span>` : ""}
+  const ownD = x.own ? `${x.frage?.why ? `<div class="muted">Deine Begründung: ${esc(x.frage.why)}</div>` : ""}${x.staerken?.length ? `<div><b>Stärken</b><ul class="pc">${x.staerken.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}${x.schwaechen?.length ? `<div><b>Schwächen</b><ul class="pc">${x.schwaechen.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}${x.alternativen?.length ? `<div class="muted">Alternativen: ${x.alternativen.map(a => `<b>${esc(a.name)}</b>${a.grund ? " (" + esc(a.grund) + ")" : ""}`).join(" · ")}</div>` : ""}` : "";
+  const status = `<div class="blk"><span class="lbl">${x.own ? "Deine Idee · Einschätzung der KI" : `KI-Vorschlag · ${kind === "cut" ? "Cut" : "Include"}${x.quelle ? " · " + esc(x.quelle) : ""}${src === "deep" ? " · Tiefenrecherche" : ""}`}</span>
+    ${x.own ? `<div>${verdictHtml(x)}</div>` : ""}<div>${esc(x.grund || "")}</div>${x.ersetzt ? `<div class="muted">${x.own ? "dafür raus" : "ersetzt"}: ${esc(x.ersetzt)}</div>` : ""}${ownD}
+    ${!o && (ci.typ || ci.text) ? `<div class="oracle">${esc([ci.typ, ci.mana].filter(Boolean).join(" · "))}${ci.text ? "\n\n" + esc(ci.text) : ""}</div><span class="hint">Kartentext laut KI – die Karte ist noch nicht in deinen Kartendaten. Bild, Preis und Kartentext kommen mit dem nächsten Abgleich.</span>` : ""}
     <div class="line">${acts}${rejB}<a class="btn small" href="${scry}" target="_blank" rel="noopener">Auf Scryfall ansehen</a></div></div>`;
   $("#modal").innerHTML = sheetHtml(card, ai.id, name, `Vorschlag für ${d?.name || "das Deck"}`, status + talkHtml(kind, name), "", aiImg(x));
   scrollTalk();
@@ -1981,12 +2062,12 @@ function talkHtml(kind, name) {
 }
 function talkContext(d, kind, x) {
   const ci = aiCardInfo(x), k = front(x.name), inDeck = d.sections.some(s => s.name !== "MAYBEBOARD" && s.cards.some(c => front(c.n) === k));
-  return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App. Ihr besprecht EINEN Vorschlag, den du vorher gemacht hast. Antworte auf Deutsch (Kartennamen englisch), im Gesprächston, kurz und konkret – meist 3 bis 8 Sätze, kein JSON, keine Überschriften.
+  return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App. ${x.own ? `Ihr besprecht EINE Kartenidee von Simon, die du vorher eingeschätzt hast (dein Urteil: ${x.urteil || "?"}${x.note ? ", " + x.note + "/10" : ""}).` : "Ihr besprecht EINEN Vorschlag, den du vorher gemacht hast."} Antworte auf Deutsch (Kartennamen englisch), im Gesprächston, kurz und konkret – meist 3 bis 8 Sätze, kein JSON, keine Überschriften.
 Sei ehrlich und lernbereit: Ist Simons Einwand berechtigt oder hast du etwas übersehen (Synergie, Schutzfunktion, Regelinteraktion, Thema, Budget, Spielgruppe), sag das klar und zieh den Vorschlag zurück. Bleibst du dabei, begründe es mit konkreten Spielsituationen, Interaktionen und Zahlen aus dem Deck (Kurve, Anzahl Ramp/Removal/Kartenvorteil) und nenne eine Alternative. Prüfe Kartentexte genau (Werkzeug karteninfo, falls vorhanden) und erfinde keine Regeltexte. Beende jede Antwort mit einer eigenen Zeile „Fazit: …“ (z. B. behalten, doch cutten, aufnehmen, nicht aufnehmen, offen – mit einem Halbsatz Grund).
 ${RULES}
 
 Vorschlag: ${kind === "cut" ? "CUT – aus dem Deck nehmen" : "INCLUDE – neu ins Deck aufnehmen"}: ${x.name}
-Deine Kurzbegründung damals: ${x.grund || "–"}${x.ersetzt ? `\nSollte ersetzen: ${x.ersetzt}` : ""}${x.quelle ? `\nQuelle: ${x.quelle}` : ""}
+${x.own ? "Deine Einschätzung damals" : "Deine Kurzbegründung damals"}: ${x.grund || "–"}${x.frage?.why ? `\nSimons Begründung für die Idee: ${x.frage.why}` : ""}${x.ersetzt ? `\nSollte ersetzen: ${x.ersetzt}` : ""}${x.quelle ? `\nQuelle: ${x.quelle}` : ""}
 Karte: ${[ci.typ, ci.mana].filter(Boolean).join(" · ") || "Daten unbekannt"}${ci.text ? `\nKartentext: ${ci.text}` : ""}
 Simon besitzt ${owned(x.name)}×, davon frei in der Sammlung: ${freeOrig(x.name)}. ${inDeck ? "Die Karte steht im Deck." : "Die Karte steht nicht im Deck."}
 
