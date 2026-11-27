@@ -2,11 +2,19 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 37 „Umbauliste, Konflikte, täglicher Abgleich“, Artifact-Version 1795762410-13c6).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 38 „Freies Gespräch in der KI-Werkstatt“, Artifact-Version 1795763194-4d42).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Freies Gespräch in der KI-Werkstatt (Version 38)
+
+Ganz oben in der Werkstatt: „Mit der KI sprechen“ (Gespräch über das ganze Deck, mit Schnellfragen und Spracheingabe). Die KI kennt Deck, Strategie, Regeln, die aktuelle Vorschlagsliste und – wenn verfügbar – die Werkzeuge `freie_karten` und `karteninfo`.
+- Karten, die sie empfiehlt oder zum Rausnehmen vorschlägt, und Karten, die Simon ins Gespräch bringt (mit Urteil), legt sie über das Werkzeug `vorschlag` in die Vorschlagsliste; ohne Werkzeuge über einen ```` ```vorschlaege ```` -Block am Antwortende, den die App ausliest und ausblendet.
+- Die Liste ist `ai/<deck-id>.quick` (dieselbe wie bei „Schnelle Vorschläge“, Überschrift „Vorschläge“); Einträge aus dem Gespräch tragen `chat: true` und `quelle` („Gespräch“ / „Simons Idee“, ggf. `urteil`). Neue schnelle Vorschläge behalten offene Gesprächs-Karten.
+- Gespräch gespeichert in `ai/<deck-id>.chat` (höchstens 40 Beiträge; Antworten der KI mit `added`: welche Karten in die Liste kamen). „Neues Gespräch“ leert es.
+- Neue Reihenfolge: Gespräch → Knöpfe (Schnelle Vorschläge, Tiefenrecherche; Wunsch und Erklärung zum Aufklappen) → Vorschläge → Tiefenrecherche → eingeklappt: „Karte gezielt einschätzen lassen“ und „Strategie & Regeln“.
 
 ## Umbauliste und Konflikte (Version 37)
 

@@ -356,6 +356,20 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .konuses { display: grid; gap: 4px; margin: 6px 0 }
 .warnline { margin: 10px 0 0; padding: 7px 10px; border-radius: 8px; background: var(--miss-soft); color: var(--miss-text); font-size: 13px; max-width: 80ch }
 .warnline .link { color: inherit; font-weight: 600 }
+/* KI-Werkstatt: freies Gespräch, eingeklappte Bereiche */
+.aichat { background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px }
+.aichat h3 { font: 600 11px var(--f-body); text-transform: uppercase; letter-spacing: .07em; color: var(--accent); margin: 0 }
+.aichat .msg.a { background: var(--panel) } .aichat textarea { background: var(--panel) }
+.aichat .tchip { background: var(--panel) }
+.chatadd { margin-top: 6px; font-size: 12px; color: var(--plus); font-weight: 600 }
+.aifold { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px }
+.aifold > summary { cursor: pointer; font: 600 11px var(--f-body); text-transform: uppercase; letter-spacing: .07em; color: var(--muted) }
+.aifold[open] > summary { margin-bottom: 8px }
+.aifold .aistrat, .aifold .aiidea { padding: 0; background: none }
+.aifold .aistrat h3, .aifold .aiidea h3 { display: none }
+.aictl { display: grid; gap: 6px }
+.aiopts > summary { cursor: pointer; font-size: 12.5px; color: var(--muted) } .aiopts[open] { display: grid; gap: 8px } .aiopts[open] > summary { margin-bottom: 2px }
+.aictl .status:empty { display: none }
 /* KI-Werkstatt: eigene Kartenidee einschätzen lassen */
 .aiidea { background: var(--bg); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px }
 .aiidea h3 { font: 600 11px var(--f-body); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 0 }
@@ -1641,7 +1655,7 @@ let ai = { open: false, id: null, busy: false, err: "", text: "", prog: "", idea
 let sampleFn, mcpNs;
 function closeAi() { ai.open = false; try { ai.unsub?.(); } catch (e) {} ai.unsub = null; ai.id = null; const el = $("#aipanel"); if (el) el.innerHTML = ""; document.body.classList.remove("aiopen"); }
 function openAi() {
-  if (!db || !sel) return; closeAi(); ai = { ...ai, open: true, id: sel, err: "", text: "", prog: "", res: null, saved: null, done: new Set(), deepMsg: "", goal: null, rules: null, focus: "", talkLocal: {}, drafts: {}, talkBusy: false, talkKey: "", talkLive: "", talkErr: "" };
+  if (!db || !sel) return; closeAi(); ai = { ...ai, open: true, id: sel, err: "", text: "", prog: "", res: null, saved: null, done: new Set(), deepMsg: "", goal: null, rules: null, focus: "", talkLocal: {}, drafts: {}, talkBusy: false, talkKey: "", talkLive: "", talkErr: "", chatLocal: null, chatBusy: false, chatLive: "", chatErr: "", chatDraft: "" };
   try { ai.unsub = db.doc("ai/" + sel).onSnapshot(snap => { ai.saved = snap.exists ? snap.data() : null; renderAi(); }, () => {}); } catch (e) {}
   render();
 }
@@ -1724,6 +1738,7 @@ function aiReadDrafts() {
   const g = $("#aigoal"), r = $("#airules"), f = $("#aifocus");
   if (g) ai.goal = g.value; if (r) ai.rules = r.value; if (f) ai.focus = f.value.trim(); const c = $("#aicoll"); if (c) ai.collFirst = c.checked;
   const w = $("#airej"); if (w) ai.rejWhy = w.value;
+  const ch = $("#aichatin"); if (ch) ai.chatDraft = ch.value;
   const iN = $("#ideaname"), iS = $("#ideastatt"), iW = $("#ideawhy"); if (iN) ai.idea = { name: iN.value, statt: iS?.value || "", why: iW?.value || "" };
 }
 // Abgelehnte Vorschläge stehen als Zeilen in den Deck-Regeln: „• Nicht cutten: Karte – Grund“ / „• Nicht vorschlagen: Karte – Grund“.
@@ -1765,6 +1780,8 @@ async function aiAction(b) {
   if (a === "airejno") { ai.rej = null; return renderAi(); }
   if (a === "aiquick") return aiQuick();
   if (a === "aiidea") return aiIdea();
+  if (a === "aichatsend") return aiChatSend();
+  if (a === "aichatclear") return aiChatClear();
   if (a === "aideep") return aiDeep();
   if (a === "aimanage") return aiManage();
   if (a === "aitalksend") return aiTalkSend();
@@ -1845,6 +1862,8 @@ async function aiQuick() {
   const lim = await sampleFn.limits?.().catch(() => null), withTools = !!lim?.tools;
   try {
     const res = await sampleFn.json(aiPrompt(d, withTools), { modelTier: "complex", cache: false, ...(withTools ? { tools: aiTools() } : {}), onText: ({ text }) => { ai.text = text; updAi(); } });
+    const old = ai.res || ai.saved?.quick || {}, keep = (k, t) => (old[k] || []).filter(x => x.chat && !ai.saved?.handled?.["quick:" + t + ":" + x.name] && !(res[k] || []).some(y => front(y.name) === front(x.name)));
+    res.includes = [...keep("includes", "inc"), ...(res.includes || [])]; res.cuts = [...keep("cuts", "cut"), ...(res.cuts || [])];   // Karten aus dem Gespräch bleiben stehen
     ai.busy = false; ai.res = res; ai.done = new Set(); renderAi();
     const body = { ...(ai.saved || {}), quick: { ...res, at: new Date().toISOString(), focus: ai.focus } };
     write(() => db.doc("ai/" + id).set(body));
@@ -1932,7 +1951,7 @@ function aiResultHtml(r, src) {
   const rejList = aiRejList(d).filter(z => ((z.kind === "cut" ? r.cuts : r.includes) || []).some(x => front(x.name) === front(z.name)));
   const takenList = [...(r.cuts || []).filter(x => taken("cut", x.name)).map(x => ["cut", x.name]), ...(r.includes || []).filter(x => taken("inc", x.name)).map(x => ["inc", x.name])];
   const sug = (kind, x, extra, acts) => { const key = `${src}|${kind}|${x.name}`, ci = aiCardInfo(x);
-    return `<li class="aisug">${aiThumb(x, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${extra}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div></div><span class="aibtns">${acts}${talkBtn(key, kind, x.name)}${rej(kind, x.name)}</span>${form(kind, x.name)}</li>`; };
+    return `<li class="aisug">${aiThumb(x, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${srcBadge(x)}${extra}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div></div><span class="aibtns">${acts}${talkBtn(key, kind, x.name)}${rej(kind, x.name)}</span>${form(kind, x.name)}</li>`; };
   if (cuts.length) h += `<h3>Vorgeschlagene Cuts</h3><ul class="ailist">${cuts.map(x => sug("cut", x, "", inDeck(x.name) ? btn("cut", x.name, "→ Cut") : `<span class="muted">nicht im Deck</span>`)).join("")}</ul>`;
   if (incs.length) h += `<h3>Vorgeschlagene Includes</h3><ul class="ailist">${incs.map(x => sug("inc", x, ownBadge(x.name) + (x.ersetzt ? `<span class="muted"> · für ${esc(x.ersetzt)}</span>` : ""), inDeck(x.name) ? btn("inc", x.name, "+1 Kopie") + `<span class="muted"> schon ${deckCount(d, x.name)}× im Deck</span>` : btn("inc", x.name, "→ Include"))).join("")}</ul>`;
   if (cuts.length || incs.length) h += `<p class="hint">Bild oder Name antippen: Karte groß ansehen, mit Kartentext – dort kannst du übernehmen, ablehnen und mit den Pfeilen durch alle Vorschläge blättern. Übernommene und abgelehnte Vorschläge verschwinden aus der Liste; unten findest du sie wieder. „Diskutieren“: mit der KI über genau diese Karte sprechen, z. B. wenn du einen Grund siehst, sie zu behalten.</p>`;
@@ -1996,26 +2015,123 @@ function renderAi() {
   const when = x => x ? new Date(x).toLocaleString("de-DE", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "";
   el.innerHTML = `<aside class="aip" role="dialog" aria-label="KI-Werkstatt"><div class="aiph"><b>✦ KI-Werkstatt</b><span class="muted">${esc(d.name)}</span><button class="x" data-act="aiclose" aria-label="Schließen">×</button></div>
     <div class="aipb">
-      <section class="aistrat"><h3>Strategie & Regeln für dieses Deck</h3>
+      ${chatHtml()}
+      <section class="aictl">
+        <div class="line"><button class="btn primary" data-act="aiquick" ${ai.busy ? "disabled" : ""}>Schnelle Vorschläge</button><button class="btn" data-act="aideep" ${ai.busy ? "disabled" : ""} title="Startet eine Claude-Code-Sitzung mit Internetrecherche">Tiefenrecherche</button></div>
+        <details class="aiopts" data-keep="opts" ${ai.det?.opts || ai.focus ? "open" : ""}><summary>Wunsch für diese Runde & Erklärung${ai.focus ? " · " + esc(ai.focus.slice(0, 40)) : ""}</summary>
+          <label class="ailabel">Wunsch nur für diese Runde (optional) ${taMic("aifocus", ai.focus, 2, "z. B. mehr Removal, günstiger, stärker auf Saga-Synergien")}</label>
+          <label class="line" style="font-size:13px"><input type="checkbox" id="aicoll" ${ai.collFirst ? "checked" : ""}> Karten aus meiner Sammlung bevorzugen</label>
+          <p class="hint">Schnell: Claude analysiert Liste, Kurve und Ziele und durchsucht deine freien Karten (1–2 Min.); Karten aus dem Gespräch bleiben in der Liste stehen. Tiefenrecherche (EDHREC, Kombos): eine Claude-Code-Sitzung liest EDHREC mit passendem Thema, Commander Spellbook und weitere Seiten und legt das Ergebnis hier ab (5–15 Min.). Sie braucht den Connector „Claude Code Remote“ – beim ersten Mal fragt claude.ai nach der Freigabe. ${ai.deepHelp === "copy" ? "" : `<button class="link" data-act="aicopydeep">Auftrag stattdessen kopieren</button>`}</p>
+        </details>
+        <p class="status" id="aistatus" aria-live="polite">${ai.busy ? `Claude ${esc(ai.prog || "denkt nach …")}` : ""}</p>
+        ${ai.err ? `<p class="status err">${esc(ai.err)}</p>` : ""}
+        ${ai.deepHelp === "manage" ? `<div class="line"><button class="btn small primary" data-act="aimanage">Berechtigungen dieser Seite öffnen</button></div>` : ""}
+        ${ai.deepHelp === "copy" ? `<div class="aibox"><b>So geht es trotzdem</b><span class="muted">Auftrag kopieren, auf claude.ai/code eine neue Sitzung mit dem Repo <b>mtg</b> starten und den Text einfügen. Das Ergebnis erscheint danach automatisch hier.</span><div class="line"><button class="btn small primary" data-act="aicopydeep">Auftrag kopieren</button><a class="btn small" href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code öffnen</a></div></div>` : ""}
+        ${ai.deepMsg ? `<p class="hint">${esc(ai.deepMsg)}</p>` : ""}
+      </section>
+      ${quick ? `<section class="aires"><h2>Vorschläge <span class="muted">${(quick.includes?.length || quick.cuts?.length) ? "schnell & aus dem Gespräch · " : ""}${esc(when(quick.at) || "gerade eben")}</span></h2>${aiResultHtml(quick, "quick")}</section>` : ""}
+      ${deep ? `<section class="aires"><h2>Tiefenrecherche <span class="muted">${esc(when(deep.at))}</span></h2>${aiResultHtml(deep, "deep")}</section>` : ds?.status === "läuft" ? `<p class="hint">Tiefenrecherche läuft seit ${esc(when(ds.at))}${ds.session ? ` · <a href="https://claude.ai/code/${esc(ds.session)}" target="_blank" rel="noopener">Sitzung ansehen</a>` : ""}</p>` : ""}
+      <details class="aifold" data-keep="idea" ${ai.det?.idea || ai.ideaBusy || ai.ideaErr ? "open" : ""}><summary>Karte gezielt einschätzen lassen (Note, Stärken, Schwächen)${(sv.own || []).length ? " · " + sv.own.length : ""}</summary>${ideaHtml(d)}</details>
+      <details class="aifold" data-keep="strat" ${ai.det?.strat ? "open" : ""}><summary>Strategie & Regeln für dieses Deck</summary><section class="aistrat">
         <label class="ailabel">Strategie ${taMic("aigoal", ai.goal ?? d.goal, 3, "Wie soll das Deck gewinnen? Was macht es besonders?")}</label>
         <label class="ailabel">Regeln für Vorschläge (abgelehnte Vorschläge landen hier) ${taMic("airules", ai.rules ?? d.aiRules, 3, "z. B. keine Tutoren · max. 5 € pro Karte · Thema vor Effizienz")}</label>
-        <div class="line"><button class="btn small" data-act="aisave">Speichern</button><span class="hint">Wird auch beim Start der Vorschläge gespeichert. Gilt dauerhaft für dieses Deck.</span></div>
-      </section>
-      ${ideaHtml(d)}
-      <label class="ailabel">Wunsch nur für diese Runde (optional) ${taMic("aifocus", ai.focus, 2, "z. B. mehr Removal, günstiger, stärker auf Saga-Synergien")}</label>
-      <label class="line" style="font-size:13px"><input type="checkbox" id="aicoll" ${ai.collFirst ? "checked" : ""}> Karten aus meiner Sammlung bevorzugen</label>
-      <div class="line"><button class="btn primary" data-act="aiquick" ${ai.busy ? "disabled" : ""}>Schnelle Vorschläge</button><button class="btn" data-act="aideep" ${ai.busy ? "disabled" : ""} title="Startet eine Claude-Code-Sitzung mit Internetrecherche">Tiefenrecherche (EDHREC, Kombos)</button></div>
-      <p class="hint">Schnell: Claude analysiert Liste, Kurve und Ziele und durchsucht deine freien Karten (1–2 Min.). Tiefenrecherche: eine Claude-Code-Sitzung liest EDHREC mit passendem Thema, Commander Spellbook und weitere Seiten und legt das Ergebnis hier ab (5–15 Min.). Sie braucht den Connector „Claude Code Remote“ – beim ersten Mal fragt claude.ai nach der Freigabe. ${ai.deepHelp === "copy" ? "" : `<button class="link" data-act="aicopydeep">Auftrag stattdessen kopieren</button>`}</p>
-      <p class="status" id="aistatus" aria-live="polite">${ai.busy ? `Claude ${esc(ai.prog || "denkt nach …")}` : ""}</p>
-      ${ai.err ? `<p class="status err">${esc(ai.err)}</p>` : ""}
-      ${ai.deepHelp === "manage" ? `<div class="line"><button class="btn small primary" data-act="aimanage">Berechtigungen dieser Seite öffnen</button></div>` : ""}
-      ${ai.deepHelp === "copy" ? `<div class="aibox"><b>So geht es trotzdem</b><span class="muted">Auftrag kopieren, auf claude.ai/code eine neue Sitzung mit dem Repo <b>mtg</b> starten und den Text einfügen. Das Ergebnis erscheint danach automatisch hier.</span><div class="line"><button class="btn small primary" data-act="aicopydeep">Auftrag kopieren</button><a class="btn small" href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code öffnen</a></div></div>` : ""}
-      ${ai.deepMsg ? `<p class="hint">${esc(ai.deepMsg)}</p>` : ""}
-      ${deep ? `<section class="aires"><h2>Tiefenrecherche <span class="muted">${esc(when(deep.at))}</span></h2>${aiResultHtml(deep, "deep")}</section>` : ds?.status === "läuft" ? `<p class="hint">Tiefenrecherche läuft seit ${esc(when(ds.at))}${ds.session ? ` · <a href="https://claude.ai/code/${esc(ds.session)}" target="_blank" rel="noopener">Sitzung ansehen</a>` : ""}</p>` : ""}
-      ${quick ? `<section class="aires"><h2>Schnelle Vorschläge <span class="muted">${esc(when(quick.at) || "gerade eben")}</span></h2>${aiResultHtml(quick, "quick")}</section>` : ""}
+        <div class="line"><button class="btn small" data-act="aisave">Speichern</button><span class="hint">Gilt dauerhaft für dieses Deck und für das Gespräch, die Vorschläge und die Tiefenrecherche.</span></div>
+      </section></details>
     </div></aside>`;
   const pb = el.querySelector(".aipb"); if (pb && keepScroll) pb.scrollTop = keepScroll;
+  if (ai.chatScroll) { ai.chatScroll = false; const b = $("#chatbox"); if (b) b.scrollTop = b.scrollHeight; }
 }
+
+/* ---------- Freies Gespräch mit der KI über das Deck ---------- */
+// Das Gespräch liegt in ai/<deck-id>.chat. Karten, die die KI im Gespräch empfiehlt oder einschätzt, legt sie über das
+// Werkzeug „vorschlag“ (oder, ohne Werkzeuge, über einen ```vorschlaege-Block) in die Vorschlagsliste (ai/<deck-id>.quick).
+const chatOf = () => ai.chatLocal || ai.saved?.chat || [];
+const stripBlock = t => String(t || "").replace(/```vorschlaege[\s\S]*?(```|$)/g, "").trim();
+const CHATCHIPS = ["Welche Removal würden noch gut ins Deck passen?", "Wo könnte das Deck mehr Kartenvorteil gebrauchen? Mach Vorschläge.", "Welche Karten sind die schwächsten im Deck?", "Passt die Manabasis zu Kurve und Farben?", "Was hältst du von "];
+function chatHtml() {
+  const th = chatOf(), live = ai.chatBusy;
+  const msgs = th.map(m => `<div class="msg ${m.role === "user" ? "u" : "a"}">${esc(m.content)}${m.added?.length ? `<div class="chatadd">→ unten in der Liste: ${m.added.map(esc).join(", ")}</div>` : ""}</div>`).join("");
+  return `<section class="aichat"><h3>Mit der KI sprechen</h3>
+    ${th.length || live ? `<div class="talk" id="chatbox">${msgs}${live ? `<div class="msg a live" id="chatlive">${esc(stripBlock(ai.chatLive) || "denkt nach …")}</div>` : ""}</div>`
+      : `<span class="hint">Frag alles zum Deck – z. B. welche Removal oder welcher Kartenvorteil noch passt, welche Karte am schwächsten ist oder was du von einer Karte hältst. Karten, die die KI dabei vorschlägt oder die du ins Gespräch bringst, landen unten in den Vorschlägen; dort tippst du „rein“ oder „raus“.</span>`}
+    ${ai.chatErr ? `<p class="status err">${esc(ai.chatErr)}</p>` : ""}
+    <div class="tchips">${CHATCHIPS.map(c => `<button type="button" class="tchip" data-chatq="${esc(c)}">${esc(c.trim())}${c.endsWith(" ") ? " …" : ""}</button>`).join("")}</div>
+    ${taMic("aichatin", ai.chatDraft || "", 2, "z. B. Prüfe, welche Removal noch gut ins Deck passen, und mach mir Vorschläge")}
+    <div class="line"><button type="button" class="btn small primary" data-act="aichatsend" ${live ? "disabled" : ""}>${live ? "Claude antwortet …" : "Senden"}</button>${th.length && !live ? `<button type="button" class="btn small" data-act="aichatclear">Neues Gespräch</button>` : ""}<span class="hint">Strg/Cmd + Enter sendet</span></div></section>`;
+}
+function chatContext(d, withTools) {
+  const q = ai.res || ai.saved?.quick || {}, listed = [...(q.includes || []).map(x => x.name), ...(q.cuts || []).map(x => "Cut: " + x.name)];
+  return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App und sprichst frei mit ihm über das Deck „${d.name}“. Antworte auf Deutsch (Kartennamen englisch), im Gesprächston, konkret und ehrlich – so lang wie nötig, meist kurz. Keine Tabellen, kein JSON im Fließtext.
+Wenn Simon nach Karten fragt (z. B. Removal, Kartenvorteil, Ramp, Schutz) oder du Karten empfiehlst, nenne konkrete Karten mit kurzer Begründung und lege JEDE davon in seine Vorschlagsliste (art "include"). Karten, die rausgehen könnten, ebenso (art "cut", nur Karten aus der Hauptliste, nie den Commander). Bringt Simon selbst eine Karte ins Gespräch, schätze sie ehrlich ein und lege sie mit quelle "Simons Idee" und deinem Urteil in die Liste. Geht es nur ums Besprechen (Strategie, Regeln, Kurve, Spielweise), lege nichts an.
+${withTools ? "Für die Liste nutzt du das Werkzeug „vorschlag“ (einmal pro Karte). Freie Karten aus Simons Sammlung findest du mit „freie_karten“, Kartentexte mit „karteninfo“ – bevorzuge freie Sammlungskarten und prüfe Kartentexte, statt sie zu erfinden." : `Für die Liste hängst du ganz am Ende deiner Antwort einen Block an (Simon sieht ihn nicht, die App liest ihn aus):
+\`\`\`vorschlaege
+[{"art":"include","name":"englischer Kartenname","grund":"1–2 Sätze","ersetzt":"optional","quelle":"KI","urteil":"nur bei Simons Ideen"}]
+\`\`\`
+Ohne konkrete Karten keinen Block. Bevorzuge Karten, die Simon frei in der Sammlung hat, und erfinde keine Kartentexte.`}
+Cuts nur vorschlagen, wenn der Ziel-Build die Zielgröße erreicht oder überschreitet; sonst füllen Includes freie Plätze. Karten, die schon in der Liste stehen, nicht erneut anlegen.
+${RULES}
+Steht schon in der Vorschlagsliste: ${listed.join(", ") || "nichts"}
+
+${deckBrief(d)}`;
+}
+function chatAddSuggestion(x, added) {
+  const name = String(x?.name || "").trim(); if (!name) return "Kartenname fehlt";
+  const cut = x.art === "cut", kind = cut ? "cuts" : "includes", now = new Date().toISOString();
+  const q = clone(ai.res || ai.saved?.quick || { at: now }); q.includes ||= []; q.cuts ||= [];
+  const o = oracle(name), item = { name: o?.n || name, grund: String(x.grund || ""), quelle: x.quelle === "Simons Idee" ? "Simons Idee" : "Gespräch", chat: true, at: now };
+  if (x.ersetzt) item.ersetzt = String(x.ersetzt); if (x.urteil) item.urteil = String(x.urteil); if (o) { item.typ = o.t; item.mana = o.mc; }
+  q[kind] = [item, ...q[kind].filter(y => front(y.name) !== front(item.name))];
+  const hk = "quick:" + (cut ? "cut" : "inc") + ":" + item.name, handled = { ...(ai.saved?.handled || {}) }; delete handled[hk]; ai.done.delete(hk);
+  ai.res = null; ai.saved = { ...(ai.saved || {}), quick: q, handled };
+  added.push((cut ? "Cut: " : "") + item.name);
+  return `${item.name} steht jetzt in Simons Vorschlagsliste.`;
+}
+async function aiChatSend() {
+  if (ai.chatBusy || !decks[ai.id]) return;
+  aiReadDrafts(); const id = ai.id, d = decks[id], text = (ai.chatDraft || "").trim(); if (!text) return;
+  if (sampleFn === undefined) sampleFn = await claude.use("sample").catch(() => null);
+  if (!sampleFn) { ai.chatErr = "Die KI ist in dieser Ansicht nicht verfügbar (nur angemeldet auf claude.ai)."; return renderAi(); }
+  const thread = [...chatOf(), { role: "user", content: text, at: new Date().toISOString() }];
+  ai.chatLocal = thread; ai.chatDraft = ""; const ta = $("#aichatin"); if (ta) ta.value = "";
+  ai.chatBusy = true; ai.chatLive = ""; ai.chatErr = ""; ai.chatScroll = true; renderAi();
+  const lim = await sampleFn.limits?.().catch(() => null), withTools = !!lim?.tools, added = [];
+  const tools = withTools ? [...aiTools(), { name: "vorschlag", description: "Legt eine Karte in Simons Vorschlagsliste direkt unter dem Gespräch; dort übernimmt er sie mit einem Tipp (rein/raus). Einmal pro Karte aufrufen.",
+    inputSchema: { type: "object", properties: { art: { type: "string", enum: ["include", "cut"] }, name: { type: "string", description: "exakter englischer Kartenname" }, grund: { type: "string", description: "1–2 Sätze auf Deutsch" }, ersetzt: { type: "string", description: "optional: Karte aus der Hauptliste, die dafür rausgehen könnte" }, quelle: { type: "string", enum: ["KI", "Simons Idee"] }, urteil: { type: "string", description: "nur bei Simons Ideen: aufnehmen, eher ja, offen, eher nein oder nicht aufnehmen" } }, required: ["art", "name", "grund"] },
+    execute: input => { const r = chatAddSuggestion(input || {}, added); renderAi(); return r; } }] : null;
+  let win = thread.slice(-20); while (win.length && win[0].role !== "user") win = win.slice(1);
+  const ctx = chatContext(d, withTools), msgs = win.map((m, i) => ({ role: m.role, content: i === 0 ? ctx + "\n\nSimon: " + m.content : m.content }));
+  try {
+    const res = await sampleFn(msgs, { modelTier: "complex", cache: false, ...(tools ? { tools } : {}),
+      onText: ({ text: t }) => { ai.chatLive = t; const el = $("#chatlive"); if (el) { el.textContent = stripBlock(t) || "denkt nach …"; el.classList.remove("live"); const b = $("#chatbox"); if (b) b.scrollTop = b.scrollHeight; } } });
+    const raw = String(res?.text || ai.chatLive || "");
+    const blk = raw.match(/```vorschlaege\s*([\s\S]*?)```/);
+    if (blk) { try { const arr = JSON.parse(blk[1]); (Array.isArray(arr) ? arr : [arr]).forEach(x => chatAddSuggestion(x, added)); } catch (e) { console.error(e); } }
+    const answer = stripBlock(raw) || "(keine Antwort)";
+    const done = [...thread, { role: "assistant", content: answer, at: new Date().toISOString(), ...(added.length ? { added } : {}) }].slice(-40);
+    ai.chatLocal = done; ai.chatBusy = false; ai.chatLive = ""; ai.chatScroll = true;
+    const chat = done.map(m => ({ ...m, content: String(m.content).slice(0, 6000) }));
+    ai.saved = { ...(ai.saved || {}), chat }; renderAi();
+    write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}), chat }));
+  } catch (e) {
+    ai.chatBusy = false; ai.chatLive = ""; thread.pop(); ai.chatLocal = thread; ai.chatDraft = text;
+    ai.chatErr = e?.code === "not_granted" ? "Du hast den KI-Zugriff für diese Seite abgelehnt." : e?.code === "rate_limited" ? "Gerade zu viele Anfragen – bitte in ein paar Minuten erneut senden." : "Die Antwort ist fehlgeschlagen" + (e?.message ? ": " + e.message : ".") + " Dein Text steht wieder im Eingabefeld.";
+    renderAi();
+    if (added.length) write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}) }));
+  }
+}
+async function aiChatClear() {
+  const id = ai.id; ai.chatLocal = []; ai.chatErr = ""; ai.saved = { ...(ai.saved || {}), chat: [] }; renderAi();
+  write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}), chat: [] }));
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-chatq]"); if (!b) return;
+  const t = $("#aichatin"), q = b.dataset.chatq; if (!t) return;
+  if (!q.endsWith(" ") && !t.value.trim()) { t.value = q; ai.chatDraft = q; return aiChatSend(); }
+  t.value = (t.value.trim() ? t.value.trim() + " " : "") + q; t.focus(); t.setSelectionRange(t.value.length, t.value.length);
+});
+// aufgeklappte Bereiche der Werkstatt merken (Strategie, Kartenidee)
+document.addEventListener("toggle", e => { const k = e.target?.dataset?.keep; if (k) ai.det = { ...(ai.det || {}), [k]: e.target.open }; }, true);
+const srcBadge = x => x.quelle === "Simons Idee" ? `<span class="flag foil">deine Idee</span> ${verdictHtml(x)}` : x.chat ? `<span class="flag foil">aus dem Gespräch</span>` : "";
 
 /* ---------- KI-Vorschlag als Karte ---------- */
 function aiCardInfo(x) { const o = oracle(x.name); return { typ: o?.t || x.typ || "", mana: o?.mc || x.mana || "", text: o?.o || x.text || "" }; }
@@ -2526,6 +2642,7 @@ document.addEventListener("keydown", e => {
   if (modalRef && (e.key === "ArrowLeft" || e.key === "ArrowRight") && !e.target.closest?.("input,select,textarea")) { e.preventDefault(); cardStep(e.key === "ArrowRight" ? 1 : -1); return; }
   if (e.target.id === "addtext" && e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("#addform").requestSubmit(); }
   if (e.target.id === "aitalk" && e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); aiTalkSend(); }
+  if (e.target.id === "aichatin" && e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); aiChatSend(); }
 });
 document.addEventListener("click", async e => {
   if (sdSuppress && e.target.closest("#shelf")) { sdSuppress = false; e.preventDefault(); return; }
