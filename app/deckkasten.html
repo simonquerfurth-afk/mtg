@@ -662,7 +662,9 @@ function saveChunk(ch, rows, okMsg) {
   coll[ch] = rows; rebuildOwn(); render();
   return write(() => db.doc("collection/" + ch).set({ rows }), okMsg);
 }
+const BINDER = "Simson";   // alle Originale liegen in einem Ordner; keine Ordnerwahl
 function addToCollection(cards, binder) {
+  binder = BINDER;
   const byCh = {};
   for (const c of cards) {
     const ch = chunkOf(c.n), rows = byCh[ch] ||= clone(coll[ch] || []);
@@ -1022,12 +1024,11 @@ function renderModal() {
   const edit = canWrite ? `<div class="blk"><span class="lbl">Bearbeiten</span>
       <label class="line">Edition <select id="dprint" style="flex:1 1 240px">${printOptions(r)}</select></label>
       <div class="line"><label>Anzahl <input type="number" min="0" id="dq" value="${r.q}"></label><label>Set <input type="text" id="ds" value="${esc(r.s || "")}" size="5"></label><label>Nr. <input type="text" id="dc" value="${esc(r.c || "")}" size="5"></label><label><input type="checkbox" id="df" ${r.f ? "checked" : ""}> Foil</label></div>
-      <div class="line"><label>Ordner <select id="dbinder">${binders.map(b => `<option ${b === (r.b || "Sammlung") ? "selected" : ""}>${esc(b)}</option>`).join("")}<option value="__new">Neuer Ordner …</option></select></label></div>
       <div class="line"><button class="btn small primary" data-act="savecoll">Übernehmen</button><button class="btn small danger" data-act="delcoll">Aus Sammlung entfernen</button></div></div>
     <div class="blk"><span class="lbl">In ein Deck legen</span>
       <div class="line"><select id="cdeck" data-secs="cdsec" aria-label="Deck">${deckOptions(null, wantDeckOf(r.n))}</select><select id="cdsec" aria-label="Sektion">${targetSecOptions(wantDeckOf(r.n) || Object.keys(decks).sort((a, b) => decks[a].name.localeCompare(decks[b].name, "de"))[0], r.n)}</select><label>Anzahl <input type="number" min="1" max="${r.q}" id="cdq" value="1"></label><button class="btn small primary" data-act="colltodeck">In Deck legen</button></div>
       <span class="hint">${freeOrig(r.n)}× frei. Fehlt die Karte im Deck oder ist sie dort ein Proxy, wird genau diese Anzahl Kopien zum Original – der Rest bleibt, wie er ist. Sonst kommt sie als Original in die gewählte Sektion.</span></div>` : "";
-  $("#modal").innerHTML = sheetHtml(r, "binder-" + slug(r.b || "Sammlung"), r.n, `${r.s || "ohne Set"}${r.c ? " " + r.c : ""}${r.f ? " · Foil" : ""}${r.e ? " · Etched" : ""} · ${r.q}× im Ordner ${r.b || "Sammlung"}`, "", edit, null, qtyCtl(r.q, 1));
+  $("#modal").innerHTML = sheetHtml(r, "binder-" + slug(r.b || "Sammlung"), r.n, `${r.s || "ohne Set"}${r.c ? " " + r.c : ""}${r.f ? " · Foil" : ""}${r.e ? " · Etched" : ""} · ${r.q}× in der Sammlung`, "", edit, null, qtyCtl(r.q, 1));
   decorateNav();
 }
 function renderWantSheet() {
@@ -1182,8 +1183,7 @@ function filterControls(withBinder, withScope, freeView) {
     <label>Funktion <select id="cftag"><option value="">alle</option>${Object.entries(TAGLABEL).map(([k, l]) => `<option value="${k}" ${cf.tag === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>
     <label>Typ <select id="cftype"><option value="">alle</option>${TYPES.map(t => `<option value="${t}" ${cf.type === t ? "selected" : ""}>${TYPELABEL[t]}</option>`).join("")}</select></label>
     <label>Farben <span class="colors">${["W", "U", "B", "R", "G", "C"].map(x => `<button type="button" data-col="${x}" aria-pressed="${cf.col.includes(x)}" title="${{ W: "Weiß", U: "Blau", B: "Schwarz", R: "Rot", G: "Grün", C: "Farblos" }[x]}">${x}</button>`).join("")}</span></label>
-    ${withBinder ? `<label>Ordner <select id="cfb"><option value="">alle</option>${binders.map(b => `<option ${cf.b === b ? "selected" : ""}>${esc(b)}</option>`).join("")}</select></label>
-      ${freeView ? "" : `<label style="text-transform:none;letter-spacing:0;font-size:13px;display:flex;gap:5px;align-items:center"><input type="checkbox" id="cffree" ${cf.free ? "checked" : ""}> nur freie Karten</label>`}
+    ${withBinder ? `${freeView ? "" : `<label style="text-transform:none;letter-spacing:0;font-size:13px;display:flex;gap:5px;align-items:center"><input type="checkbox" id="cffree" ${cf.free ? "checked" : ""}> nur freie Karten</label>`}
       <label>Sortierung <select id="cfsort"><option value="name" ${cf.sort === "name" ? "selected" : ""}>Name</option><option value="price" ${cf.sort === "price" ? "selected" : ""}>Preis</option><option value="add" ${cf.sort === "add" ? "selected" : ""}>zuletzt hinzugefügt</option></select></label>` : ""}
     ${withScope ? `<label>Bereich <select id="cfscope"><option value="all" ${cf.scope === "all" ? "selected" : ""}>Decks + Sammlung</option><option value="decks" ${cf.scope === "decks" ? "selected" : ""}>nur Decks</option><option value="coll" ${cf.scope === "coll" ? "selected" : ""}>nur Sammlung</option></select></label>` : ""}
     <button class="btn" type="submit">Filtern</button>
@@ -1191,7 +1191,7 @@ function filterControls(withBinder, withScope, freeView) {
 }
 function renderColl() {
   const freeView = view === "free";
-  let rows = collRows().filter(r => (!cf.b || (r.b || "Sammlung") === cf.b) && matchCard(r.n, cf));
+  let rows = collRows().filter(r => matchCard(r.n, cf));
   if (cf.free || freeView) rows = binderRows(rows);
   if (cf.sort === "price") rows.sort((a, b) => (priceOf(b) || 0) - (priceOf(a) || 0)); else if (cf.sort === "add") rows.sort((a, b) => (b.add || "").localeCompare(a.add || "")); else rows.sort((a, b) => a.n.localeCompare(b.n, "en"));
   const total = rows.reduce((a, r) => a + r.q, 0), value = rows.reduce((a, r) => a + (priceOf(r) || 0) * r.q, 0);
@@ -1200,13 +1200,13 @@ function renderColl() {
   let list = "";
   const pk = r => selMode && picked.has(r.ch + ":" + r.ri);
   if (mode === "img") list = `<div class="grid" style="margin-top:16px">${shown.map(r => `<div class="ctile">${tileHtml(r, "binder-" + slug(r.b || "Sammlung"), `data-coll="${r.ch}:${r.ri}" aria-label="${esc(r.q + " × " + r.n)}"`, pk(r) ? "picked" : "", (r.f ? `<span class="sb p" style="background:var(--accent);color:#fff;border:0">Foil</span>` : "") + (selMode ? `<span class="pk">${pk(r) ? "✓" : ""}</span>` : ""))}<div class="cap"><span>${esc(r.n)}</span><span>${eur(priceOf(r))}</span></div></div>`).join("")}</div>`;
-  else list = `<div class="tablewrap"><table class="res"><thead><tr><th class="num">Anz.</th><th>Karte</th><th>Edition</th><th>Ordner</th><th class="num">Ø 30 T.</th></tr></thead><tbody>${shown.map(r => `<tr class="${pk(r) ? "picked" : ""}" data-coll="${r.ch}:${r.ri}"><td class="num">${r.q}</td><td><button class="link" data-coll="${r.ch}:${r.ri}">${esc(r.n)}</button>${r.f ? ' <span class="flag foil">Foil</span>' : ""}${r.e ? ' <span class="flag foil">Etched</span>' : ""}</td><td class="mana">${esc(r.s || "")} ${esc(r.c || "")}</td><td>${esc(r.b || "")}</td><td class="num">${eur(priceOf(r))}</td></tr>`).join("")}</tbody></table></div>`;
+  else list = `<div class="tablewrap"><table class="res"><thead><tr><th class="num">Anz.</th><th>Karte</th><th>Edition</th><th class="num">Ø 30 T.</th></tr></thead><tbody>${shown.map(r => `<tr class="${pk(r) ? "picked" : ""}" data-coll="${r.ch}:${r.ri}"><td class="num">${r.q}</td><td><button class="link" data-coll="${r.ch}:${r.ri}">${esc(r.n)}</button>${r.f ? ' <span class="flag foil">Foil</span>' : ""}${r.e ? ' <span class="flag foil">Etched</span>' : ""}</td><td class="mana">${esc(r.s || "")} ${esc(r.c || "")}</td><td class="num">${eur(priceOf(r))}</td></tr>`).join("")}</tbody></table></div>`;
   $("#main").innerHTML = `<div class="card"><button class="btn back" data-act="home">← Alle Decks</button>
-    <div class="dhead"><div><h1 class="t">${freeView ? "Freie Karten" : "Sammlung"}</h1><p class="muted" style="margin:0;max-width:70ch">${freeView ? "Originale aus der Sammlung, die in keinem Deck, Build oder Cube verbaut sind (Cuts zählen als frei, Proxys belegen nichts)." : "Alle Karten, die du physisch besitzt (Originale), nach Ordnern."}</p></div>
+    <div class="dhead"><div><h1 class="t">${freeView ? "Freie Karten" : "Sammlung"}</h1><p class="muted" style="margin:0;max-width:70ch">${freeView ? "Originale aus der Sammlung, die in keinem Deck, Build oder Cube verbaut sind (Cuts zählen als frei, Proxys belegen nichts)." : "Alle Karten, die du physisch besitzt (Originale)."}</p></div>
     <div class="tools">${viewSeg()}${canWrite ? `<button class="btn" data-act="pickstart" aria-pressed="${selMode}" title="Mehrere Karten auswählen (oder lange auf eine Karte tippen)">Auswählen</button>` : ""}<button class="btn" data-act="copycoll">Exportieren</button></div></div>
-    <div class="tally"><div><b>${all.reduce((a, r) => a + r.q, 0)}</b><span>Karten gesamt</span></div><div><b>${new Set(all.map(r => front(r.n))).size}</b><span>verschiedene</span></div><div><b>${binders.length}</b><span>Ordner</span></div><div><b>${eur(Math.round(all.reduce((a, r) => a + (priceOf(r) || 0) * r.q, 0)))}</b><span>Wert (Ø 30 Tage)</span></div></div>
+    <div class="tally"><div><b>${all.reduce((a, r) => a + r.q, 0)}</b><span>Karten gesamt</span></div><div><b>${new Set(all.map(r => front(r.n))).size}</b><span>verschiedene</span></div><div><b>${eur(Math.round(all.reduce((a, r) => a + (priceOf(r) || 0) * r.q, 0)))}</b><span>Wert (Ø 30 Tage)</span></div></div>
     ${canWrite ? `<form class="addrow" id="colladd"><textarea id="colltext" placeholder="1 Sol Ring (LCC) 313   – Neuzugänge, auch mehrere Zeilen" aria-label="Karten zur Sammlung hinzufügen"></textarea>
-      <select id="collbinder" aria-label="Ordner">${binders.map(b => `<option ${b === (addBinder || binders[0]) ? "selected" : ""}>${esc(b)}</option>`).join("")}<option value="__new">Neuer Ordner …</option></select><button class="btn primary" type="submit">Zur Sammlung</button></form>` : ""}
+      <button class="btn primary" type="submit">Zur Sammlung</button></form>` : ""}
     ${filterControls(true, false, freeView)}
     ${mode === "img" ? `<div class="line" style="margin-top:10px">${sizeCtl()}</div>` : ""}
     <p class="hint" style="margin-top:10px">${rows.length} Einträge · ${total} Karten · ${eur(Math.round(value))} mit diesen Filtern</p>
@@ -1457,7 +1457,6 @@ function renderBulk() {
   } else {
     const binders = [...new Set(collRows().map(x => x.b || "Sammlung"))].sort();
     h += `<div class="line"><span class="lbl">Deck</span><select id="bkdeck" data-secs="bkdsec">${deckOptions(null, keep.bkdeck)}</select><select id="bkdsec" aria-label="Sektion">${targetSecOptions(keep.bkdeck || sortedDeckIds()[0], null)}</select><button class="btn small primary" data-act="bk-todeck">In Deck legen</button></div>
-      <div class="line"><span class="lbl">Ordner</span><select id="bkbinder">${binders.map(b => `<option>${esc(b)}</option>`).join("")}<option value="__new">Neuer Ordner …</option></select><button class="btn small" data-act="bk-binder">Verschieben</button></div>
       <div class="line"><button class="btn small danger" data-act="bk-del">Aus Sammlung entfernen</button>${bulkConfirm ? `<span class="muted">Wirklich ${picked.size} Einträge löschen?</span><button class="btn small danger" data-act="bk-del">Ja, löschen</button>` : ""}</div>
       <p class="hint" style="margin:0">In Deck legen: Commander-Decks bekommen je 1 Kopie, andere Decks die ganze Anzahl. Fehlende und Proxy-Kopien werden zuerst ersetzt.</p>`;
   }
@@ -1504,11 +1503,6 @@ async function bulkAction(b) {
     const t = clone(decks[tid]), one = fmtOf(t) === "commander";
     rows.forEach(({ r }) => addOriginal(t, r, one ? 1 : r.q, tsec));
     endPick(); return saveDeck(tid, t, `${rows.length} Karten aus Sammlung`, `${rows.length} Karten in ${t.name} gelegt`);
-  }
-  if (a === "bk-binder") {
-    let binder = $("#bkbinder").value; if (binder === "__new") { binder = $("#bkbinder").parentElement.querySelector(".secname")?.value.trim(); if (!binder) return toast("Bitte einen Ordnernamen eingeben."); }
-    const byCh = {}; rows.forEach(({ ch, ri }) => { (byCh[ch] ||= clone(coll[ch]))[ri].b = binder; });
-    endPick(); await Promise.all(Object.entries(byCh).map(([ch, rs]) => saveChunk(ch, rs))); return toast(`${rows.length} Einträge nach „${binder}“ verschoben`);
   }
   if (a === "bk-del") {
     if (!bulkConfirm) { bulkConfirm = true; return renderBulk(); }
@@ -2295,7 +2289,7 @@ function renderImport() {
   const live = rows.filter(impLive), withEd = live.filter(r => r.s && !r.ok).length;
   const shown = rows.map((r, i) => [r, i]).filter(([r]) => (IMPF[impFlt] || IMPF.all)[1](r));
   let h = `<div class="card"><button class="btn back" data-act="home">← Alle Decks</button>
-    <div class="dhead"><div><h1 class="t">Import prüfen</h1><p class="muted" style="margin:0;max-width:72ch">Neue Karten vor dem Übernehmen prüfen: stimmt der Name, welche Edition, welche Sprache, Foil? Geprüfte Karten kommen mit einem Klick in die Sammlung, in den gewählten Ordner.</p></div></div>`;
+    <div class="dhead"><div><h1 class="t">Import prüfen</h1><p class="muted" style="margin:0;max-width:72ch">Neue Karten vor dem Übernehmen prüfen: stimmt der Name, welche Edition, welche Sprache, Foil? Geprüfte Karten kommen mit einem Klick in die Sammlung.</p></div></div>`;
   if (ids.length) h += `<div class="imbatches" role="group" aria-label="Import-Stapel">${ids.map(id => { const x = imps[id], n = (x.rows || []).filter(r => impLive(r) && !r.ok).length; return `<button class="tchip" data-imp="pick" data-id="${esc(id)}" aria-pressed="${id === impSel}">${esc(x.name || id)}<span class="n">${n ? n + " offen" : "fertig"}</span></button>`; }).join("")}</div>`;
   if (canWrite) h += `<details style="margin-top:12px" ${ids.length ? "" : "open"}><summary class="link" style="text-decoration:none">+ Neuen Import anlegen (Liste einfügen)</summary>
     <form class="form" id="impnew" style="max-width:760px"><label>Karten, eine pro Zeile (englische Namen – deutsche Karten bitte mit englischem Namen; Set und Nummer optional) <textarea id="imptext" rows="6" style="font:13px var(--f-mono)" placeholder="1 Dispel&#10;2 Putrefy (GPT) 136&#10;Fling"></textarea></label>
@@ -2308,7 +2302,7 @@ function renderImport() {
       ${canWrite && withEd ? `<button class="btn small" data-imp="okall" title="Alle Karten, bei denen eine Edition gewählt ist, als geprüft markieren">${withEd} mit Edition als geprüft markieren</button>` : ""}</div>
     <p class="hint" style="margin-top:8px">Bild antippen: groß ansehen. Eine Edition wählen markiert die Karte als geprüft (Häkchen lässt sich wieder entfernen). Alle Karten werden auf Englisch geführt, auch wenn das Original deutsch ist.</p>
     <div class="imlist">${shown.length ? shown.map(([r, i]) => impRowHtml(r, i)).join("") : `<p class="empty">Keine Karten in dieser Auswahl.</p>`}</div>`;
-  if (canWrite) h += `<div class="imbar"><label class="line">Ordner <select id="impbinder">${binders.map(x => `<option ${x === bsel ? "selected" : ""}>${esc(x)}</option>`).join("")}<option value="__new">Neuer Ordner …</option></select></label>
+  if (canWrite) h += `<div class="imbar">
       <button class="btn primary" data-imp="commit" ${ready.length ? "" : "disabled"}>${readyQ} geprüfte Karte${readyQ === 1 ? "" : "n"} in die Sammlung</button>
       <span class="hint" style="margin:0">${open ? `${open} noch offen – die bleiben hier, bis du sie prüfst.` : "Alles geprüft."}</span>
 </div>
@@ -2353,17 +2347,16 @@ document.addEventListener("click", async e => {
     return write(() => db.doc("imports/" + id).delete(), `Import „${name}“ gelöscht`);
   }
   if (a === "commit") {
-    let binder = $("#impbinder").value;
-    if (binder === "__new") { binder = $("#impbinder").parentElement.querySelector(".secname")?.value.trim(); if (!binder) return toast("Bitte einen Ordnernamen eingeben."); }
+    const binder = BINDER;
     const id = impSel, x = clone(imps[id]), ready = x.rows.filter(r => impLive(r) && r.ok);
     if (!ready.length) return toast("Noch keine Karte als geprüft markiert.");
     const cards = ready.map(r => ({ n: r.n, q: r.q, ...(r.s ? { s: r.s } : {}), ...(r.c ? { c: r.c } : {}), ...(r.f ? { f: true } : {}), lang: "en" }));
     const now = new Date().toISOString();
     ready.forEach(r => { r.done = now; r.ok = true; });
-    x.binder = binder; addBinder = binder; imps[id] = x;
+    imps[id] = x;
     await addToCollection(cards, binder);
     impSave(id); render();
-    return toast(`${sum(cards)} Karte(n) in „${binder}“ übernommen`);
+    return toast(`${sum(cards)} Karte(n) in die Sammlung übernommen`);
   }
 });
 document.addEventListener("submit", async e => {
@@ -2433,15 +2426,15 @@ function umbauSteps() {
 const UBTYPE = { in: ["Rein", "inc"], orig: ["Original einsetzen", "o"], swap: ["Proxy tauschen", "p"], out: ["Raus", "cut"] };
 function ubWhere(s) {   // wo man physisch hingreift
   if (s.type === "out") return "Deck " + (decks[s.from]?.name || "");
-  return s.src === "cut" ? "Deck " + (decks[s.from]?.name || "") : s.src === "binder" ? "Ordner " + s.binder : s.src === "proxy" ? "Proxys (schon gedruckt)" : s.src === "basic" ? "Standardländer" : "Drucken oder kaufen";
+  return s.src === "cut" ? "Deck " + (decks[s.from]?.name || "") : s.src === "binder" ? "Sammlung" : s.src === "proxy" ? "Proxys (schon gedruckt)" : s.src === "basic" ? "Standardländer" : "Drucken oder kaufen";
 }
 function ubText(s) {
   const dn = id => `<b>${esc(decks[id]?.name || "")}</b>`, n = `<b>${esc(s.name)}</b>`;
-  const from = s.src === "cut" ? `aus ${dn(s.from)} nehmen (dort Cut)` : s.src === "binder" ? `aus Ordner „${esc(s.binder)}“ holen` : s.src === "proxy" ? "Proxy (schon gedruckt)" : s.src === "basic" ? "Standardland" : `<span style="color:var(--miss-text)">noch kein Original frei – drucken oder kaufen</span>`;
+  const from = s.src === "cut" ? `aus ${dn(s.from)} nehmen (dort Cut)` : s.src === "binder" ? "aus der Sammlung holen" : s.src === "proxy" ? "Proxy (schon gedruckt)" : s.src === "basic" ? "Standardland" : `<span style="color:var(--miss-text)">noch kein Original frei – drucken oder kaufen</span>`;
   if (s.type === "in") return `${n} → in ${dn(s.to)} stecken<br><span class="muted">${from}</span>`;
   if (s.type === "orig") return `${n} → in ${dn(s.to)} einsetzen (fehlt dort)<br><span class="muted">${from}</span>`;
   if (s.type === "swap") return `${n} in ${dn(s.to)}: Proxy durch Original ersetzen<br><span class="muted">${from}, Proxy aussortieren</span>`;
-  return `${n} aus ${dn(s.from)} nehmen<br><span class="muted">${s.dest === "binder" ? `→ zurück in Ordner „${esc(s.binder)}“` : s.dest === "proxy" ? "Proxy aussortieren" : s.dest === "basic" ? "Standardland zurücklegen" : "Karte fehlt ohnehin – nur von der Liste streichen"}</span>`;
+  return `${n} aus ${dn(s.from)} nehmen<br><span class="muted">${s.dest === "binder" ? "→ zurück in die Sammlung" : s.dest === "proxy" ? "Proxy aussortieren" : s.dest === "basic" ? "Standardland zurücklegen" : "Karte fehlt ohnehin – nur von der Liste streichen"}</span>`;
 }
 const ubDoable = s => s.src !== "none";   // ohne freies Original ist es ein Einkauf, kein Handgriff
 function umbauVisible(all) { const sel_ = ub.decks.filter(i => decks[i]); return all.filter(s => (ub.none || ubDoable(s)) && (!sel_.length || sel_.includes(s.to) || sel_.includes(s.from))); }
@@ -2462,7 +2455,7 @@ function renderUmbau() {
     <div class="tally"><div><b>${shown.length}</b><span>Schritte${ub.decks.length ? " (gefiltert)" : ""}</span></div><div class="ok"><b id="ubchk">${nChk}</b><span>abgehakt</span></div><div><b>${shown.filter(s => s.src === "cut").length}</b><span>Umzüge zwischen Decks</span></div></div>
     <label class="line" style="margin-top:6px;font-size:13px"><input type="checkbox" id="ubnone" ${ub.none ? "checked" : ""}> Auch Includes ohne freies Original zeigen (${noneN} – Kauf oder Proxy, siehe Wantliste)</label>
     ${ids.length ? `<div class="imfilter"><span class="lbl" style="font:600 11px var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)">Decks</span><div class="tchips"><button class="tchip" data-ubdeck="" aria-pressed="${!ub.decks.length}">alle<span class="n">${listed.length}</span></button>${ids.map(i => `<button class="tchip" data-ubdeck="${esc(i)}" aria-pressed="${ub.decks.includes(i)}">${esc(decks[i].name)}<span class="n">${per.get(i)}</span></button>`).join("")}</div></div>` : ""}
-    <p class="hint" style="margin-top:8px">„Nach Fundort“ sortiert nach dem Ort, an den du greifst (Ordner, Deck, Druckliste) – praktisch, um jeden Ordner nur einmal aufzuschlagen. Umzüge erscheinen bei beiden Decks.</p>`;
+    <p class="hint" style="margin-top:8px">„Nach Fundort“ sortiert nach dem Ort, an den du greifst (Sammlung, Deck, Druckliste). Umzüge erscheinen bei beiden Decks.</p>`;
   h += !shown.length ? `<p class="empty">${all.length ? "Keine Schritte für diese Decks." : "Nichts umzubauen – keine offenen Includes, Cuts oder einsetzbaren Originale."}</p>`
     : order.map(g => `<section class="isec"><h2><span>${esc(g)}</span><span>${groups.get(g).length}</span></h2><div class="ublist">${groups.get(g).sort((a, b) => a.name.localeCompare(b.name, "en")).map(row).join("")}</div></section>`).join("");
   if (canWrite && shown.length) h += `<div class="imbar"><button class="btn primary" id="ubapply" data-act="ubapply" ${nChk ? "" : "disabled"}>${ubApplyLabel(nChk)}</button><button class="btn small" id="ubclear" data-act="ubclear" ${nChk ? "" : "hidden"}>Häkchen entfernen</button><span class="hint" style="margin:0">Übernehmen: Includes wandern ins Hauptdeck, Cuts verschwinden, ersetzte Karten werden Original. Jeder Schritt steht im Verlauf des Decks.</span></div>`;
@@ -2539,7 +2532,7 @@ function renderKonflikte() {
     <div class="dhead"><div><h1 class="t">Konflikte</h1><p class="muted" style="margin:0;max-width:72ch">Karten, die in mehr Decks (inkl. Includes und Cube) als Original eingeplant sind, als du Originale besitzt. Entscheide je Karte, wo ein Proxy hinkommt – oder kaufe ein weiteres Original. Cuts zählen nicht mit.</p></div></div>
     <div class="tally"><div class="${rows.length ? "off" : "ok"}"><b>${rows.length}</b><span>Karten mit Konflikt</span></div><div><b>${rows.reduce((a, r) => a + r.q - r.own, 0)}</b><span>Originale zu viel eingeplant</span></div></div>`;
   if (canWrite && allRows.length) { const binders = [...new Set(collRows().map(x => x.b || "Sammlung"))].sort();
-    h += `<div class="imfilter"><label class="line" style="font-size:13px">Besitzt du doch mehr Originale? „In die Sammlung“ trägt sie nach – Ordner <select id="konbinder"><option value="__same">wie die vorhandenen Kopien</option>${binders.map(b => `<option ${b === konBinder ? "selected" : ""}>${esc(b)}</option>`).join("")}</select></label></div>`; }
+    h += `<p class="hint" style="margin-top:8px">Besitzt du doch mehr Originale? „In die Sammlung“ trägt sie nach.</p>`; }
   const konAdd = r => { if (!canWrite) return ""; const gap = r.q - r.own, ref = r.uses.map(u => decks[u.id]?.sections[u.si]?.cards[u.ci]).find(c => c?.s) || { n: r.name }, at = `data-name="${esc(r.name)}" data-s="${esc(ref.s || "")}" data-c="${esc(ref.c || "")}" data-f="${ref.f ? 1 : ""}"`;
     return `<button class="btn small primary" data-kadd="${gap}" ${at} title="Du besitzt ${gap} Original${gap > 1 ? "e" : ""} mehr: in die Sammlung eintragen${ref.s ? " (" + esc(ref.s + " " + (ref.c || "")) + ")" : ""}">+${gap} in die Sammlung</button>${gap > 1 ? `<button class="btn small" data-kadd="1" ${at}>+1 in die Sammlung</button>` : ""}`; };
   const konRow = (r, zero) => { const style = spriteStyle({ n: r.name, q: 1 }, r.uses[0]?.id);
@@ -2553,23 +2546,16 @@ function renderKonflikte() {
 }
 function deckConflicts(id) { return conflictRows().filter(r => r.own > 0 && r.uses.some(u => u.id === id)); }
 /* ---------- Karten direkt in die Sammlung nachtragen (Konflikte, Kartenblatt) ---------- */
-// Edition und Foil kommen vom Deckeintrag; Ordner: gewählter Ordner oder der Ordner, in dem schon Kopien liegen.
-let konBinder = lsGet("dk-konbinder", "__same");
-function binderFor(name, pref) {
-  if (pref && pref !== "__same") return pref;
-  const own = collRows().find(r => front(r.n) === front(name));
-  return own?.b || addBinder || [...new Set(collRows().map(x => x.b || "Sammlung"))].sort()[0] || "Sammlung";
-}
+// Edition und Foil kommen vom Deckeintrag; alle Originale liegen im Ordner BINDER.
 document.addEventListener("click", async e => {
   const b = e.target.closest("[data-kadd]"); if (!b || !canWrite) return;
   e.preventDefault();
-  const name = b.dataset.name, q = Math.max(1, parseInt(b.dataset.kadd) || 1), binder = binderFor(name, view === "konflikte" ? konBinder : "__same");
+  const name = b.dataset.name, q = Math.max(1, parseInt(b.dataset.kadd) || 1), binder = BINDER;
   const card = { n: name, q, ...(b.dataset.s ? { s: b.dataset.s } : {}), ...(b.dataset.c ? { c: b.dataset.c } : {}), ...(b.dataset.f ? { f: true } : {}) };
   b.disabled = true;
   await addToCollection([card], binder);
-  toast(`${q}× ${name} in „${binder}“ eingetragen – jetzt ${owned(name)}× in der Sammlung`);
+  toast(`${q}× ${name} eingetragen – jetzt ${owned(name)}× in der Sammlung`);
 });
-document.addEventListener("change", e => { if (e.target.id === "konbinder") { konBinder = e.target.value; lsSet("dk-konbinder", konBinder); } });
 document.addEventListener("click", async e => {
   const b = e.target.closest("[data-kon]"); if (!b || !canWrite) return;
   const [id, si, ci] = b.dataset.at.split(":"), d = decks[id], mode = b.dataset.kon; if (!d) return;
@@ -2653,7 +2639,7 @@ window.addEventListener("hashchange", () => { fromHash(); if (ai.open && (ai.id 
 function readFilters() {
   if (!$("#cfform")) return;
   cf.q = $("#cfq").value.trim(); cf.txt = $("#cftxt").checked; cf.tag = $("#cftag").value; cf.type = $("#cftype").value;
-  if ($("#cfb")) { cf.b = $("#cfb").value; if ($("#cffree")) cf.free = $("#cffree").checked; cf.sort = $("#cfsort").value; }
+  if ($("#cfsort")) { if ($("#cffree")) cf.free = $("#cffree").checked; cf.sort = $("#cfsort").value; }
   if ($("#cfscope")) cf.scope = $("#cfscope").value;
   lsSet("dk-cf", { ...cf, q: "" });
 }
@@ -2759,7 +2745,7 @@ document.addEventListener("click", async e => {
       closeModal(); return saveDeck(tid, t, `${r.n} aus Sammlung`, `${r.n} → ${t.name}: ${res}`);
     }
     if (a === "savecoll") {
-      let binder = $("#dbinder").value; if (binder === "__new") { binder = $("#dbinder").parentElement.querySelector(".secname")?.value.trim(); if (!binder) { toast("Bitte einen Ordnernamen eingeben."); return; } }
+      const binder = BINDER;
       r.q = Math.max(0, parseInt($("#dq").value) || 0); const s = $("#ds").value.trim().toUpperCase(), cn = $("#dc").value.trim();
       if (s) r.s = s; else delete r.s; if (cn) r.c = cn; else delete r.c; if ($("#df").checked) r.f = true; else delete r.f; delete r.sid;
       r.b = binder; delete r.lang;   // alle Karten auf Englisch
@@ -2834,7 +2820,7 @@ document.addEventListener("change", e => {
   if (t.id === "dprint" && t.value) { const [s, n] = t.value.split("|"); $("#ds").value = s.toUpperCase(); $("#dc").value = n; }
   if (t.id === "fst") { flt.st = t.value; lsSet("dk-flt", flt); render(); }
   if (t.classList.contains("fcat")) { flt.off = [...document.querySelectorAll(".fcat:not(:checked)")].map(x => x.value); lsSet("dk-flt", flt); render(); }
-  if (["cftxt", "cftag", "cftype", "cfb", "cffree", "cfsort", "cfscope"].includes(t.id)) { readFilters(); cLimit = 240; render(); }
+  if (["cftxt", "cftag", "cftype", "cffree", "cfsort", "cfscope"].includes(t.id)) { readFilters(); cLimit = 240; render(); }
 });
 document.addEventListener("input", e => {
   if (e.target.id === "tilesz") { tileSize = +e.target.value; applyTile(); lsSet("dk-tile", tileSize); }
@@ -2858,11 +2844,11 @@ document.addEventListener("submit", async e => {
   }
   if (f.id === "colladd") {
     const raw = $("#colltext").value.trim(); if (!raw) return;
-    let binder = $("#collbinder").value; if (binder === "__new") { binder = $("#collbinder").parentElement.querySelector(".secname")?.value.trim(); if (!binder) { toast("Bitte einen Ordnernamen eingeben."); return; } }
+    const binder = BINDER;
     const cards = [], bad = [];
     for (const l of raw.split(/\r?\n/).map(x => x.trim()).filter(Boolean)) { const c = parseLine(/^\d/.test(l) ? l : "1 " + l); c ? cards.push(c) : bad.push(l); }
     if (bad.length) { toast(`Unlesbar: „${bad[0]}“`); return; }
-    addBinder = binder; await addToCollection(cards, binder); toast(`${sum(cards)} Karte(n) in „${binder}“ aufgenommen`); return;
+    await addToCollection(cards, binder); toast(`${sum(cards)} Karte(n) in die Sammlung aufgenommen`); return;
   }
   if (f.id === "metaform") {
     const d = decks[sel], name = $("#mname").value.trim(); if (!name) return;
