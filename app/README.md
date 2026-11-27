@@ -2,11 +2,15 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 27.11.2026, Version 40 „Ein Ordner: Simson“, Artifact-Version 1795812838-3b8f).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 27.11.2026, Version 41 „Umbauliste: Karte antippen öffnet Blatt“, Artifact-Version 1795823431-a08b).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Umbauliste: Karte groß ansehen (Version 41)
+
+In der Umbauliste hakt nur noch die Checkbox ab. Ein Tipp auf den Rest der Zeile (Bild, Text) öffnet das Kartenblatt der Karte im betroffenen Deck (Include, Cut bzw. fehlende/Proxy-Kopie): Kartentext, Preise, Status, „In der Sammlung: N×, davon M× frei“ und alle Decks mit Status. Die Angabe „davon frei“ steht seitdem in jedem Kartenblatt.
 
 ## Ein Ordner für alle Originale (Version 40)
 

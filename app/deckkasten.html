@@ -350,6 +350,7 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .ubrow.kon { grid-template-columns: 44px minmax(0,1fr); cursor: default }
 .ubrow.on { background: var(--plus-soft); border-color: var(--plus) } .ubrow.on .ubtxt { opacity: .7 }
 .ubrow input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--plus) }
+.ubrow .ubchk { display: flex; padding: 4px; margin: -4px; cursor: pointer } .ubrow:not(.kon):hover { border-color: var(--accent) }
 .ubimg { width: 44px; aspect-ratio: 244/340; border-radius: 3px; background-color: var(--line); background-repeat: no-repeat; box-shadow: 0 1px 2px rgba(0,0,0,.2) }
 .ubimg.noimg { background: var(--bg); border: 1px dashed var(--line); box-shadow: none }
 .ubtxt { font-size: 13.5px; line-height: 1.45; min-width: 0 } .ubtxt .flag { margin: 0 4px 0 0 }
@@ -983,7 +984,7 @@ function sheetHtml(c, ctx, title, sub, statusBlock, editBlock, webImg, qty) {
         <div class="line">${prod ? `<a class="btn small" href="${prod}" target="_blank" rel="noopener">Diese Edition auf Cardmarket</a>` : ""}<a class="btn small" href="${cmSearch(c.n)}" target="_blank" rel="noopener">Alle Editionen</a><a class="btn small" href="${gatherer(c)}" target="_blank" rel="noopener">Gatherer</a></div>
       </div>
       <div class="blk"><span class="lbl">Sammlung & Decks</span>
-        <div class="muted line">In der Sammlung: ${isBasic(c.n) ? "Standardland" : own ? own + "×" : "nicht vorhanden"}${canWrite && !isBasic(c.n) && modalRef?.kind !== "coll" ? ` <button class="btn small" data-kadd="1" data-name="${esc(c.n)}" data-s="${esc(c.s || "")}" data-c="${esc(c.c || "")}" data-f="${c.f ? 1 : ""}" title="Du besitzt ein Original mehr: eine Kopie${c.s ? " (" + esc(c.s + " " + (c.c || "")) + ")" : ""} in die Sammlung eintragen">+1 in die Sammlung</button>` : ""}</div>
+        <div class="muted line">In der Sammlung: ${isBasic(c.n) ? "Standardland" : own ? own + "×, davon " + freeOrig(c.n) + "× frei" : "nicht vorhanden"}${canWrite && !isBasic(c.n) && modalRef?.kind !== "coll" ? ` <button class="btn small" data-kadd="1" data-name="${esc(c.n)}" data-s="${esc(c.s || "")}" data-c="${esc(c.c || "")}" data-f="${c.f ? 1 : ""}" title="Du besitzt ein Original mehr: eine Kopie${c.s ? " (" + esc(c.s + " " + (c.c || "")) + ")" : ""} in die Sammlung eintragen">+1 in die Sammlung</button>` : ""}</div>
         <div class="muted">${isBasic(c.n) ? "" : uses.length ? "In Decks: " + uses.map(u => `<button class="link" data-open="${esc(u.id)}:${u.si}:${u.ci}">${esc(u.deck)}</button> (${esc(SECLABEL[u.sec] || u.sec)}, ${STLABEL[u.st]}${u.q > 1 ? ", " + u.q + "×" : ""})`).join(", ") : "In keinem Deck."}</div>
       </div>
       ${editBlock || ""}
@@ -2448,7 +2449,7 @@ function renderUmbau() {
   const order = [...groups.keys()].sort((a, b) => (a === "Drucken oder kaufen") - (b === "Drucken oder kaufen") || a.localeCompare(b, "de"));
   const nChk = shown.filter(s => umbau.checked[s.key]).length;
   const row = s => { const t = UBTYPE[s.type], on = !!umbau.checked[s.key], style = spriteStyle({ n: s.name, q: 1 }, s.to || s.from);
-    return `<label class="ubrow ${on ? "on" : ""}"><input type="checkbox" data-ub="${esc(s.key)}" ${on ? "checked" : ""} ${canWrite ? "" : "disabled"}><span class="ubimg ${style ? "" : "noimg"}" ${style ? `style="${style}"` : ""}></span><span class="ubtxt"><span class="flag ${t[1]}">${s.type === "in" && s.src === "cut" ? "Umzug" : t[0]}</span> ${ubText(s)}${s.type === "in" && s.src === "none" ? `<br><span class="hint">Abhaken = als Proxy eingesetzt</span>` : ""}</span></label>`; };
+    return `<div class="ubrow ${on ? "on" : ""}" data-ubopen="${esc(s.key)}" title="Antippen: Karte groß ansehen"><label class="ubchk" title="Abhaken"><input type="checkbox" data-ub="${esc(s.key)}" ${on ? "checked" : ""} ${canWrite ? "" : "disabled"}></label><span class="ubimg ${style ? "" : "noimg"}" ${style ? `style="${style}"` : ""}></span><span class="ubtxt"><span class="flag ${t[1]}">${s.type === "in" && s.src === "cut" ? "Umzug" : t[0]}</span> ${ubText(s)}${s.type === "in" && s.src === "none" ? `<br><span class="hint">Abhaken = als Proxy eingesetzt</span>` : ""}</span></div>`; };
   let h = `<div class="card"><button class="btn back" data-act="home">← Alle Decks</button>
     <div class="dhead"><div><h1 class="t">Umbauliste</h1><p class="muted" style="margin:0;max-width:72ch">Alle Handgriffe, die deine geplanten Includes und Cuts über alle Decks hinweg brauchen: was rein, was raus, was von einem Deck ins andere wandert und wo fehlende Karten oder Proxys durch freie Originale ersetzt werden können. Beim Umbauen abhaken, am Ende übernehmen.</p></div>
     <div class="tools"><div class="seg" role="group" aria-label="Sortieren"><button data-ubsort="deck" aria-pressed="${ub.sort !== "where"}">nach Deck</button><button data-ubsort="where" aria-pressed="${ub.sort === "where"}">nach Fundort</button></div></div></div>
@@ -2466,6 +2467,14 @@ const ubApplyLabel = n => `${n} abgehakte${n === 1 ? "n Schritt" : " Schritte"} 
 function ubUpdateBar() {   // nur Zähler und Knopf auffrischen, die Liste bleibt stehen (Scrollposition, Fokus)
   const n = document.querySelectorAll("#main [data-ub]:checked").length, a = $("#ubapply"), c = $("#ubclear"), z = $("#ubchk");
   if (a) { a.disabled = !n; a.textContent = ubApplyLabel(n); } if (c) c.hidden = !n; if (z) z.textContent = n;
+}
+// Karte eines Schritts groß öffnen: das Kartenblatt des betroffenen Decks (Status, Sammlung, alle Decks).
+function ubOpen(key) {
+  const s = umbauSteps().find(x => x.key === key); if (!s) return;
+  const id = s.type === "out" ? s.from : s.to, d = decks[id]; if (!d) return;
+  let at = s.type === "out" ? findEntry(d, "MAYBEBOARD", s.name) : s.type === "in" ? findEntry(d, "SIDEBOARD", s.name) : findMain(d, s.name, s.type === "orig" ? "m" : "p");
+  if (!at) d.sections.some((sec, si) => { const ci = sec.cards.findIndex(c => front(c.n) === front(s.name)); if (ci >= 0) { at = [si, ci]; return true; } return false; });
+  if (at) openDeckCard(id, at[0], at[1]);
 }
 function ubSaveChecks() { const checked = umbau.checked; return write(() => db.doc("meta/umbau").set({ checked })); }
 function findEntry(n, secName, name, pred) {
@@ -2511,6 +2520,8 @@ document.addEventListener("change", e => {
   umbau.checked = checked; t.closest(".ubrow")?.classList.toggle("on", t.checked); ubSaveChecks(); ubUpdateBar();
 });
 document.addEventListener("click", e => {
+  const o = e.target.closest("[data-ubopen]");
+  if (o && view === "umbau" && !e.target.closest(".ubchk,input,a,button")) return ubOpen(o.dataset.ubopen);
   const b = e.target.closest("[data-ubsort],[data-ubdeck]"); if (!b || view !== "umbau") return;
   if (b.dataset.ubsort) ub.sort = b.dataset.ubsort;
   if (b.dataset.ubdeck != null) { const i = b.dataset.ubdeck; ub.decks = !i ? [] : ub.decks.includes(i) ? ub.decks.filter(x => x !== i) : [...ub.decks, i]; }
