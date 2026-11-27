@@ -224,7 +224,8 @@ def prepare(a):
             body = {"gen": gen, "part": i, "parts": len(parts), field: part, "at": now, "priceDate": pg_date}
             if coll_name == "prints" and i == 0: body["sets"] = setmap
             docs.append((coll_name, f"g{gen}-{i}", body))
-    images_doc = {"gen": gen, "at": now, "cols": COLS, "w": W, "h": H, "sheets": sheets + new_sheets, "pos": pos, "parts": 1, "part": 0}
+    images_doc = {"gen": gen, "at": now, "cols": COLS, "w": W, "h": H, "sheets": sheets + new_sheets, "pos": pos, "parts": 1, "part": 0,
+                  "unknown": missing}  # Karten, die Scryfall nicht kennt: die Vorprüfung (check) ignoriert sie
     old = {}
     for c_ in ["cardinfo", "oracle", "prints", "images"]:
         d = os.path.join(a.dump, c_)
@@ -236,6 +237,22 @@ def prepare(a):
     json.dump(plan, open(os.path.join(a.out, "plan.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(plan, ensure_ascii=False, indent=1))
     if not new_sheets: finalize(a)
+
+def check(a):
+    """Schnelle Vorprüfung ohne Downloads: Gibt es Karten (Decks, Sammlung, KI-Vorschläge, Imports) ohne Kartendaten/Bild?
+    Nur dann ist ein voller Abgleich nötig (außer an Preis-Tagen)."""
+    decks, coll = load_dir(os.path.join(a.dump, "decks")), load_dir(os.path.join(a.dump, "collection"))
+    ai_docs, imp_docs = load_dir(os.path.join(a.dump, "ai")), load_dir(os.path.join(a.dump, "imports"))
+    info = {}
+    for d in load_dir(os.path.join(a.dump, "cardinfo")).values(): info.update(d.get("cards", {}))
+    imgs = load_dir(os.path.join(a.dump, "images"))
+    cur = max(imgs.values(), key=lambda x: x.get("gen", ""), default={}) if imgs else {}
+    unknown = set(cur.get("unknown", []))
+    names = {front(k.split("|")[0]) for k in info}
+    new = sorted({n for n, s, c, grp, sid in card_rows(decks, coll, ai_docs, imp_docs)
+                  if key(n, s, c) not in info and front(n) not in names and key(n, s, c) not in unknown})
+    if not info: new = ["(keine Kartendaten im Dump)"]
+    print(json.dumps({"neue_karten": new[:50], "anzahl": len(new), "voller_abgleich_noetig": bool(new)}, ensure_ascii=False, indent=1))
 
 def finalize(a):
     st = json.load(open(os.path.join(a.out, "state.json")))
@@ -360,11 +377,13 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     p1 = sp.add_parser("prepare"); p1.add_argument("--dump", required=True); p1.add_argument("--out", required=True); p1.add_argument("--images-seed")
     p2 = sp.add_parser("finalize"); p2.add_argument("--out", required=True)
+    pc = sp.add_parser("check"); pc.add_argument("--dump", required=True)
     p3 = sp.add_parser("backup"); p3.add_argument("--dump", required=True); p3.add_argument("--repo", default=os.path.join(os.path.dirname(__file__), "..", ".."))
     p4 = sp.add_parser("enrich", help="Import-Stapel ohne cands über Scryfall ergänzen")
     p4.add_argument("--doc", required=True, help="imports-Dokument (ArtifactData get mit out_dir)"); p4.add_argument("--out", required=True)
     p4.add_argument("--id", default=""); p4.add_argument("--all", action="store_true", help="auch Zeilen mit vorhandenen cands neu laden")
     a = ap.parse_args()
     if a.cmd == "backup": backup(a)
+    elif a.cmd == "check": check(a)
     elif a.cmd == "enrich": enrich(a)
     else: os.makedirs(a.out, exist_ok=True); prepare(a) if a.cmd == "prepare" else finalize(a)

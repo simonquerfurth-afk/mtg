@@ -7,7 +7,9 @@ Arbeitsordner anlegen: `W=$(mktemp -d)`.
 
 0. **Skript holen** – `Artifact` `action: "read"`, `url` wie oben, `path: "tools/sync.py.txt"`, `out_dir: "$W"`; Datei nach `$W/sync.py` kopieren.
    Pillow prüfen mit `python3 -c "from PIL import Image"`. Schlägt das fehl (vorinstalliertes Pillow ist teils defekt): `python3 -m venv $W/venv && $W/venv/bin/pip install -q pillow` und alle folgenden Befehle mit `$W/venv/bin/python` statt `python3` ausführen.
-1. **Dump lesen** – je ein `ArtifactData` `action: "list"`, `query.limit: 1000`, `out_dir: "$W/dump"` für `decks`, `collection`, `images`, `cardinfo`, `oracle`, `prints`, `ai`, `imports` (KI-Vorschläge und Import-Stapel bekommen so ebenfalls Bilder).
+1. **Dump lesen** – je ein `ArtifactData` `action: "list"`, `query.limit: 1000`, `out_dir: "$W/dump"` für `decks`, `collection`, `ai`, `imports`, `cardinfo`, `images` (KI-Vorschläge und Import-Stapel bekommen so ebenfalls Bilder).
+1a. **Vorprüfung** (täglicher Lauf) – `python3 $W/sync.py check --dump $W/dump`. Am 1. und 15. des Monats (Europe/Berlin) immer weiter mit Schritt 1b (Preise). An allen anderen Tagen nur weiter, wenn `voller_abgleich_noetig` true ist; sonst hier aufhören und nur eine Zeile berichten („Abgleich: keine neuen Karten“).
+1b. **Rest des Dumps** – ebenso `oracle` und `prints` nach `$W/dump` lesen (werden für das Aufräumen gebraucht).
 2. **Vorbereiten** – `python3 $W/sync.py prepare --dump $W/dump --out $W/out` (lädt Scryfall- und Cardmarket-Daten, dauert einige Minuten).
 3. **Bilder hochladen** (nur wenn `upload_files` in der Ausgabe nicht leer ist) – `Artifact` mit `url`, `asset: true`, `file_paths` = Dateien aus `$W/out/upload/` (max. 25 pro Aufruf).
    Die Ergebniszeilen unverändert nach `$W/out/assets.txt` schreiben, dann `python3 $W/sync.py finalize --out $W/out`.

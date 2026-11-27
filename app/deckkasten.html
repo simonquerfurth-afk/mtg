@@ -344,6 +344,18 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .aidone ul { list-style: none; padding: 0; margin: 8px 0 2px; display: grid; gap: 6px }
 .aidone li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 10px; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 6px; font-size: 13px }
 .aidone li:last-child { border-bottom: 0 }
+/* Umbauliste und Konflikte */
+.ublist { display: grid; gap: 6px }
+.ubrow { display: grid; grid-template-columns: 22px 44px minmax(0,1fr); gap: 10px; align-items: start; padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--panel); cursor: pointer }
+.ubrow.kon { grid-template-columns: 44px minmax(0,1fr); cursor: default }
+.ubrow.on { background: var(--plus-soft); border-color: var(--plus) } .ubrow.on .ubtxt { opacity: .7 }
+.ubrow input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--plus) }
+.ubimg { width: 44px; aspect-ratio: 244/340; border-radius: 3px; background-color: var(--line); background-repeat: no-repeat; box-shadow: 0 1px 2px rgba(0,0,0,.2) }
+.ubimg.noimg { background: var(--bg); border: 1px dashed var(--line); box-shadow: none }
+.ubtxt { font-size: 13.5px; line-height: 1.45; min-width: 0 } .ubtxt .flag { margin: 0 4px 0 0 }
+.konuses { display: grid; gap: 4px; margin: 6px 0 }
+.warnline { margin: 10px 0 0; padding: 7px 10px; border-radius: 8px; background: var(--miss-soft); color: var(--miss-text); font-size: 13px; max-width: 80ch }
+.warnline .link { color: inherit; font-weight: 600 }
 /* KI-Werkstatt: eigene Kartenidee einschätzen lassen */
 .aiidea { background: var(--bg); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px }
 .aiidea h3 { font: 600 11px var(--f-body); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 0 }
@@ -686,6 +698,7 @@ function renderShelf() {
     }
     h += `</div>`;
   }
+  const uN = umbauSteps().filter(ubDoable).length, kN = conflictRows().filter(r => r.own > 0).length;
   const wN = wantRows("all", []).reduce((a, r) => a + r.miss + r.prox, 0), pN = printRows([]).reduce((a, r) => a + r.need, 0);
   const cN = collRows().reduce((a, r) => a + r.q, 0), fN = binderRows(collRows()).reduce((a, r) => a + r.q, 0);
   h += `<div class="grp"><h3><span>Listen</span></h3>
@@ -693,7 +706,9 @@ function renderShelf() {
     <button class="deckbtn" data-act="free" aria-current="${view === "free"}" title="Karten aus der Sammlung, die in keinem Deck verbaut sind"><span>Freie Karten</span><span class="cnt">${fN}</span></button>
     <button class="deckbtn" data-act="wants" aria-current="${view === "wants"}"><span>Wantliste</span><span class="cnt">${wN}</span></button>
     <button class="deckbtn" data-act="print" aria-current="${view === "print"}"><span>Proxy-Druckliste</span><span class="cnt">${pN}</span></button>
-    <button class="deckbtn" data-act="imp" aria-current="${view === "imp"}" title="Neue Karten prüfen, Edition wählen und in die Sammlung übernehmen"><span>Import prüfen</span><span class="cnt${impOpenCount() ? " off" : ""}">${impOpenCount()}</span></button></div>`;
+    <button class="deckbtn" data-act="imp" aria-current="${view === "imp"}" title="Neue Karten prüfen, Edition wählen und in die Sammlung übernehmen"><span>Import prüfen</span><span class="cnt${impOpenCount() ? " off" : ""}">${impOpenCount()}</span></button>
+    <button class="deckbtn" data-act="umbau" aria-current="${view === "umbau"}" title="Alle Handgriffe für geplante Includes und Cuts über alle Decks"><span>Umbauliste</span><span class="cnt">${uN}</span></button>
+    <button class="deckbtn" data-act="konflikte" aria-current="${view === "konflikte"}" title="Originale, die öfter eingeplant sind, als du sie besitzt"><span>Konflikte</span><span class="cnt${kN ? " off" : ""}">${kN}</span></button></div>`;
   if (canWrite) h += `<button class="newbtn" data-act="new">+ Neues Deck</button><button class="newbtn" data-act="cats" style="margin-top:6px">Kategorien verwalten</button>`;
   h += `<p class="hint" style="margin:10px 8px 0;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center"><span class="opf"><i class="o">O</i><i class="p">P</i><i class="m">F</i></span> Originale · Proxys · fehlen (ohne Cuts).</p><p class="hint" style="margin:6px 8px 0"><span class="dot ok" style="display:inline-block"></span> spielbereit · <span class="dot" style="display:inline-block"></span> mit Proxys · <span class="dot bad" style="display:inline-block"></span> nicht spielbereit (Originale + Proxys + Cuts ≠ Mindestkartenzahl)</p>`;
   h += `<p class="hint" style="margin:6px 8px 0">Zahl antippen: genau diese Karten im Deck oben zeigen.${canWrite ? " Deck lange drücken und ziehen: umsortieren oder in eine andere Kategorie legen." : ""}</p>`;
@@ -734,6 +749,8 @@ function deckHeader(d) {
   <div class="tools" style="margin-top:10px">
     <span class="ready ${ds.c}"><span class="dot ${ds.c}"></span>${esc(ds.label)} · ${esc(ds.why.join(" · "))}</span>
   </div>
+  ${(() => { const kc = deckConflicts(sel); return kc.length ? `<p class="warnline">⚠ ${kc.length} Karte${kc.length > 1 ? "n sind" : " ist"} öfter als Original eingeplant, als du besitzt: ${kc.slice(0, 5).map(r => esc(r.name)).join(", ")}${kc.length > 5 ? " …" : ""}. <button class="link" data-act="konflikte">Konflikte lösen</button></p>` : ""; })()}
+  ${(() => { const n = umbauSteps().filter(s => ubDoable(s) && (s.to === sel || s.from === sel)).length; return n ? `<p class="hint" style="margin-top:8px">${n} offene Handgriffe für Includes und Cuts · <button class="link" data-act="umbaudeck">Umbauliste für dieses Deck</button></p>` : ""; })()}
   ${d.goal ? `<p class="strat"><b>Strategie:</b> ${esc(d.goal)}</p>` : ""}
   ${d.notes ? `<p class="notes">${esc(d.notes)}</p>` : ""}`;
 }
@@ -2250,6 +2267,179 @@ document.addEventListener("submit", async e => {
   await write(() => db.doc("imports/" + id).set(doc), `${rows.length} Einträge zum Prüfen angelegt`);
 }, true);
 
+/* ---------- Umbauliste: alle offenen Handgriffe über alle Decks ---------- */
+// Ein Schritt ist ein physischer Handgriff: Include einstecken, Cut herausnehmen, fehlende Karte oder Proxy durch ein freies Original ersetzen.
+// Quellen für Originale, in dieser Reihenfolge: Original, das als Cut noch in einem anderen Deck steckt (Umzug), dann freies Original im Ordner.
+// Abhaken speichert nur das Häkchen (meta/umbau); „In die Decks übernehmen“ trägt die abgehakten Schritte in die Decks ein.
+let umbau = { checked: {} }, ub = { decks: [], sort: "deck", none: false, ...lsGet("dk-ub", {}) };
+if (!Array.isArray(ub.decks)) ub.decks = [];
+let binderMap = null;
+function binderOf(name) { if (!binderMap) { binderMap = new Map(); for (const r of collRows()) { const k = front(r.n); if (!binderMap.has(k)) binderMap.set(k, new Set()); binderMap.get(k).add(r.b || "Sammlung"); } } return [...(binderMap.get(front(name)) || [])].join(", ") || "Sammlung"; }
+function umbauSteps() {
+  binderMap = null;   // Ordner je Karte einmal pro Durchlauf aus der Sammlung lesen
+  const ids = sortedDeckIds(), steps = [], used = new Map(), cutOrig = new Map(), left = new Map();
+  for (const id of ids) for (const s of decks[id].sections) for (const c of s.cards) {
+    if (isBasic(c.n)) continue; const k = front(c.n), st = stOf(c, s.name);
+    if (s.name === "MAYBEBOARD") { if (st === "o") { if (!cutOrig.has(k)) cutOrig.set(k, []); cutOrig.get(k).push({ id, card: c, left: c.q }); } }
+    else if (st === "o") used.set(k, (used.get(k) || 0) + c.q);
+  }
+  // Freie Originale im Ordner = Sammlung − als Original verbaut (Hauptliste + Includes) − Originale, die als Cut noch in Decks stecken.
+  const binderFree = n => { const k = front(n); if (!left.has(k)) left.set(k, Math.max(0, owned(n) - (used.get(k) || 0) - (cutOrig.get(k) || []).reduce((a, x) => a + x.left, 0))); return left.get(k); };
+  const takeBinder = n => { const k = front(n); left.set(k, binderFree(n) - 1); };
+  const takeCut = (n, notId) => { const x = (cutOrig.get(front(n)) || []).find(y => y.left > 0 && y.id !== notId); if (x) x.left--; return x; };
+  const src = (n, id) => { if (isBasic(n)) return { src: "basic" }; const x = takeCut(n, id); if (x) return { src: "cut", from: x.id }; if (binderFree(n) > 0) { takeBinder(n); return { src: "binder", binder: binderOf(n) }; } return null; };
+  // 1. Fehlende Karten in der Hauptliste (das Deck soll spielbar werden), 2. Includes, 3. Proxys gegen Originale tauschen
+  for (const id of ids) decks[id].sections.forEach(s => { if (SPECIAL.includes(s.name)) return; s.cards.forEach(c => {
+    if (isBasic(c.n) || stOf(c, s.name) !== "m") return;
+    for (let i = 0; i < c.q; i++) { const q = src(c.n, id); if (!q) break; steps.push({ type: "orig", name: c.n, to: id, sec: s.name, ...q, key: `orig|${id}|${c.n}|${c.s || ""}|${i}` }); }
+  }); });
+  for (const id of ids) { const sb = decks[id].sections.find(s => s.name === "SIDEBOARD"); for (const c of sb?.cards || []) {
+    if (isCompanion(c, "SIDEBOARD")) continue; const st = stOf(c, "SIDEBOARD");
+    for (let i = 0; i < c.q; i++) {
+      const key = `in|${id}|${c.n}|${c.s || ""}|${i}`;
+      if (isBasic(c.n)) steps.push({ type: "in", name: c.n, to: id, src: "basic", key });
+      else if (st === "p") steps.push({ type: "in", name: c.n, to: id, src: "proxy", key });
+      else if (st === "o") steps.push({ type: "in", name: c.n, to: id, src: "binder", binder: binderOf(c.n), key });
+      else steps.push({ type: "in", name: c.n, to: id, ...(src(c.n, id) || { src: "none" }), key });
+    } } }
+  for (const id of ids) decks[id].sections.forEach(s => { if (SPECIAL.includes(s.name)) return; s.cards.forEach(c => {
+    if (isBasic(c.n) || stOf(c, s.name) !== "p") return;
+    for (let i = 0; i < c.q; i++) { const q = src(c.n, id); if (!q) break; steps.push({ type: "swap", name: c.n, to: id, sec: s.name, ...q, key: `swap|${id}|${c.n}|${c.s || ""}|${i}` }); }
+  }); });
+  // Cuts, die kein anderes Deck braucht: herausnehmen
+  for (const arr of cutOrig.values()) for (const x of arr) for (let i = 0; i < x.left; i++) steps.push({ type: "out", name: x.card.n, from: x.id, dest: "binder", binder: binderOf(x.card.n), key: `out|${x.id}|${x.card.n}|${x.card.s || ""}|${i}` });
+  for (const id of ids) for (const c of decks[id].sections.find(s => s.name === "MAYBEBOARD")?.cards || []) {
+    const st = stOf(c, "MAYBEBOARD"); if (st === "o" && !isBasic(c.n)) continue;
+    for (let i = 0; i < c.q; i++) steps.push({ type: "out", name: c.n, from: id, dest: isBasic(c.n) ? "basic" : st === "p" ? "proxy" : "none", key: `out|${id}|${c.n}|${c.s || ""}|${i}` });
+  }
+  return steps;
+}
+const UBTYPE = { in: ["Rein", "inc"], orig: ["Original einsetzen", "o"], swap: ["Proxy tauschen", "p"], out: ["Raus", "cut"] };
+function ubWhere(s) {   // wo man physisch hingreift
+  if (s.type === "out") return "Deck " + (decks[s.from]?.name || "");
+  return s.src === "cut" ? "Deck " + (decks[s.from]?.name || "") : s.src === "binder" ? "Ordner " + s.binder : s.src === "proxy" ? "Proxys (schon gedruckt)" : s.src === "basic" ? "Standardländer" : "Drucken oder kaufen";
+}
+function ubText(s) {
+  const dn = id => `<b>${esc(decks[id]?.name || "")}</b>`, n = `<b>${esc(s.name)}</b>`;
+  const from = s.src === "cut" ? `aus ${dn(s.from)} nehmen (dort Cut)` : s.src === "binder" ? `aus Ordner „${esc(s.binder)}“ holen` : s.src === "proxy" ? "Proxy (schon gedruckt)" : s.src === "basic" ? "Standardland" : `<span style="color:var(--miss-text)">noch kein Original frei – drucken oder kaufen</span>`;
+  if (s.type === "in") return `${n} → in ${dn(s.to)} stecken<br><span class="muted">${from}</span>`;
+  if (s.type === "orig") return `${n} → in ${dn(s.to)} einsetzen (fehlt dort)<br><span class="muted">${from}</span>`;
+  if (s.type === "swap") return `${n} in ${dn(s.to)}: Proxy durch Original ersetzen<br><span class="muted">${from}, Proxy aussortieren</span>`;
+  return `${n} aus ${dn(s.from)} nehmen<br><span class="muted">${s.dest === "binder" ? `→ zurück in Ordner „${esc(s.binder)}“` : s.dest === "proxy" ? "Proxy aussortieren" : s.dest === "basic" ? "Standardland zurücklegen" : "Karte fehlt ohnehin – nur von der Liste streichen"}</span>`;
+}
+const ubDoable = s => s.src !== "none";   // ohne freies Original ist es ein Einkauf, kein Handgriff
+function umbauVisible(all) { const sel_ = ub.decks.filter(i => decks[i]); return all.filter(s => (ub.none || ubDoable(s)) && (!sel_.length || sel_.includes(s.to) || sel_.includes(s.from))); }
+function renderUmbau() {
+  const all = umbauSteps(), shown = umbauVisible(all), inSel = x => !ub.decks.length || ub.decks.includes(x.to) || ub.decks.includes(x.from);
+  const noneN = all.filter(x => !ubDoable(x) && inSel(x)).length, listed = all.filter(x => ub.none || ubDoable(x));
+  const per = new Map(); for (const s of listed) for (const id of new Set([s.to, s.from].filter(Boolean))) per.set(id, (per.get(id) || 0) + 1);
+  const ids = [...per.keys()].sort((a, b) => decks[a].name.localeCompare(decks[b].name, "de"));
+  const grpKey = s => ub.sort === "where" ? ubWhere(s) : decks[s.type === "out" ? s.from : s.to]?.name || "";
+  const groups = new Map(); for (const s of shown) { const g = grpKey(s); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(s); }
+  const order = [...groups.keys()].sort((a, b) => (a === "Drucken oder kaufen") - (b === "Drucken oder kaufen") || a.localeCompare(b, "de"));
+  const nChk = shown.filter(s => umbau.checked[s.key]).length;
+  const row = s => { const t = UBTYPE[s.type], on = !!umbau.checked[s.key], style = spriteStyle({ n: s.name, q: 1 }, s.to || s.from);
+    return `<label class="ubrow ${on ? "on" : ""}"><input type="checkbox" data-ub="${esc(s.key)}" ${on ? "checked" : ""} ${canWrite ? "" : "disabled"}><span class="ubimg ${style ? "" : "noimg"}" ${style ? `style="${style}"` : ""}></span><span class="ubtxt"><span class="flag ${t[1]}">${s.type === "in" && s.src === "cut" ? "Umzug" : t[0]}</span> ${ubText(s)}${s.type === "in" && s.src === "none" ? `<br><span class="hint">Abhaken = als Proxy eingesetzt</span>` : ""}</span></label>`; };
+  let h = `<div class="card"><button class="btn back" data-act="home">← Alle Decks</button>
+    <div class="dhead"><div><h1 class="t">Umbauliste</h1><p class="muted" style="margin:0;max-width:72ch">Alle Handgriffe, die deine geplanten Includes und Cuts über alle Decks hinweg brauchen: was rein, was raus, was von einem Deck ins andere wandert und wo fehlende Karten oder Proxys durch freie Originale ersetzt werden können. Beim Umbauen abhaken, am Ende übernehmen.</p></div>
+    <div class="tools"><div class="seg" role="group" aria-label="Sortieren"><button data-ubsort="deck" aria-pressed="${ub.sort !== "where"}">nach Deck</button><button data-ubsort="where" aria-pressed="${ub.sort === "where"}">nach Fundort</button></div></div></div>
+    <div class="tally"><div><b>${shown.length}</b><span>Schritte${ub.decks.length ? " (gefiltert)" : ""}</span></div><div class="ok"><b id="ubchk">${nChk}</b><span>abgehakt</span></div><div><b>${shown.filter(s => s.src === "cut").length}</b><span>Umzüge zwischen Decks</span></div></div>
+    <label class="line" style="margin-top:6px;font-size:13px"><input type="checkbox" id="ubnone" ${ub.none ? "checked" : ""}> Auch Includes ohne freies Original zeigen (${noneN} – Kauf oder Proxy, siehe Wantliste)</label>
+    ${ids.length ? `<div class="imfilter"><span class="lbl" style="font:600 11px var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)">Decks</span><div class="tchips"><button class="tchip" data-ubdeck="" aria-pressed="${!ub.decks.length}">alle<span class="n">${listed.length}</span></button>${ids.map(i => `<button class="tchip" data-ubdeck="${esc(i)}" aria-pressed="${ub.decks.includes(i)}">${esc(decks[i].name)}<span class="n">${per.get(i)}</span></button>`).join("")}</div></div>` : ""}
+    <p class="hint" style="margin-top:8px">„Nach Fundort“ sortiert nach dem Ort, an den du greifst (Ordner, Deck, Druckliste) – praktisch, um jeden Ordner nur einmal aufzuschlagen. Umzüge erscheinen bei beiden Decks.</p>`;
+  h += !shown.length ? `<p class="empty">${all.length ? "Keine Schritte für diese Decks." : "Nichts umzubauen – keine offenen Includes, Cuts oder einsetzbaren Originale."}</p>`
+    : order.map(g => `<section class="isec"><h2><span>${esc(g)}</span><span>${groups.get(g).length}</span></h2><div class="ublist">${groups.get(g).sort((a, b) => a.name.localeCompare(b.name, "en")).map(row).join("")}</div></section>`).join("");
+  if (canWrite && shown.length) h += `<div class="imbar"><button class="btn primary" id="ubapply" data-act="ubapply" ${nChk ? "" : "disabled"}>${ubApplyLabel(nChk)}</button><button class="btn small" id="ubclear" data-act="ubclear" ${nChk ? "" : "hidden"}>Häkchen entfernen</button><span class="hint" style="margin:0">Übernehmen: Includes wandern ins Hauptdeck, Cuts verschwinden, ersetzte Karten werden Original. Jeder Schritt steht im Verlauf des Decks.</span></div>`;
+  $("#main").innerHTML = h + `</div>`;
+  lazyImages();
+}
+const ubApplyLabel = n => `${n} abgehakte${n === 1 ? "n Schritt" : " Schritte"} in die Decks übernehmen`;
+function ubUpdateBar() {   // nur Zähler und Knopf auffrischen, die Liste bleibt stehen (Scrollposition, Fokus)
+  const n = document.querySelectorAll("#main [data-ub]:checked").length, a = $("#ubapply"), c = $("#ubclear"), z = $("#ubchk");
+  if (a) { a.disabled = !n; a.textContent = ubApplyLabel(n); } if (c) c.hidden = !n; if (z) z.textContent = n;
+}
+function ubSaveChecks() { const checked = umbau.checked; return write(() => db.doc("meta/umbau").set({ checked })); }
+function findEntry(n, secName, name, pred) {
+  const si = n.sections.findIndex(s => s.name === secName); if (si < 0) return null;
+  const cards = n.sections[si].cards, k = front(name);
+  let ci = cards.findIndex(c => front(c.n) === k && (!pred || pred(c))); if (ci < 0) ci = cards.findIndex(c => front(c.n) === k);
+  return ci < 0 ? null : [si, ci];
+}
+function findMain(n, name, st) {
+  for (let si = 0; si < n.sections.length; si++) { const s = n.sections[si]; if (SPECIAL.includes(s.name)) continue; const ci = s.cards.findIndex(c => front(c.n) === front(name) && stOf(c, s.name) === st); if (ci >= 0) return [si, ci]; }
+  return null;
+}
+async function umbauApply() {
+  const all = umbauSteps(), steps = umbauVisible(all).filter(s => umbau.checked[s.key]); if (!steps.length) return;
+  const work = {}, get = id => work[id] ||= clone(decks[id]), done = [];
+  for (const s of steps) {
+    if (s.type === "out") {
+      const n = get(s.from), at = findEntry(n, "MAYBEBOARD", s.name, c => (s.dest === "binder") === (stOf(c, "MAYBEBOARD") === "o")); if (!at) continue;
+      takeCards(n, [[at[0], at[1], 1]]); done.push(s.key); continue;
+    }
+    if (s.src === "cut") { const n = get(s.from), at = findEntry(n, "MAYBEBOARD", s.name, c => stOf(c, "MAYBEBOARD") === "o"); if (at) takeCards(n, [[at[0], at[1], 1]]); }
+    const n = get(s.to);
+    if (s.type === "in") {
+      const at = findEntry(n, "SIDEBOARD", s.name); if (!at) continue;
+      const [card] = takeCards(n, [[at[0], at[1], 1]]); card.st = ["binder", "cut", "basic"].includes(s.src) ? "o" : "p";
+      const to = secForCard(n, card.n); normSt(card, to); putCard(n, to, card);
+    } else {
+      const at = findMain(n, s.name, s.type === "orig" ? "m" : "p"); if (!at) continue;
+      const sec = n.sections[at[0]], p = splitOff(sec, at[1], 1); setSt(p, "o", sec.name); mergeSec(sec);
+    }
+    done.push(s.key);
+  }
+  for (const [id, n] of Object.entries(work)) await saveDeck(id, n, `Umbau (${done.length} Schritte)`, null, true);
+  const keys = new Set(all.map(s => s.key)), checked = {};
+  for (const [k, v] of Object.entries(umbau.checked)) if (keys.has(k) && !done.includes(k)) checked[k] = v;
+  umbau.checked = checked; await ubSaveChecks();
+  render(); toast(`${done.length} Schritte in ${Object.keys(work).length} Deck(s) übernommen`);
+}
+document.addEventListener("change", e => {
+  if (e.target.id === "ubnone") { ub.none = e.target.checked; lsSet("dk-ub", ub); return renderUmbau(); }
+  const t = e.target; if (!t.dataset?.ub || view !== "umbau" || !canWrite) return;
+  const checked = { ...umbau.checked }; if (t.checked) checked[t.dataset.ub] = new Date().toISOString(); else delete checked[t.dataset.ub];
+  umbau.checked = checked; t.closest(".ubrow")?.classList.toggle("on", t.checked); ubSaveChecks(); ubUpdateBar();
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-ubsort],[data-ubdeck]"); if (!b || view !== "umbau") return;
+  if (b.dataset.ubsort) ub.sort = b.dataset.ubsort;
+  if (b.dataset.ubdeck != null) { const i = b.dataset.ubdeck; ub.decks = !i ? [] : ub.decks.includes(i) ? ub.decks.filter(x => x !== i) : [...ub.decks, i]; }
+  lsSet("dk-ub", ub); renderUmbau();
+});
+
+/* ---------- Konflikte: Originale öfter eingeplant als vorhanden ---------- */
+function conflictRows() {
+  const m = new Map();
+  for (const [id, d] of Object.entries(decks)) d.sections.forEach((s, si) => { if (s.name === "MAYBEBOARD") return; s.cards.forEach((c, ci) => {
+    if (isBasic(c.n) || stOf(c, s.name) !== "o") return; const k = front(c.n);
+    if (!m.has(k)) m.set(k, { name: c.n, q: 0, uses: [] }); const r = m.get(k); r.q += c.q; r.uses.push({ id, deck: d.name, sec: s.name, si, ci, q: c.q });
+  }); });
+  return [...m.values()].map(r => ({ ...r, own: owned(r.name) })).filter(r => r.q > r.own).sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+function renderKonflikte() {
+  const allRows = conflictRows(), rows = allRows.filter(r => r.own > 0), none = allRows.filter(r => !r.own);
+  let h = `<div class="card"><button class="btn back" data-act="home">← Alle Decks</button>
+    <div class="dhead"><div><h1 class="t">Konflikte</h1><p class="muted" style="margin:0;max-width:72ch">Karten, die in mehr Decks (inkl. Includes und Cube) als Original eingeplant sind, als du Originale besitzt. Entscheide je Karte, wo ein Proxy hinkommt – oder kaufe ein weiteres Original. Cuts zählen nicht mit.</p></div></div>
+    <div class="tally"><div class="${rows.length ? "off" : "ok"}"><b>${rows.length}</b><span>Karten mit Konflikt</span></div><div><b>${rows.reduce((a, r) => a + r.q - r.own, 0)}</b><span>Originale zu viel eingeplant</span></div></div>`;
+  const konRow = (r, zero) => { const style = spriteStyle({ n: r.name, q: 1 }, r.uses[0]?.id);
+    return `<div class="ubrow kon"><span class="ubimg ${style ? "" : "noimg"}" ${style ? `style="${style}"` : ""}></span><span class="ubtxt"><b>${esc(r.name)}</b> <span class="flag m">${r.q}× als Original eingetragen · ${r.own}× in der Sammlung</span>
+      <span class="konuses">${r.uses.map(u => `<span class="line"><button class="link" data-open="${esc(u.id)}:${u.si}:${u.ci}">${esc(u.deck)}</button><span class="muted">${esc(SECLABEL[u.sec] || u.sec)}${u.q > 1 ? ", " + u.q + "×" : ""}</span>${!canWrite ? "" : zero ? `<button class="btn small" data-kon="mall" data-at="${esc(u.id)}:${u.si}:${u.ci}">als fehlend</button><button class="btn small" data-kon="pall" data-at="${esc(u.id)}:${u.si}:${u.ci}">als Proxy</button>` : `<button class="btn small" data-kon="p1" data-at="${esc(u.id)}:${u.si}:${u.ci}" title="Eine Kopie in diesem Deck als Proxy führen">hier Proxy</button>`}</span>`).join("")}</span>
+      <span class="line"><a class="btn small" href="${cmSearch(r.name)}" target="_blank" rel="noopener">Auf Cardmarket</a></span></span></div>`; };
+  h += !rows.length ? `<p class="empty">Keine Konflikte – jedes eingeplante Original ist so oft vorhanden wie eingeplant.</p>` : `<div class="ublist" style="margin-top:14px">${rows.map(r => konRow(r, false)).join("")}</div>`;
+  if (none.length) h += `<details class="aidone" style="margin-top:18px"><summary>Als Original eingetragen, aber nicht in der Sammlung (${none.length})</summary><p class="hint">Meist Karten in Builds, die noch nicht gekauft sind – dort gilt jede Karte der Hauptliste automatisch als Original. Entweder als fehlend oder Proxy markieren, oder die Karte fehlt in der Sammlung und gehört nachgetragen (über „Import prüfen“).</p><div class="ublist" style="margin-top:8px">${none.map(r => konRow(r, true)).join("")}</div></details>`;
+  $("#main").innerHTML = h + `</div>`;
+  lazyImages();
+}
+function deckConflicts(id) { return conflictRows().filter(r => r.own > 0 && r.uses.some(u => u.id === id)); }
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-kon]"); if (!b || !canWrite) return;
+  const [id, si, ci] = b.dataset.at.split(":"), d = decks[id], mode = b.dataset.kon; if (!d) return;
+  const n = clone(d), sec = n.sections[+si], c = sec?.cards[+ci]; if (!c) return;
+  const st = mode === "mall" ? "m" : "p", p = mode === "p1" ? splitOff(sec, +ci, 1) : c; setSt(p, st, sec.name); mergeSec(sec);
+  await saveDeck(id, n, `${c.n}: ${STLABEL[st]} (Konflikt)`, `${c.n} in ${d.name}: ${STLABEL[st]}`);
+});
+
 /* ---------- Regal: Reihenfolge, Decks per langem Druck ziehen ---------- */
 function shelfCmp(a, b) {
   const ia = shelfOrder.indexOf(a), ib = shelfOrder.indexOf(b);
@@ -2303,11 +2493,11 @@ document.addEventListener("touchmove", e => { if (!sd) return; const t = e.touch
 document.addEventListener("touchend", e => { if (!sd) return; if (sd.active) e.preventDefault(); sdEnd(); }, { passive: false });
 document.addEventListener("touchcancel", () => sdCancel());
 
-const LISTVIEWS = ["search", "coll", "free", "new", "wants", "print", "cats", "imp"];
+const LISTVIEWS = ["search", "coll", "free", "new", "wants", "print", "cats", "imp", "umbau", "konflikte"];
 function render() {
   document.body.classList.toggle("indeck", !!(sel || LISTVIEWS.includes(view)));
   renderShelf();
-  if (view === "search") renderSearch(); else if (view === "coll" || view === "free") renderColl(); else if (view === "new") renderNew(); else if (view === "cats") renderCats(); else if (view === "imp") renderImport();
+  if (view === "search") renderSearch(); else if (view === "coll" || view === "free") renderColl(); else if (view === "new") renderNew(); else if (view === "cats") renderCats(); else if (view === "imp") renderImport(); else if (view === "umbau") renderUmbau(); else if (view === "konflikte") renderKonflikte();
   else if (view === "wants") renderWants(); else if (view === "print") renderPrint(); else renderDeck();
   if (modalRef) renderModal();
   renderBulk(); renderAi();
@@ -2319,7 +2509,7 @@ function goList(v) { view = v; sel = null; pendingBulk = false; cLimit = 240; cl
 function fromHash() {
   const h = location.hash.slice(1);
   if (h.startsWith("d-") && decks[h.slice(2)]) { sel = h.slice(2); if (LISTVIEWS.includes(view)) view = "list"; }
-  else if (["wants", "print", "coll", "free", "cats", "imp"].includes(h)) { view = h; sel = null; }
+  else if (["wants", "print", "coll", "free", "cats", "imp", "umbau", "konflikte"].includes(h)) { view = h; sel = null; }
 }
 window.addEventListener("hashchange", () => { fromHash(); if (ai.open && (ai.id !== sel || LISTVIEWS.includes(view))) closeAi(); if (selMode && pickCtx !== ctxNow()) endPick(); render(); });
 function readFilters() {
@@ -2385,7 +2575,10 @@ document.addEventListener("click", async e => {
   if (a === "closemodal") return closeModal();
   if (a === "home") { sel = null; view = "list"; try { history.replaceState(null, "", " "); } catch (err) {} return render(); }
   if (a === "new") { view = "new"; sel = null; return render(); }
-  if (["wants", "print", "coll", "free", "cats", "imp"].includes(a)) return goList(a);
+  if (["wants", "print", "coll", "free", "cats", "imp", "umbau", "konflikte"].includes(a)) return goList(a);
+  if (a === "umbaudeck") { ub.decks = [sel]; lsSet("dk-ub", ub); return goList("umbau"); }
+  if (a === "ubapply") return umbauApply();
+  if (a === "ubclear") { umbau.checked = {}; ubSaveChecks(); return renderUmbau(); }
   if (a === "more") { cLimit += 240; return renderColl(); }
   if (a === "mode-img" || a === "mode-list") { mode = a === "mode-img" ? "img" : "list"; lsSet("dk-mode", mode); if (!["coll", "free", "wants", "print"].includes(view)) view = "list"; return render(); }
   if (["list", "text", "meta", "hist", "stats"].includes(a)) { view = a; pendingDelete = false; if (a !== "list") endPick(); return render(); }
@@ -2587,6 +2780,7 @@ function ensurePrints() {
     soft();
   }, err => { clearTimeout(timer); setState("Daten nicht erreichbar", true); console.error(err); });
   db.doc("meta/categories").onSnapshot(snap => { setCats(snap.exists ? snap.data().list : null); soft(); }, err => console.error(err));
+  db.doc("meta/umbau").onSnapshot(snap => { umbau = { checked: {}, ...(snap.exists ? snap.data() : {}) }; if (view === "umbau" && document.activeElement?.dataset?.ub) return; soft(); }, err => console.error(err));
   db.doc("meta/shelf").onSnapshot(snap => { shelfOrder = snap.exists ? (snap.data().order || []) : []; soft(); }, err => console.error(err));
   db.collection("collection").onSnapshot(snap => { coll = {}; snap.docs.forEach(d => coll[d.id] = d.data().rows || []); rebuildOwn(); soft(); }, err => console.error(err));
   db.collection("images").onSnapshot(snap => { const p = latestGen(snap.docs); imgMeta = p ? p[0] : null; soft(); }, err => console.error(err));

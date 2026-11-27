@@ -2,11 +2,26 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 36 „Eigene Kartenidee einschätzen lassen“, Artifact-Version 1795758400-b381).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 37 „Umbauliste, Konflikte, täglicher Abgleich“, Artifact-Version 1795762410-13c6).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Umbauliste und Konflikte (Version 37)
+
+**Umbauliste** (Regal → Listen): alle physischen Handgriffe über alle Decks, filterbar nach Decks, sortierbar „nach Deck“ oder „nach Fundort“ (Ordner, Deck, Druckliste).
+- Schrittarten: *Rein* (Include einstecken), *Umzug* (Original steckt als Cut in einem anderen Deck), *Original einsetzen* (Karte fehlt in der Hauptliste, freies Original vorhanden), *Proxy tauschen* (Proxy durch freies Original ersetzen), *Raus* (Cut herausnehmen: zurück in den Ordner, Proxy aussortieren).
+- Vergabe der Originale: zuerst fehlende Karten der Hauptlisten, dann Includes, dann Proxy-Tausch; Quelle zuerst ein Cut-Original aus einem anderen Deck, dann ein freies Original im Ordner (Sammlung − als Original verbaut − als Cut noch in Decks).
+- Includes ohne freies Original (Kauf/Proxy) sind standardmäßig ausgeblendet (Schalter); abgehakt heißt „als Proxy eingesetzt“.
+- Häkchen liegen in `meta/umbau` (`checked: { "<schritt-key>": iso }`). „In die Decks übernehmen“ wendet die abgehakten (sichtbaren) Schritte an: Includes ins Hauptdeck (Original bzw. Proxy), Cuts entfernen, ersetzte Karten werden Original; je Deck ein Eintrag im Verlauf.
+- Im Deckkopf: Hinweis auf offene Handgriffe mit Link auf die gefilterte Umbauliste.
+
+**Konflikte** (Regal → Listen): Karten, die in Hauptlisten und Includes (inkl. Cube, ohne Cuts) öfter als Original stehen, als die Sammlung hat. Je Verwendung „hier Proxy“ (eine Kopie). Zweite, eingeklappte Gruppe: als Original eingetragen, aber gar nicht in der Sammlung (meist Builds) – „als fehlend“ / „als Proxy“. Der Deckkopf warnt bei echten Konflikten.
+
+## Täglicher Abgleich (seit 27.11.2026)
+
+Geplante Aufgabe täglich 5:43 Uhr. `sync.py check` prüft ohne Downloads, ob Karten (Decks, Sammlung, `ai`, `imports`) noch keine Kartendaten haben; nur dann voller Abgleich, am 1. und 15. immer (Preise). Karten, die Scryfall nicht kennt, stehen im Bilddokument unter `unknown` und lösen keinen vollen Abgleich aus.
 
 ## Eigene Kartenidee (Version 36)
 
