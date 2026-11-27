@@ -1,0 +1,3180 @@
+{
+ "at": "2026-11-27T18:00:00Z",
+ "binder": "",
+ "name": "Foto 27.11. (37 Karten)",
+ "note": "Heute angekommene Karten, aus einem Foto erkannt. Alle Karten auf Englisch. Vorausgewählte Editionen stammen von der Sammlernummer auf dem Foto oder es gibt nur eine; Foil bitte beim Prüfen setzen.",
+ "rows": [
+  {
+   "c": "",
+   "cands": [
+    [
+     "trc",
+     "504",
+     "2026",
+     "Star Trek Commander",
+     0.64,
+     "https://cards.scryfall.io/normal/front/2/0/201a1c88-4faa-4fb2-86e8-706c2745b942.jpg?1793111961",
+     1
+    ],
+    [
+     "frc",
+     "61",
+     "2026",
+     "Reality Fracture Commander",
+     0.63,
+     "https://cards.scryfall.io/normal/front/d/4/d4ba86c8-8052-4c9e-a0d0-ac6ad0b2679c.jpg?1789599844",
+     1
+    ],
+    [
+     "msc",
+     "218",
+     "2026",
+     "Marvel Super Heroes Commander",
+     1.11,
+     "https://cards.scryfall.io/normal/front/3/e/3ed13229-bbbb-41a7-933e-8975a6b64226.jpg?1783903211",
+     1
+    ],
+    [
+     "soc",
+     "429",
+     "2026",
+     "Secrets of Strixhaven Commander",
+     null,
+     "https://cards.scryfall.io/normal/front/a/2/a267b55c-3f77-4cf9-83ee-f2c0bf3b5549.jpg?1783903710",
+     0
+    ],
+    [
+     "soc",
+     "357",
+     "2026",
+     "Secrets of Strixhaven Commander",
+     1.47,
+     "https://cards.scryfall.io/normal/front/1/0/101e47ed-4afe-4d15-b6c3-4ab495965fde.jpg?1783903736",
+     0
+    ],
+    [
+     "tdc",
+     "330",
+     "2025",
+     "Tarkir: Dragonstorm Commander",
+     1.98,
+     "https://cards.scryfall.io/normal/front/b/f/bfe00640-e775-4b2e-91a8-081c7ec0125c.jpg?1783907008",
+     1
+    ],
+    [
+     "m3c",
+     "308",
+     "2024",
+     "Modern Horizons 3 Commander",
+     0.77,
+     "https://cards.scryfall.io/normal/front/9/d/9d8b61ab-9cc9-4eed-8241-67a834a1786d.jpg?1783911345",
+     1
+    ],
+    [
+     "pip",
+     "772",
+     "2024",
+     "Fallout",
+     null,
+     "https://cards.scryfall.io/normal/front/5/6/56bf263b-a568-4901-a9c7-205aabf2b631.jpg?1783912147",
+     0
+    ],
+    [
+     "pip",
+     "244",
+     "2024",
+     "Fallout",
+     1.2,
+     "https://cards.scryfall.io/normal/front/8/9/89d318b7-5c82-40a7-a63e-d8e72938624f.jpg?1783912340",
+     1
+    ],
+    [
+     "who",
+     "839",
+     "2023",
+     "Doctor Who",
+     null,
+     "https://cards.scryfall.io/normal/front/2/f/2f43aa0a-d063-48af-b6d1-a89dbd803c83.jpg?1783914359",
+     0
+    ],
+    [
+     "who",
+     "248",
+     "2023",
+     "Doctor Who",
+     2.68,
+     "https://cards.scryfall.io/normal/front/a/6/a6104a32-95ba-4003-bd02-12c567631990.jpg?1783914592",
+     1
+    ],
+    [
+     "cmm",
+     "979",
+     "2023",
+     "Commander Masters",
+     2.03,
+     "https://cards.scryfall.io/normal/front/8/e/8ebb2086-3d9c-4322-bd3f-1366a4354578.jpg?1783915397",
+     1
+    ],
+    [
+     "sld",
+     "1058",
+     "2022",
+     "Secret Lair Drop",
+     33.59,
+     "https://cards.scryfall.io/normal/front/2/c/2cc0a11c-99f0-439d-a372-4fd77e007df4.jpg?1783920214",
+     0
+    ],
+    [
+     "40k",
+     "253★",
+     "2022",
+     "Warhammer 40,000 Commander",
+     null,
+     "https://cards.scryfall.io/normal/front/5/7/57ff96fa-ec98-4ce1-bf1b-d68ecccdc5dc.jpg?1783920738",
+     0
+    ],
+    [
+     "40k",
+     "253",
+     "2022",
+     "Warhammer 40,000 Commander",
+     2.44,
+     "https://cards.scryfall.io/normal/front/3/3/33ae73bc-fac3-4c15-9863-117caa30e4aa.jpg?1783920740",
+     0
+    ],
+    [
+     "clb",
+     "876",
+     "2022",
+     "Commander Legends: Battle for Baldur's Gate",
+     2.67,
+     "https://cards.scryfall.io/normal/front/2/8/28b4fea5-aa7b-40e7-a3c4-cb467af16b42.jpg?1783922383",
+     1
+    ],
+    [
+     "plst",
+     "C21-269",
+     "2021",
+     "The List",
+     3.12,
+     "https://cards.scryfall.io/normal/front/3/5/35805e27-fc26-4eb1-943c-f5b6c2185e03.jpg?1783924592",
+     0
+    ],
+    [
+     "h1r",
+     "34",
+     "2021",
+     "Modern Horizons 1 Timeshifts",
+     null,
+     "https://cards.scryfall.io/normal/front/e/0/e0373057-f5c2-4cfb-b6a4-dea05035d1c6.jpg?1787739583",
+     0
+    ],
+    [
+     "c21",
+     "269",
+     "2021",
+     "Commander 2021",
+     2.49,
+     "https://cards.scryfall.io/normal/front/1/4/14a506e4-9a46-4499-a986-eb258e809344.jpg?1783927502",
+     1
+    ],
+    [
+     "mh1",
+     "231",
+     "2019",
+     "Modern Horizons",
+     1.59,
+     "https://cards.scryfall.io/normal/front/4/d/4d9dbadd-c1b6-44fe-92ac-6f69d7178342.jpg?1783933072",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}",
+   "n": "Talisman of Creativity",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Artifact"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "mh3",
+     "424",
+     "2024",
+     "Modern Horizons 3",
+     0.28,
+     "https://cards.scryfall.io/normal/front/4/b/4b4ecfa6-5e38-4c0a-91e2-f93cb492f374.jpg?1783911168",
+     1
+    ],
+    [
+     "mh3",
+     "151",
+     "2024",
+     "Modern Horizons 3",
+     0.22,
+     "https://cards.scryfall.io/normal/front/4/d/4d89283e-9783-4006-9294-4ae0473d2ce6.jpg?1783911262",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{G}",
+   "n": "Evolution Witness",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Elf Shaman Mutant"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "plst",
+     "ONE-161",
+     "2026",
+     "The List",
+     0.25,
+     "https://cards.scryfall.io/normal/front/6/6/667c68ab-be1c-4172-b1e0-a6cf040259ae.jpg?1787700419",
+     0
+    ],
+    [
+     "one",
+     "451",
+     "2023",
+     "Phyrexia: All Will Be One",
+     null,
+     "https://cards.scryfall.io/normal/front/b/b/bbfb112b-a148-4c28-9ba6-af535ec2d4fd.jpg?1783917899",
+     0
+    ],
+    [
+     "one",
+     "294",
+     "2023",
+     "Phyrexia: All Will Be One",
+     0.25,
+     "https://cards.scryfall.io/normal/front/0/2/02272f89-dd8e-4a07-8bd4-b33ad4e12888.jpg?1783917965",
+     1
+    ],
+    [
+     "one",
+     "161",
+     "2023",
+     "Phyrexia: All Will Be One",
+     0.35,
+     "https://cards.scryfall.io/normal/front/8/9/89b39293-6f57-4294-85fc-c718bdbb4d40.jpg?1783918019",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{G}",
+   "n": "Cankerbloom",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Phyrexian Fungus"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "fdc",
+     "130",
+     "2026",
+     "Foundations Commander",
+     0.19,
+     "https://cards.scryfall.io/normal/front/d/a/da046d5a-9a44-4efb-af0f-229898edc051.jpg?1789753057",
+     0
+    ],
+    [
+     "j25",
+     "500",
+     "2024",
+     "Foundations Jumpstart",
+     0.22,
+     "https://cards.scryfall.io/normal/front/6/c/6cc192a3-e1a6-4aa9-8968-7e5721df9942.jpg?1783908706",
+     1
+    ],
+    [
+     "dbl",
+     "400",
+     "2022",
+     "Innistrad: Double Feature",
+     0.6,
+     "https://cards.scryfall.io/normal/front/0/1/018612db-2a32-42fd-9d4d-aa4bc62d9b20.jpg?1783924220",
+     0
+    ],
+    [
+     "vow",
+     "133",
+     "2021",
+     "Innistrad: Crimson Vow",
+     0.24,
+     "https://cards.scryfall.io/normal/front/2/c/2c9b8582-8887-4652-82e2-f9b11ee21545.jpg?1783924849",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{B}",
+   "n": "Undead Butler",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Zombie"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "fic",
+     "338",
+     "2025",
+     "Final Fantasy Commander",
+     0.9,
+     "https://cards.scryfall.io/normal/front/f/5/f50acbb6-b295-4aaa-bd75-7a94b704b945.jpg?1783906242",
+     1
+    ],
+    [
+     "sld",
+     "1866",
+     "2025",
+     "Secret Lair Drop",
+     9.41,
+     "https://cards.scryfall.io/normal/front/9/e/9e42aded-44be-4b3a-9b2c-80ae43835e3d.jpg?1789283987",
+     0
+    ],
+    [
+     "sld",
+     "736",
+     "2023",
+     "Secret Lair Drop",
+     9.13,
+     "https://cards.scryfall.io/normal/front/f/8/f8879c10-6b89-459f-a8f7-0251fca58498.jpg?1783913445",
+     0
+    ],
+    [
+     "lcc",
+     "110",
+     "2023",
+     "The Lost Caverns of Ixalan Commander",
+     5.33,
+     "https://cards.scryfall.io/normal/front/5/0/50b2af2c-529a-4598-9ed2-9c2ec4c855d0.jpg?1783913902",
+     1
+    ],
+    [
+     "gn3",
+     "115",
+     "2022",
+     "Game Night: Free-for-All",
+     1.43,
+     "https://cards.scryfall.io/normal/front/7/0/70f2d10f-0114-4d20-a520-374cfc7ec4c0.jpg?1783920252",
+     1
+    ],
+    [
+     "afc",
+     "202",
+     "2021",
+     "Forgotten Realms Commander",
+     1.81,
+     "https://cards.scryfall.io/normal/front/8/9/897a134e-7e61-4fe1-bbae-23ef1fe5c0cf.jpg?1783926175",
+     1
+    ],
+    [
+     "m20",
+     "223",
+     "2019",
+     "Core Set 2020",
+     1.3,
+     "https://cards.scryfall.io/normal/front/f/a/fa35b2b5-3e91-4a6c-90b1-8581b4ecaf8b.jpg?1783932945",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}",
+   "n": "Colossus Hammer",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Artifact — Equipment"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "plst",
+     "POR-59",
+     "2024",
+     "The List",
+     0.08,
+     "https://cards.scryfall.io/normal/front/5/0/50497c6b-bfbb-4b2e-8eb5-665c816520d4.jpg?1783910328",
+     0
+    ],
+    [
+     "dmr",
+     "58",
+     "2023",
+     "Dominaria Remastered",
+     0.08,
+     "https://cards.scryfall.io/normal/front/a/1/a1ef40d5-c287-4229-8059-3505d9f251ca.jpg?1783918492",
+     1
+    ],
+    [
+     "plst",
+     "VIS-37",
+     "2020",
+     "The List",
+     0.08,
+     "https://cards.scryfall.io/normal/front/7/a/7a56f2f5-d85a-490d-a765-ce5c30f3e572.jpg?1783929727",
+     0
+    ],
+    [
+     "plst",
+     "A25-64",
+     "2019",
+     "The List",
+     0.13,
+     "https://cards.scryfall.io/normal/front/0/a/0a767474-ba5a-4141-a926-a384bb1d3626.jpg?1783931818",
+     0
+    ],
+    [
+     "mh1",
+     "55",
+     "2019",
+     "Modern Horizons",
+     0.16,
+     "https://cards.scryfall.io/normal/front/5/e/5eaa4199-df9b-494a-af7a-2491e8b0ef70.jpg?1783933145",
+     1
+    ],
+    [
+     "a25",
+     "64",
+     "2018",
+     "Masters 25",
+     0.19,
+     "https://cards.scryfall.io/normal/front/9/f/9fac7b68-db59-4b38-80e6-fcba3e3c91bf.jpg?1783935176",
+     0
+    ],
+    [
+     "ema",
+     "59",
+     "2016",
+     "Eternal Masters",
+     0.05,
+     "https://cards.scryfall.io/normal/front/2/b/2b484714-e1bc-4acb-a925-ac5e80dc8f04.jpg?1783937612",
+     0
+    ],
+    [
+     "ddo",
+     "38",
+     "2015",
+     "Duel Decks: Elspeth vs. Kiora",
+     0.14,
+     "https://cards.scryfall.io/normal/front/2/a/2ae00721-4918-4999-bc3e-ff2531b42df3.jpg?1783938629",
+     0
+    ],
+    [
+     "jvc",
+     "8",
+     "2014",
+     "Duel Decks Anthology: Jace vs. Chandra",
+     0.17,
+     "https://cards.scryfall.io/normal/front/a/d/adc8be1e-37fa-49be-b556-f0b34b5034cd.jpg?1783938747",
+     0
+    ],
+    [
+     "dd2",
+     "8",
+     "2008",
+     "Duel Decks: Jace vs. Chandra",
+     0.1,
+     "https://cards.scryfall.io/normal/front/6/1/61f82f30-330b-4903-9d92-5d82c79ab546.jpg?1783942522",
+     0
+    ],
+    [
+     "pal02",
+     "2",
+     "2002",
+     "Arena League 2002",
+     null,
+     "https://cards.scryfall.io/normal/front/8/5/85cdce78-2c97-4078-88a8-5b82f5867c96.jpg?1783945173",
+     0
+    ],
+    [
+     "brb",
+     "40",
+     "1999",
+     "Battle Royale Box Set",
+     0.75,
+     "https://cards.scryfall.io/normal/front/8/f/8fca5d18-cd0b-4f13-9326-dd05e219693d.jpg?1783945890",
+     0
+    ],
+    [
+     "s99",
+     "41",
+     "1999",
+     "Starter 1999",
+     1.06,
+     "https://cards.scryfall.io/normal/front/a/7/a7a4a023-8867-4fb4-baf9-df7540b61725.jpg?1783946044",
+     0
+    ],
+    [
+     "wc98",
+     "bs37",
+     "1998",
+     "World Championship Decks 1998",
+     0.35,
+     "https://cards.scryfall.io/normal/front/0/e/0e5367c9-f548-418b-9fa9-da9d1f494877.jpg?1783946405",
+     0
+    ],
+    [
+     "wc97",
+     "pm37b",
+     "1997",
+     "World Championship Decks 1997",
+     0.32,
+     "https://cards.scryfall.io/normal/front/d/d/dda17b3a-07a8-42c5-b1f3-a21b92affe76.jpg?1783946698",
+     0
+    ],
+    [
+     "wc97",
+     "js37",
+     "1997",
+     "World Championship Decks 1997",
+     0.25,
+     "https://cards.scryfall.io/normal/front/2/9/29b5a194-7331-42e3-8e89-6936ac5c3727.jpg?1783946698",
+     0
+    ],
+    [
+     "por",
+     "59",
+     "1997",
+     "Portal",
+     0.53,
+     "https://cards.scryfall.io/normal/front/e/8/e835b618-83c1-46e2-b8bd-aec56f58ccfc.jpg?1783946838",
+     1
+    ],
+    [
+     "vis",
+     "37",
+     "1997",
+     "Visions",
+     0.33,
+     "https://cards.scryfall.io/normal/front/4/d/4dbf9bf9-75cd-4b25-a3a1-43b7e029700b.jpg?1783946999",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{U}",
+   "n": "Man-o'-War",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Jellyfish"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "plst",
+     "DDU-60",
+     "2024",
+     "The List",
+     0.1,
+     "https://cards.scryfall.io/normal/front/9/d/9d856fd5-6356-44e5-9523-8ec41d65277c.jpg?1783910325",
+     0
+    ],
+    [
+     "sld",
+     "676",
+     "2022",
+     "Secret Lair Drop",
+     2.77,
+     "https://cards.scryfall.io/normal/front/6/a/6ac01b7b-7f0c-44ce-a183-28b52dd09833.jpg?1783921950",
+     0
+    ],
+    [
+     "2xm",
+     "283",
+     "2020",
+     "Double Masters",
+     0.11,
+     "https://cards.scryfall.io/normal/front/0/8/088c801d-381f-403b-aeb7-fbbfafee99bf.jpg?1783930099",
+     1
+    ],
+    [
+     "ddu",
+     "60",
+     "2018",
+     "Duel Decks: Elves vs. Inventors",
+     0.21,
+     "https://cards.scryfall.io/normal/front/b/7/b76903b2-f8d2-4157-ad93-361eccc1a617.jpg?1783935066",
+     0
+    ],
+    [
+     "mma",
+     "212",
+     "2013",
+     "Modern Masters",
+     0.11,
+     "https://cards.scryfall.io/normal/front/a/3/a32a10d1-ca71-4cf3-9072-ee3a69c4885c.jpg?1783939959",
+     0
+    ],
+    [
+     "mrd",
+     "232",
+     "2003",
+     "Mirrodin",
+     0.29,
+     "https://cards.scryfall.io/normal/front/9/7/97b9bab9-12ee-4da5-9d53-d0b82d9279cd.jpg?1783944506",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}",
+   "n": "Pyrite Spellbomb",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Artifact"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "trc",
+     "507",
+     "2026",
+     "Star Trek Commander",
+     0.67,
+     "https://cards.scryfall.io/normal/front/7/e/7e8c867f-172f-4c17-9ca6-6b4aa853f525.jpg?1793197578",
+     1
+    ],
+    [
+     "frc",
+     "63",
+     "2026",
+     "Reality Fracture Commander",
+     0.62,
+     "https://cards.scryfall.io/normal/front/3/6/36bd614f-ab3b-4ad1-ab5c-a7ca0a641f32.jpg?1789599847",
+     1
+    ],
+    [
+     "msc",
+     "220",
+     "2026",
+     "Marvel Super Heroes Commander",
+     1.13,
+     "https://cards.scryfall.io/normal/front/c/c/ccacf88d-407d-465d-958a-1389b7d700e6.jpg?1783903211",
+     1
+    ],
+    [
+     "sld",
+     "2524",
+     "2026",
+     "Secret Lair Drop",
+     null,
+     "https://cards.scryfall.io/normal/front/e/2/e20eece9-ab5f-442a-8fd5-93b0a95cc340.jpg?1783903990",
+     0
+    ],
+    [
+     "fic",
+     "366",
+     "2025",
+     "Final Fantasy Commander",
+     1.28,
+     "https://cards.scryfall.io/normal/front/0/f/0f7b46ae-2cd4-407b-a97a-d112a5b6b86b.jpg?1783906232",
+     1
+    ],
+    [
+     "dsc",
+     "254",
+     "2024",
+     "Duskmourn: House of Horror Commander",
+     1.25,
+     "https://cards.scryfall.io/normal/front/d/a/daf69185-96cf-4523-be1d-1fe90fc63ab7.jpg?1783909583",
+     1
+    ],
+    [
+     "m3c",
+     "312",
+     "2024",
+     "Modern Horizons 3 Commander",
+     1.2,
+     "https://cards.scryfall.io/normal/front/7/a/7a49a3a6-1def-4847-b36a-0ccc82b54207.jpg?1783911343",
+     1
+    ],
+    [
+     "pip",
+     "776",
+     "2024",
+     "Fallout",
+     null,
+     "https://cards.scryfall.io/normal/front/8/1/8190e77f-05ff-4b24-9b09-60bc8d6a6577.jpg?1783912145",
+     0
+    ],
+    [
+     "pip",
+     "248",
+     "2024",
+     "Fallout",
+     1.68,
+     "https://cards.scryfall.io/normal/front/1/1/113410ff-d25e-4f25-a6c2-236bcf4c8486.jpg?1783912341",
+     1
+    ],
+    [
+     "who",
+     "843",
+     "2023",
+     "Doctor Who",
+     null,
+     "https://cards.scryfall.io/normal/front/1/3/13eee538-03b1-4faa-af73-5897b9f41a5d.jpg?1783914358",
+     0
+    ],
+    [
+     "who",
+     "252",
+     "2023",
+     "Doctor Who",
+     2.03,
+     "https://cards.scryfall.io/normal/front/3/f/3f1e2fad-0aab-4ead-9b25-509c83ad4a93.jpg?1783914588",
+     1
+    ],
+    [
+     "scd",
+     "282",
+     "2022",
+     "Starter Commander Decks",
+     2.32,
+     "https://cards.scryfall.io/normal/front/0/9/09d2ef86-06e5-4857-9a2e-570871573298.jpg?1783918613",
+     0
+    ],
+    [
+     "sld",
+     "1054",
+     "2022",
+     "Secret Lair Drop",
+     31.86,
+     "https://cards.scryfall.io/normal/front/7/3/73e85dab-5887-47bb-b5f2-fd11ff77ef91.jpg?1783920216",
+     0
+    ],
+    [
+     "40k",
+     "257★",
+     "2022",
+     "Warhammer 40,000 Commander",
+     null,
+     "https://cards.scryfall.io/normal/front/4/b/4b2861f8-6f9a-48fa-bd31-751ce7373b5e.jpg?1783920733",
+     0
+    ],
+    [
+     "40k",
+     "257",
+     "2022",
+     "Warhammer 40,000 Commander",
+     2.52,
+     "https://cards.scryfall.io/normal/front/2/8/2844e7be-32d2-41dd-9a03-eab9fd09bf14.jpg?1783920734",
+     0
+    ],
+    [
+     "afc",
+     "219",
+     "2021",
+     "Forgotten Realms Commander",
+     1.84,
+     "https://cards.scryfall.io/normal/front/f/a/fa6c62c7-8fd4-46f1-a7f4-fc6e74d34b35.jpg?1783926166",
+     1
+    ],
+    [
+     "e01",
+     "91",
+     "2017",
+     "Archenemy: Nicol Bolas",
+     2.92,
+     "https://cards.scryfall.io/normal/front/2/4/243253fb-5fca-401f-9363-c152a5943e13.jpg?1783936133",
+     0
+    ],
+    [
+     "mrd",
+     "255",
+     "2003",
+     "Mirrodin",
+     1.45,
+     "https://cards.scryfall.io/normal/front/e/1/e14011b3-56ce-4b93-833f-d8403809159c.jpg?1783944501",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}",
+   "n": "Talisman of Indulgence",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Artifact"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "pmkm",
+     "135s",
+     "2024",
+     "Murders at Karlov Manor Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/8/f/8fa6db76-0f7b-4172-a72b-6a4a843e5773.jpg?1783912685",
+     0
+    ],
+    [
+     "pmkm",
+     "135p",
+     "2024",
+     "Murders at Karlov Manor Promos",
+     0.34,
+     "https://cards.scryfall.io/normal/front/9/e/9e8692af-6cfe-4161-8741-f196a4d65881.jpg?1783912685",
+     0
+    ],
+    [
+     "mkm",
+     "350",
+     "2024",
+     "Murders at Karlov Manor",
+     0.26,
+     "https://cards.scryfall.io/normal/front/7/f/7fe8f3c6-934a-4819-8057-b8c80f2a8696.jpg?1783912792",
+     1
+    ],
+    [
+     "mkm",
+     "135",
+     "2024",
+     "Murders at Karlov Manor",
+     0.3,
+     "https://cards.scryfall.io/normal/front/5/5/5524b712-c67d-4d2e-9344-9e85a6ce3227.jpg?1783912878",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{R}",
+   "n": "Krenko, Baron of Tin Street",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Legendary Creature — Goblin"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "j25",
+     "239",
+     "2024",
+     "Foundations Jumpstart",
+     0.19,
+     "https://cards.scryfall.io/normal/front/5/8/584b96de-67ec-41e3-b8c3-3a90c5c657aa.jpg?1783908794",
+     1
+    ],
+    [
+     "bro",
+     "23",
+     "2022",
+     "The Brothers' War",
+     0.09,
+     "https://cards.scryfall.io/normal/front/c/2/c226656b-68d5-4df2-b313-a323a728c520.jpg?1783920125",
+     1
+    ],
+    [
+     "gdy",
+     "7",
+     "2022",
+     "Game Day Promos",
+     0.35,
+     "https://cards.scryfall.io/normal/front/2/9/29c63c32-ec2d-49fa-9c81-ab9e1abc8494.jpg?1783923551",
+     0
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{W}",
+   "n": "Recruitment Officer",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Human Soldier"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "inr",
+     "405",
+     "2025",
+     "Innistrad Remastered",
+     1.24,
+     "https://cards.scryfall.io/normal/front/1/c/1cd8c532-132d-4291-b111-8f1ff6064bf6.jpg?1783908006",
+     0
+    ],
+    [
+     "inr",
+     "182",
+     "2025",
+     "Innistrad Remastered",
+     0.26,
+     "https://cards.scryfall.io/normal/front/e/8/e8fe855c-fe94-4de7-a033-9892a9d6ee0e.jpg?1783908106",
+     0
+    ],
+    [
+     "j25",
+     "613",
+     "2024",
+     "Foundations Jumpstart",
+     0.37,
+     "https://cards.scryfall.io/normal/front/b/9/b9706fd5-04d2-4dff-9e59-ac822df5b7e0.jpg?1783908662",
+     1
+    ],
+    [
+     "plst",
+     "VOW-182",
+     "2024",
+     "The List",
+     0.23,
+     "https://cards.scryfall.io/normal/front/c/c/cc9e4323-50a7-4b6d-9bf4-6d5820c52261.jpg?1783910085",
+     0
+    ],
+    [
+     "dbl",
+     "449",
+     "2022",
+     "Innistrad: Double Feature",
+     0.67,
+     "https://cards.scryfall.io/normal/front/7/4/74053281-6581-4a8d-b8bd-4352c78b1de6.jpg?1783924192",
+     0
+    ],
+    [
+     "vow",
+     "308",
+     "2021",
+     "Innistrad: Crimson Vow",
+     0.41,
+     "https://cards.scryfall.io/normal/front/f/e/feda6bb3-ee22-489c-bcfd-52ef04841024.jpg?1783924759",
+     1
+    ],
+    [
+     "vow",
+     "182",
+     "2021",
+     "Innistrad: Crimson Vow",
+     0.58,
+     "https://cards.scryfall.io/normal/front/a/e/ae154e64-f626-45fb-bd52-840c1c27b2d3.jpg?1783924824",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{R}",
+   "n": "Voldaren Epicure",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Vampire"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "sld",
+     "2528",
+     "2026",
+     "Secret Lair Drop",
+     null,
+     "https://cards.scryfall.io/normal/front/2/1/21775491-53e7-4654-8d23-54d0acd89299.jpg?1783903987",
+     0
+    ],
+    [
+     "fca",
+     "39",
+     "2025",
+     "Final Fantasy: Through the Ages",
+     0.16,
+     "https://cards.scryfall.io/normal/front/6/8/686150d8-1d01-4c4f-8e4d-61ada78d6859.jpg?1783906384",
+     0
+    ],
+    [
+     "dsc",
+     "166",
+     "2024",
+     "Duskmourn: House of Horror Commander",
+     0.27,
+     "https://cards.scryfall.io/normal/front/9/1/912b94c9-7200-452d-940f-df0a7cceb377.jpg?1783909612",
+     1
+    ],
+    [
+     "clu",
+     "140",
+     "2024",
+     "Ravnica: Clue Edition",
+     0.18,
+     "https://cards.scryfall.io/normal/front/8/2/82494a9c-c9c4-4ef0-a9f5-1496d9595740.jpg?1783912538",
+     0
+    ],
+    [
+     "rvr",
+     "338",
+     "2024",
+     "Ravnica Remastered",
+     0.34,
+     "https://cards.scryfall.io/normal/front/d/e/de6d3994-17e0-4d04-a34d-667233f86ad8.jpg?1783913225",
+     1
+    ],
+    [
+     "rvr",
+     "117",
+     "2024",
+     "Ravnica Remastered",
+     0.31,
+     "https://cards.scryfall.io/normal/front/c/8/c8ccd3d9-e824-4174-b2f8-206742dc343a.jpg?1783913312",
+     1
+    ],
+    [
+     "clb",
+     "802",
+     "2022",
+     "Commander Legends: Battle for Baldur's Gate",
+     0.33,
+     "https://cards.scryfall.io/normal/front/7/0/7034ff11-f7c7-4f33-be89-491ffec84833.jpg?1783922418",
+     1
+    ],
+    [
+     "afc",
+     "131",
+     "2021",
+     "Forgotten Realms Commander",
+     0.32,
+     "https://cards.scryfall.io/normal/front/3/5/351de611-2162-4d3e-9080-ad29fb300243.jpg?1783926203",
+     1
+    ],
+    [
+     "plst",
+     "RNA-107",
+     "2020",
+     "The List",
+     0.32,
+     "https://cards.scryfall.io/normal/front/6/0/60ae69dd-d0a0-40aa-ac8f-081d2a015928.jpg?1783929688",
+     0
+    ],
+    [
+     "prna",
+     "107",
+     "2019",
+     "Ravnica Allegiance Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/f/2/f2ee6661-e63e-4fba-8da1-70a485097401.jpg?1783933591",
+     0
+    ],
+    [
+     "rna",
+     "107",
+     "2019",
+     "Ravnica Allegiance",
+     0.25,
+     "https://cards.scryfall.io/normal/front/9/2/9287b848-2aeb-4c70-ac4a-acafb871b7a4.jpg?1783933679",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{R}",
+   "n": "Light Up the Stage",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Sorcery"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "msc",
+     "149",
+     "2026",
+     "Marvel Super Heroes Commander",
+     0.14,
+     "https://cards.scryfall.io/normal/front/1/a/1a297bae-f259-4fc7-b76a-285f972d69e3.jpg?1783903240",
+     1
+    ],
+    [
+     "soc",
+     "194",
+     "2026",
+     "Secrets of Strixhaven Commander",
+     0.2,
+     "https://cards.scryfall.io/normal/front/c/3/c3acd528-c46c-4fa5-9038-8f821ba49014.jpg?1783903790",
+     1
+    ],
+    [
+     "tdc",
+     "150",
+     "2025",
+     "Tarkir: Dragonstorm Commander",
+     0.1,
+     "https://cards.scryfall.io/normal/front/2/d/2d93b071-d303-4892-bac4-77a75eaa91a1.jpg?1783907107",
+     1
+    ],
+    [
+     "j25",
+     "304",
+     "2024",
+     "Foundations Jumpstart",
+     0.14,
+     "https://cards.scryfall.io/normal/front/9/4/94cf6cd6-580e-4d9a-bd18-1a4b194bf238.jpg?1783908773",
+     1
+    ],
+    [
+     "mh3",
+     "268",
+     "2024",
+     "Modern Horizons 3",
+     0.1,
+     "https://cards.scryfall.io/normal/front/0/f/0f33818e-6f6e-47a9-ae5d-406bdd47b292.jpg?1783911216",
+     1
+    ],
+    [
+     "otc",
+     "94",
+     "2024",
+     "Outlaws of Thunder Junction Commander",
+     0.16,
+     "https://cards.scryfall.io/normal/front/6/b/6bb58d70-8944-4507-aeca-6b3d5f792a91.jpg?1783911943",
+     1
+    ],
+    [
+     "mkc",
+     "100",
+     "2024",
+     "Murders at Karlov Manor Commander",
+     0.2,
+     "https://cards.scryfall.io/normal/front/4/2/42ea52a4-15fa-4243-ae27-cd293bd176e7.jpg?1783913019",
+     1
+    ],
+    [
+     "cmm",
+     "86",
+     "2023",
+     "Commander Masters",
+     0.1,
+     "https://cards.scryfall.io/normal/front/0/1/01479ce7-4617-4c7c-93f2-cf8c9c5e1dac.jpg?1783915701",
+     1
+    ],
+    [
+     "ltc",
+     "188",
+     "2023",
+     "Tales of Middle-earth Commander",
+     0.23,
+     "https://cards.scryfall.io/normal/front/8/0/801d2482-f35a-4155-9925-335d5f4adfd9.jpg?1783915950",
+     1
+    ],
+    [
+     "dmr",
+     "46",
+     "2023",
+     "Dominaria Remastered",
+     0.13,
+     "https://cards.scryfall.io/normal/front/d/1/d1d675e0-0e79-4f90-b3d7-d4bfaedd4719.jpg?1783918496",
+     1
+    ],
+    [
+     "scd",
+     "46",
+     "2022",
+     "Starter Commander Decks",
+     0.23,
+     "https://cards.scryfall.io/normal/front/2/7/274ceb53-07a4-4def-bbbd-ac48ff4c7eec.jpg?1783918724",
+     0
+    ],
+    [
+     "2x2",
+     "44",
+     "2022",
+     "Double Masters 2022",
+     0.08,
+     "https://cards.scryfall.io/normal/front/9/0/90296536-a56d-482e-8548-132a99894bde.jpg?1783921920",
+     1
+    ],
+    [
+     "ncc",
+     "218",
+     "2022",
+     "New Capenna Commander",
+     0.13,
+     "https://cards.scryfall.io/normal/front/6/4/64904c29-e0e4-4ecd-af0a-89a820899108.jpg?1783923283",
+     1
+    ],
+    [
+     "plst",
+     "EMA-45",
+     "2019",
+     "The List",
+     0.14,
+     "https://cards.scryfall.io/normal/front/7/b/7b576264-da33-4272-98cf-70d1af1105b1.jpg?1783932322",
+     0
+    ],
+    [
+     "c19",
+     "83",
+     "2019",
+     "Commander 2019",
+     0.09,
+     "https://cards.scryfall.io/normal/front/7/a/7a7a6d2d-be31-474b-811d-3802e32f3768.jpg?1783932782",
+     1
+    ],
+    [
+     "ema",
+     "45",
+     "2016",
+     "Eternal Masters",
+     0.15,
+     "https://cards.scryfall.io/normal/front/8/2/821cc8b6-eb2e-4441-8d88-c54cb44ab024.jpg?1783937617",
+     0
+    ],
+    [
+     "c13",
+     "38",
+     "2013",
+     "Commander 2013",
+     0.17,
+     "https://cards.scryfall.io/normal/front/9/5/952800af-f52c-44bf-a98b-51c5f8142dc9.jpg?1783939684",
+     1
+    ],
+    [
+     "ddh",
+     "65",
+     "2011",
+     "Duel Decks: Ajani vs. Nicol Bolas",
+     0.19,
+     "https://cards.scryfall.io/normal/front/9/8/98d709ea-ca38-4056-816b-2a7d0a960296.jpg?1783941010",
+     1
+    ],
+    [
+     "f07",
+     "2",
+     "2007",
+     "Friday Night Magic 2007",
+     null,
+     "https://cards.scryfall.io/normal/front/2/2/221921d9-34d8-420a-be5e-6b4468e703fa.jpg?1783943179",
+     0
+    ],
+    [
+     "wc03",
+     "dz36",
+     "2003",
+     "World Championship Decks 2003",
+     0.27,
+     "https://cards.scryfall.io/normal/front/d/1/d1c578c6-9c18-421f-951c-3dd04a06273e.jpg?1783944591",
+     0
+    ],
+    [
+     "wc03",
+     "dh36sb",
+     "2003",
+     "World Championship Decks 2003",
+     null,
+     "https://cards.scryfall.io/normal/front/6/c/6c0224c2-255e-4fc1-9e55-5942bc3e3364.jpg?1783944592",
+     0
+    ],
+    [
+     "wc03",
+     "dh36",
+     "2003",
+     "World Championship Decks 2003",
+     0.61,
+     "https://cards.scryfall.io/normal/front/a/7/a76c4fdf-a0ba-4e78-a939-1b03bfc05992.jpg?1783944592",
+     0
+    ],
+    [
+     "wc02",
+     "shh36",
+     "2002",
+     "World Championship Decks 2002",
+     0.63,
+     "https://cards.scryfall.io/normal/front/9/2/9288a7d7-63bd-480d-90af-76da95c7e221.jpg?1783945014",
+     0
+    ],
+    [
+     "wc02",
+     "cr36",
+     "2002",
+     "World Championship Decks 2002",
+     0.45,
+     "https://cards.scryfall.io/normal/front/f/b/fb548f1e-3077-4ad1-8c52-ec303ede18d2.jpg?1783945014",
+     0
+    ],
+    [
+     "tor",
+     "36",
+     "2002",
+     "Torment",
+     0.98,
+     "https://cards.scryfall.io/normal/front/0/1/01e3c2e9-d8df-4a7a-be86-7be8c6254fa2.jpg?1783945162",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{3}{U}",
+   "n": "Deep Analysis",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Sorcery"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "hob",
+     "321",
+     "2026",
+     "The Hobbit",
+     null,
+     "https://cards.scryfall.io/normal/front/1/a/1aaf8a8a-1032-4ee5-9c18-2debb40ec561.jpg?1787477948",
+     1
+    ],
+    [
+     "hob",
+     "104",
+     "2026",
+     "The Hobbit",
+     0.28,
+     "https://cards.scryfall.io/normal/front/3/d/3d5f35ff-4146-4844-9da5-031461cc8c05.jpg?1784673451",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{R}",
+   "n": "The Misty Mountains Cold",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Enchantment — Saga"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "plci",
+     "122s",
+     "2023",
+     "The Lost Caverns of Ixalan Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/f/7/f7c41149-0e78-4195-a563-ddc887f2b5ae.jpg?1783913540",
+     0
+    ],
+    [
+     "plci",
+     "122p",
+     "2023",
+     "The Lost Caverns of Ixalan Promos",
+     0.37,
+     "https://cards.scryfall.io/normal/front/4/b/4bdd31d0-4d90-4a8b-8b4d-f0b71f7db112.jpg?1783913542",
+     0
+    ],
+    [
+     "lci",
+     "370",
+     "2023",
+     "The Lost Caverns of Ixalan",
+     0.89,
+     "https://cards.scryfall.io/normal/front/d/8/d8754c3b-2deb-45af-9024-1f070496b45b.jpg?1783913681",
+     1
+    ],
+    [
+     "lci",
+     "122",
+     "2023",
+     "The Lost Caverns of Ixalan",
+     0.33,
+     "https://cards.scryfall.io/normal/front/5/3/5319c0b1-de54-492a-bdea-85a5a75d693e.jpg?1783913771",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{B}",
+   "n": "Stalactite Stalker",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Goblin Rogue"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "trc",
+     "575",
+     "2026",
+     "Star Trek Commander",
+     0.94,
+     "https://cards.scryfall.io/normal/front/e/0/e0747d8a-c878-496f-bdb0-0dddae536e7c.jpg?1793021401",
+     1
+    ],
+    [
+     "trc",
+     "415",
+     "2026",
+     "Star Trek Commander",
+     3.06,
+     "https://cards.scryfall.io/normal/front/7/a/7ade2c4c-c427-4092-a5ee-1a6f34cc9836.jpg?1793101356",
+     1
+    ],
+    [
+     "frc",
+     "87",
+     "2026",
+     "Reality Fracture Commander",
+     0.76,
+     "https://cards.scryfall.io/normal/front/e/8/e8b05f37-815f-4854-bf82-ca544ca67532.jpg?1789599935",
+     1
+    ],
+    [
+     "plst",
+     "BRO-267",
+     "2026",
+     "The List",
+     0.76,
+     "https://cards.scryfall.io/normal/front/9/0/904f3dc9-8935-4982-be62-6d5d5dd79b97.jpg?1793497457",
+     0
+    ],
+    [
+     "fic",
+     "439",
+     "2025",
+     "Final Fantasy Commander",
+     1.44,
+     "https://cards.scryfall.io/normal/front/c/2/c219a41a-d5f4-42f3-841c-2518be583198.jpg?1783906202",
+     1
+    ],
+    [
+     "drc",
+     "181",
+     "2025",
+     "Aetherdrift Commander",
+     1.31,
+     "https://cards.scryfall.io/normal/front/a/c/ac17bee2-5b9f-4b8f-8647-e44d9175e055.jpg?1783907693",
+     1
+    ],
+    [
+     "dsc",
+     "321",
+     "2024",
+     "Duskmourn: House of Horror Commander",
+     1.3,
+     "https://cards.scryfall.io/normal/front/5/e/5e50c8d5-6b22-4fc6-87ea-3d7d77ced17f.jpg?1783909555",
+     1
+    ],
+    [
+     "m3c",
+     "400",
+     "2024",
+     "Modern Horizons 3 Commander",
+     1.22,
+     "https://cards.scryfall.io/normal/front/5/0/5045f269-d931-4786-b7aa-4e0b1db1cd26.jpg?1783911313",
+     1
+    ],
+    [
+     "otc",
+     "338",
+     "2024",
+     "Outlaws of Thunder Junction Commander",
+     2.26,
+     "https://cards.scryfall.io/normal/front/1/d/1dbe5187-efdc-496a-aa52-020016ace47a.jpg?1783911864",
+     1
+    ],
+    [
+     "ltc",
+     "342",
+     "2023",
+     "Tales of Middle-earth Commander",
+     2.03,
+     "https://cards.scryfall.io/normal/front/4/4/44832720-67b3-48ca-9460-807a6f1931a5.jpg?1783915854",
+     1
+    ],
+    [
+     "pbro",
+     "267s",
+     "2022",
+     "The Brothers' War Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/a/6/a60adde8-846a-452f-9b8a-66312bf83647.jpg?1783919801",
+     0
+    ],
+    [
+     "pbro",
+     "267p",
+     "2022",
+     "The Brothers' War Promos",
+     2.92,
+     "https://cards.scryfall.io/normal/front/3/3/338d42e1-c149-4624-b701-25f2eb1721a0.jpg?1783919802",
+     0
+    ],
+    [
+     "bro",
+     "300",
+     "2022",
+     "The Brothers' War",
+     4.42,
+     "https://cards.scryfall.io/normal/front/4/b/4b4fa784-010d-4b27-9e35-43ad78e1ed5e.jpg?1783919991",
+     1
+    ],
+    [
+     "bro",
+     "267",
+     "2022",
+     "The Brothers' War",
+     2.1,
+     "https://cards.scryfall.io/normal/front/e/b/eb52820c-8660-4c4a-bb64-5b2fc580b6a3.jpg?1783920004",
+     1
+    ],
+    [
+     "cm2",
+     "275",
+     "2018",
+     "Commander Anthology Volume II",
+     2.59,
+     "https://cards.scryfall.io/normal/front/9/b/9b411380-878e-4f96-b9db-85bb3dec55d1.jpg?1783934676",
+     0
+    ],
+    [
+     "c16",
+     "335",
+     "2016",
+     "Commander 2016",
+     1.76,
+     "https://cards.scryfall.io/normal/front/3/5/351bc970-edd0-49b6-bd5d-3109b96f51d6.jpg?1783937020",
+     1
+    ],
+    [
+     "10e",
+     "362",
+     "2007",
+     "Tenth Edition",
+     4.37,
+     "https://cards.scryfall.io/normal/front/8/c/8c298bf7-2514-43d4-a285-1386d6ba0835.jpg?1783942974",
+     1
+    ],
+    [
+     "9ed",
+     "326★",
+     "2005",
+     "Ninth Edition",
+     null,
+     "https://cards.scryfall.io/normal/front/5/2/52900300-dc28-4c2e-adfe-94c4de81ab02.jpg?1783943884",
+     0
+    ],
+    [
+     "9ed",
+     "326",
+     "2005",
+     "Ninth Edition",
+     3.18,
+     "https://cards.scryfall.io/normal/front/b/e/be9395fc-ad8a-494a-a5bc-fea3f55b0e2c.jpg?1783943881",
+     1
+    ],
+    [
+     "wc02",
+     "cr350",
+     "2002",
+     "World Championship Decks 2002",
+     3.81,
+     "https://cards.scryfall.io/normal/front/f/f/ff9d13ab-f730-46f9-8164-d465e4245e1f.jpg?1783944986",
+     0
+    ],
+    [
+     "dkm",
+     "41",
+     "2001",
+     "Deckmasters",
+     7.95,
+     "https://cards.scryfall.io/normal/front/f/d/fd57fe1d-257a-4440-92e5-604c830a5af6.jpg?1783945180",
+     0
+    ],
+    [
+     "wc01",
+     "ar350",
+     "2001",
+     "World Championship Decks 2001",
+     3.52,
+     "https://cards.scryfall.io/normal/front/7/f/7f9df5cb-af3f-42b1-b88d-1747e020e6c9.jpg?1783945285",
+     0
+    ],
+    [
+     "7ed",
+     "350★",
+     "2001",
+     "Seventh Edition",
+     null,
+     "https://cards.scryfall.io/normal/front/a/8/a8f22de9-7cdb-464f-9354-61c5aa858c7a.jpg?1783945362",
+     0
+    ],
+    [
+     "7ed",
+     "350",
+     "2001",
+     "Seventh Edition",
+     6.3,
+     "https://cards.scryfall.io/normal/front/1/b/1b496660-5a5d-4dec-93ca-60e6b1286221.jpg?1783945360",
+     1
+    ],
+    [
+     "6ed",
+     "330",
+     "1999",
+     "Classic Sixth Edition",
+     7.63,
+     "https://cards.scryfall.io/normal/front/1/4/142dd41a-0e98-41d7-9de9-63cda1cf8915.jpg?1783946138",
+     1
+    ],
+    [
+     "wc98",
+     "bs362",
+     "1998",
+     "World Championship Decks 1998",
+     4.18,
+     "https://cards.scryfall.io/normal/front/2/5/25337254-6b46-40cb-9949-bf043334b748.jpg?1783946384",
+     0
+    ],
+    [
+     "wc97",
+     "js426",
+     "1997",
+     "World Championship Decks 1997",
+     5.07,
+     "https://cards.scryfall.io/normal/front/3/6/360aa59f-c2bc-48e5-972c-8ab66049fa58.jpg?1783946681",
+     0
+    ],
+    [
+     "5ed",
+     "426",
+     "1997",
+     "Fifth Edition",
+     6.27,
+     "https://cards.scryfall.io/normal/front/b/e/be9efd79-1b1d-4e02-8922-0154ad20e4d4.jpg?1783946867",
+     1
+    ],
+    [
+     "ice",
+     "362",
+     "1995",
+     "Ice Age",
+     27.57,
+     "https://cards.scryfall.io/normal/front/9/2/92369d7e-5e5a-46f9-bb31-c57d62410283.jpg?1783947450",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "",
+   "n": "Underground River",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Land"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "dbl",
+     "352",
+     "2022",
+     "Innistrad: Double Feature",
+     0.21,
+     "https://cards.scryfall.io/normal/front/a/8/a8de9c28-2291-4ae1-a886-aef359c7b5a8.jpg?1783924259",
+     0
+    ],
+    [
+     "vow",
+     "333",
+     "2021",
+     "Innistrad: Crimson Vow",
+     0.46,
+     "https://cards.scryfall.io/normal/front/b/1/b1ed095e-6b77-4262-a2fa-d04dde96f9e4.jpg?1783924746",
+     1
+    ],
+    [
+     "vow",
+     "85",
+     "2021",
+     "Innistrad: Crimson Vow",
+     0.26,
+     "https://cards.scryfall.io/normal/front/1/e/1ea179e9-9c0d-46c1-9ee8-60be68e1f79c.jpg?1783924880",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{U}",
+   "n": "Thirst for Discovery",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Instant"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "slc",
+     "2001",
+     "2022",
+     "Secret Lair Countdown",
+     0.57,
+     "https://cards.scryfall.io/normal/front/8/4/8476adaa-fd09-41c3-beda-0e2d654cb204.jpg?1783920231",
+     0
+    ],
+    [
+     "plst",
+     "DDD-5",
+     "2019",
+     "The List",
+     0.23,
+     "https://cards.scryfall.io/normal/front/7/8/78d5f47a-47fd-4bf9-b4ff-36966f506afe.jpg?1783932445",
+     0
+    ],
+    [
+     "uma",
+     "194",
+     "2018",
+     "Ultimate Masters",
+     0.2,
+     "https://cards.scryfall.io/normal/front/4/d/4d5be4ab-f85a-4272-ac08-99cb0105eb11.jpg?1783933780",
+     0
+    ],
+    [
+     "gvl",
+     "5",
+     "2014",
+     "Duel Decks Anthology: Garruk vs. Liliana",
+     0.32,
+     "https://cards.scryfall.io/normal/front/2/0/20644b9f-6019-4514-a04f-ff4e8a64a2e9.jpg?1783938762",
+     0
+    ],
+    [
+     "ddd",
+     "5",
+     "2009",
+     "Duel Decks: Garruk vs. Liliana",
+     0.22,
+     "https://cards.scryfall.io/normal/front/5/a/5a80d20f-3e86-47bc-a657-944355db0f73.jpg?1783942108",
+     0
+    ],
+    [
+     "f06",
+     "6",
+     "2006",
+     "Friday Night Magic 2006",
+     null,
+     "https://cards.scryfall.io/normal/front/0/5/0558a53a-e05b-4eb8-9c48-519f3e6bb13c.jpg?1783943570",
+     0
+    ],
+    [
+     "wc03",
+     "dh283",
+     "2003",
+     "World Championship Decks 2003",
+     0.71,
+     "https://cards.scryfall.io/normal/front/c/c/cc86a296-f451-4d25-80f3-7824da46910b.jpg?1783944574",
+     0
+    ],
+    [
+     "wc02",
+     "shh283",
+     "2002",
+     "World Championship Decks 2002",
+     0.47,
+     "https://cards.scryfall.io/normal/front/b/c/bc7cca9e-6e07-4826-a782-ed114f45d727.jpg?1783945001",
+     0
+    ],
+    [
+     "wc02",
+     "rl283",
+     "2002",
+     "World Championship Decks 2002",
+     0.57,
+     "https://cards.scryfall.io/normal/front/f/9/f9e8e6f2-6dce-4bbe-8aea-82ac289049a3.jpg?1783945001",
+     0
+    ],
+    [
+     "wc02",
+     "bk283",
+     "2002",
+     "World Championship Decks 2002",
+     0.84,
+     "https://cards.scryfall.io/normal/front/e/6/e6273be2-c515-4183-a8d3-23de64d99365.jpg?1783945001",
+     0
+    ],
+    [
+     "ody",
+     "283",
+     "2001",
+     "Odyssey",
+     0.88,
+     "https://cards.scryfall.io/normal/front/5/b/5bb8dd5c-a79a-4afc-80b2-64645bb17a34.jpg?1783945208",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{G}",
+   "n": "Wild Mongrel",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Dog"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "inr",
+     "301",
+     "2025",
+     "Innistrad Remastered",
+     0.7,
+     "https://cards.scryfall.io/normal/front/4/b/4b03e3d4-aa62-428b-9f99-3ed93506defa.jpg?1783908047",
+     0
+    ],
+    [
+     "inr",
+     "45",
+     "2025",
+     "Innistrad Remastered",
+     0.23,
+     "https://cards.scryfall.io/normal/front/0/8/08a5007f-06a0-40fa-a252-c38baa6b5c6f.jpg?1783908171",
+     0
+    ],
+    [
+     "cmm",
+     "66",
+     "2023",
+     "Commander Masters",
+     0.12,
+     "https://cards.scryfall.io/normal/front/2/9/299cc386-2ed5-4504-9ba6-17a52e0c9a0c.jpg?1783915709",
+     1
+    ],
+    [
+     "j22",
+     "255",
+     "2022",
+     "Jumpstart 2022",
+     0.25,
+     "https://cards.scryfall.io/normal/front/9/b/9b65852b-b748-4263-a5aa-7a44e891c582.jpg?1783919080",
+     1
+    ],
+    [
+     "prcq",
+     "3",
+     "2022",
+     "Regional Championship Qualifiers 2022",
+     0.94,
+     "https://cards.scryfall.io/normal/front/e/8/e8233004-6d69-44a7-bf21-f13a5e146a1f.jpg?1783921001",
+     0
+    ],
+    [
+     "tsr",
+     "305",
+     "2021",
+     "Time Spiral Remastered",
+     0.94,
+     "https://cards.scryfall.io/normal/front/e/c/ec18fa41-6948-4d94-8dcc-31fb63fb53ec.jpg?1787742074",
+     1
+    ],
+    [
+     "2xm",
+     "35",
+     "2020",
+     "Double Masters",
+     0.18,
+     "https://cards.scryfall.io/normal/front/2/b/2be39749-ad6f-4160-99eb-c677eee7f1b2.jpg?1783930206",
+     1
+    ],
+    [
+     "plst",
+     "SOI-44",
+     "2019",
+     "The List",
+     0.38,
+     "https://cards.scryfall.io/normal/front/0/9/09110c28-299e-4f97-81f5-af3d51f0aef9.jpg?1783932326",
+     0
+    ],
+    [
+     "soi",
+     "44",
+     "2016",
+     "Shadows over Innistrad",
+     0.09,
+     "https://cards.scryfall.io/normal/front/d/1/d140c3b7-ca78-483d-baeb-307b624fea8b.jpg?1783937806",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{W}",
+   "n": "Thraben Inspector",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Human Soldier"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "soc",
+     "323",
+     "2026",
+     "Secrets of Strixhaven Commander",
+     0.42,
+     "https://cards.scryfall.io/normal/front/3/7/372d0c0b-439c-413f-aac4-5174c75aadb0.jpg?1783903748",
+     0
+    ],
+    [
+     "tdc",
+     "299",
+     "2025",
+     "Tarkir: Dragonstorm Commander",
+     0.43,
+     "https://cards.scryfall.io/normal/front/1/5/15e291f4-068a-441c-8b43-05055199aca4.jpg?1783907024",
+     1
+    ],
+    [
+     "lcc",
+     "279",
+     "2023",
+     "The Lost Caverns of Ixalan Commander",
+     0.61,
+     "https://cards.scryfall.io/normal/front/8/5/85159701-bc58-4d40-9c10-84cbe8099b75.jpg?1783913847",
+     1
+    ],
+    [
+     "pstx",
+     "214s",
+     "2021",
+     "Strixhaven: School of Mages Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/7/3/73b59968-de15-4173-a863-5933529b0efa.jpg?1783927128",
+     0
+    ],
+    [
+     "pstx",
+     "214p",
+     "2021",
+     "Strixhaven: School of Mages Promos",
+     1.1,
+     "https://cards.scryfall.io/normal/front/d/f/dfaf984e-c4a7-48c9-83bf-05d568baf8b5.jpg?1783927131",
+     0
+    ],
+    [
+     "stx",
+     "348",
+     "2021",
+     "Strixhaven: School of Mages",
+     3.67,
+     "https://cards.scryfall.io/normal/front/8/f/8ffb6717-93f5-4774-9cc3-29b883b144b5.jpg?1783927229",
+     1
+    ],
+    [
+     "stx",
+     "214",
+     "2021",
+     "Strixhaven: School of Mages",
+     0.74,
+     "https://cards.scryfall.io/normal/front/8/6/866b7fd4-86e3-4b42-b1ea-33bad0db1f9f.jpg?1783927301",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{U}{R}",
+   "n": "Prismari Command",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Instant"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "who",
+     "926",
+     "2023",
+     "Doctor Who",
+     null,
+     "https://cards.scryfall.io/normal/front/6/5/653b9e87-9230-4f96-bf60-d6be6b150e7a.jpg?1783914332",
+     0
+    ],
+    [
+     "who",
+     "619",
+     "2023",
+     "Doctor Who",
+     null,
+     "https://cards.scryfall.io/normal/front/a/a/aa8f1fd2-ada7-40b7-99bf-73f0e38d71db.jpg?1783914432",
+     0
+    ],
+    [
+     "who",
+     "335",
+     "2023",
+     "Doctor Who",
+     2.14,
+     "https://cards.scryfall.io/normal/front/c/d/cd853b51-906f-49ef-a21e-5716317af8fc.jpg?1783914564",
+     0
+    ],
+    [
+     "who",
+     "14",
+     "2023",
+     "Doctor Who",
+     0.78,
+     "https://cards.scryfall.io/normal/front/4/1/414bdd33-549d-4690-917c-ea48decffbbb.jpg?1783914681",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{W}",
+   "n": "Barbara Wright",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Legendary Creature — Human Advisor"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "2x2",
+     "496",
+     "2022",
+     "Double Masters 2022",
+     null,
+     "https://cards.scryfall.io/normal/front/b/7/b761b353-1c72-49f9-8c77-3b47ff5c3c4f.jpg?1783921715",
+     1
+    ],
+    [
+     "2x2",
+     "213",
+     "2022",
+     "Double Masters 2022",
+     0.36,
+     "https://cards.scryfall.io/normal/front/6/d/6d779966-4bd4-4315-8b45-d3a4492f2bb2.jpg?1783921834",
+     1
+    ],
+    [
+     "ddl",
+     "3",
+     "2013",
+     "Duel Decks: Heroes vs. Monsters",
+     0.31,
+     "https://cards.scryfall.io/normal/front/6/a/6add511b-1931-4e4e-9a4c-083bc5ff2bc2.jpg?1783939866",
+     0
+    ],
+    [
+     "mma",
+     "189",
+     "2013",
+     "Modern Masters",
+     0.55,
+     "https://cards.scryfall.io/normal/front/2/0/2019a4dd-a2cb-47a0-a1d5-da40d42013f3.jpg?1783939965",
+     0
+    ],
+    [
+     "pd2",
+     "5",
+     "2010",
+     "Premium Deck Series: Fire and Lightning",
+     null,
+     "https://cards.scryfall.io/normal/front/9/a/9a7dd9d7-7b7c-46b9-b78d-7c39d656cfb0.jpg?1783941575",
+     0
+    ],
+    [
+     "peve",
+     "139★",
+     "2008",
+     "Eventide Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/3/b/3b2866a9-9f44-410c-8132-9d9822253332.jpg?1783942653",
+     0
+    ],
+    [
+     "eve",
+     "139",
+     "2008",
+     "Eventide",
+     0.64,
+     "https://cards.scryfall.io/normal/front/0/d/0da69523-cece-425a-b08a-fb27fac29374.jpg?1783942664",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{R/W}",
+   "n": "Figure of Destiny",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Kithkin"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "blc",
+     "185",
+     "2024",
+     "Bloomburrow Commander",
+     0.18,
+     "https://cards.scryfall.io/normal/front/2/0/202011d5-755e-497b-b4a7-f2b6e6a0b464.jpg?1783910678",
+     1
+    ],
+    [
+     "mh2",
+     "399",
+     "2021",
+     "Modern Horizons 2",
+     0.21,
+     "https://cards.scryfall.io/normal/front/e/b/eb8595c6-5237-4ed1-98e4-8615bb0eb8e1.jpg?1783926734",
+     1
+    ],
+    [
+     "mh2",
+     "95",
+     "2021",
+     "Modern Horizons 2",
+     0.16,
+     "https://cards.scryfall.io/normal/front/9/8/9851f290-f502-49f8-9b48-67f7966d4e34.jpg?1783926858",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{B}",
+   "n": "Nested Shambler",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Zombie"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "mb2",
+     "53",
+     "2024",
+     "Mystery Booster 2",
+     0.13,
+     "https://cards.scryfall.io/normal/front/d/b/db1258d6-c5af-4c3a-aa9c-ce318483a847.jpg?1783910604",
+     0
+    ],
+    [
+     "tsr",
+     "151",
+     "2021",
+     "Time Spiral Remastered",
+     0.25,
+     "https://cards.scryfall.io/normal/front/5/f/5f28d4a2-6c75-44c2-93ac-e7159c1c623f.jpg?1783927805",
+     1
+    ],
+    [
+     "sld",
+     "98",
+     "2020",
+     "Secret Lair Drop",
+     12.13,
+     "https://cards.scryfall.io/normal/front/7/d/7d8adb0c-a322-4447-bf2e-7a74e3b735c4.jpg?1783929770",
+     0
+    ],
+    [
+     "plst",
+     "MM3-88",
+     "2019",
+     "The List",
+     0.2,
+     "https://cards.scryfall.io/normal/front/5/9/59d496d2-ad60-4e8f-a02c-66d80053317f.jpg?1783931890",
+     0
+    ],
+    [
+     "mm3",
+     "88",
+     "2017",
+     "Modern Masters 2017",
+     0.21,
+     "https://cards.scryfall.io/normal/front/3/d/3d7313d3-e6fb-4e82-b558-5fcfd5b71177.jpg?1783936650",
+     0
+    ],
+    [
+     "f12",
+     "5",
+     "2012",
+     "Friday Night Magic 2012",
+     null,
+     "https://cards.scryfall.io/normal/front/d/0/d08c024a-ccab-487a-b97c-d44616cf3146.jpg?1783940868",
+     0
+    ],
+    [
+     "isd",
+     "127",
+     "2011",
+     "Innistrad",
+     0.23,
+     "https://cards.scryfall.io/normal/front/e/5/e5e7b966-7c5b-44e6-a6df-4bd7af4edaa9.jpg?1783940944",
+     1
+    ],
+    [
+     "tsp",
+     "143",
+     "2006",
+     "Time Spiral",
+     0.24,
+     "https://cards.scryfall.io/normal/front/8/9/89cbad1f-4f16-4d5f-a485-5bf950565216.jpg?1783943225",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{R}",
+   "n": "Ancient Grudge",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Instant"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "sld",
+     "1108",
+     "2022",
+     "Secret Lair Drop",
+     5.29,
+     "https://cards.scryfall.io/normal/front/8/5/85397a1d-1fd1-4ca1-a1fc-f32e3a063c81.jpg?1783919212",
+     0
+    ],
+    [
+     "plst",
+     "OGW-157",
+     "2019",
+     "The List",
+     0.81,
+     "https://cards.scryfall.io/normal/front/c/f/cf8229a3-a65e-4e9c-beb6-5752de53eb56.jpg?1783932040",
+     0
+    ],
+    [
+     "ogw",
+     "157",
+     "2016",
+     "Oath of the Gatewatch",
+     0.44,
+     "https://cards.scryfall.io/normal/front/9/4/9473fe01-83f6-4432-ab01-f7953d2ca904.jpg?1783937896",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{W}{U}",
+   "n": "Reflector Mage",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Human Wizard"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "sld",
+     "7132",
+     "2026",
+     "Secret Lair Drop",
+     null,
+     "https://cards.scryfall.io/normal/front/a/a/aa54f607-8735-4082-93cd-519509a744c2.jpg?1792855546",
+     0
+    ],
+    [
+     "inr",
+     "336",
+     "2025",
+     "Innistrad Remastered",
+     0.33,
+     "https://cards.scryfall.io/normal/front/f/1/f1f374f7-5d0c-4965-97f0-cfc80f22b039.jpg?1783908031",
+     0
+    ],
+    [
+     "inr",
+     "15",
+     "2025",
+     "Innistrad Remastered",
+     0.09,
+     "https://cards.scryfall.io/normal/front/7/c/7cd21530-ca72-4986-a0f2-142b9f23c413.jpg?1783908185",
+     0
+    ],
+    [
+     "fdn",
+     "139",
+     "2024",
+     "Foundations",
+     0.09,
+     "https://cards.scryfall.io/normal/front/1/9/19cf024d-edb6-4a79-8676-73f8db0cdf1f.jpg?1783909085",
+     1
+    ],
+    [
+     "mb2",
+     "5",
+     "2024",
+     "Mystery Booster 2",
+     0.21,
+     "https://cards.scryfall.io/normal/front/0/4/04661413-9bb4-4500-8855-2e9a3bbf1c29.jpg?1783910620",
+     0
+    ],
+    [
+     "dbl",
+     "10",
+     "2022",
+     "Innistrad: Double Feature",
+     0.38,
+     "https://cards.scryfall.io/normal/front/a/8/a8069994-b103-40dc-9e14-062004914ec8.jpg?1783924473",
+     0
+    ],
+    [
+     "mid",
+     "10",
+     "2021",
+     "Innistrad: Midnight Hunt",
+     0.15,
+     "https://cards.scryfall.io/normal/front/9/8/98cbc1c2-b76e-4da3-aa43-00e10b2ce532.jpg?1783925664",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{W}",
+   "n": "Cathar Commando",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Creature — Human Soldier"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "wot",
+     "85",
+     "2023",
+     "Wilds of Eldraine: Enchanting Tales",
+     null,
+     "https://cards.scryfall.io/normal/front/5/3/534ca56b-5bcb-4b86-978a-87e8820ead9e.jpg?1783914909",
+     0
+    ],
+    [
+     "wot",
+     "65",
+     "2023",
+     "Wilds of Eldraine: Enchanting Tales",
+     1.78,
+     "https://cards.scryfall.io/normal/front/6/5/65c332cd-f5ac-4ba6-a941-bb9a194d2d11.jpg?1783914914",
+     0
+    ],
+    [
+     "wot",
+     "7",
+     "2023",
+     "Wilds of Eldraine: Enchanting Tales",
+     1.19,
+     "https://cards.scryfall.io/normal/front/4/5/45078d81-91ea-402c-ab3c-8464fc2ebb42.jpg?1783914933",
+     1
+    ],
+    [
+     "c15",
+     "72",
+     "2015",
+     "Commander 2015",
+     1.47,
+     "https://cards.scryfall.io/normal/front/e/a/ea141e39-8124-4d72-a154-eb76e71be1dc.jpg?1783938102",
+     1
+    ],
+    [
+     "ody",
+     "26",
+     "2001",
+     "Odyssey",
+     3.42,
+     "https://cards.scryfall.io/normal/front/c/2/c2ffb8e7-7ae3-4846-b3da-ca6b4598eb7c.jpg?1783945278",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{W}",
+   "n": "Karmic Justice",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Enchantment"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "plst",
+     "DTK-221",
+     "2024",
+     "The List",
+     0.27,
+     "https://cards.scryfall.io/normal/front/f/3/f356a294-a032-4457-b891-09806fab050a.jpg?1783910050",
+     0
+    ],
+    [
+     "moc",
+     "323",
+     "2023",
+     "March of the Machine Commander",
+     0.42,
+     "https://cards.scryfall.io/normal/front/4/3/43571705-6d53-4ec1-9159-c9c98771b3b6.jpg?1783917131",
+     1
+    ],
+    [
+     "2x2",
+     "490",
+     "2022",
+     "Double Masters 2022",
+     null,
+     "https://cards.scryfall.io/normal/front/4/e/4e5d0d2a-4984-47f9-b791-4055c8298ac1.jpg?1783921717",
+     1
+    ],
+    [
+     "2x2",
+     "206",
+     "2022",
+     "Double Masters 2022",
+     0.34,
+     "https://cards.scryfall.io/normal/front/1/4/1437f747-51b7-4fe1-bd98-282a27c3470f.jpg?1783921839",
+     1
+    ],
+    [
+     "pdtk",
+     "221s",
+     "2015",
+     "Dragons of Tarkir Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/4/5/4520505c-161f-40c1-bb43-8b9dc5274447.jpg?1783938548",
+     0
+    ],
+    [
+     "dtk",
+     "221",
+     "2015",
+     "Dragons of Tarkir",
+     0.35,
+     "https://cards.scryfall.io/normal/front/d/f/df1e43a8-0adc-4e26-bc56-6b914bd35838.jpg?1783938573",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{G}{W}",
+   "n": "Dromoka's Command",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Instant"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "cmr",
+     "312",
+     "2020",
+     "Commander Legends",
+     0.19,
+     "https://cards.scryfall.io/normal/front/1/d/1d023d44-482e-4f60-b9b1-eede9bfb732f.jpg?1783928757",
+     1
+    ],
+    [
+     "5dn",
+     "126",
+     "2004",
+     "Fifth Dawn",
+     0.34,
+     "https://cards.scryfall.io/normal/front/5/2/5269cfbd-1202-47fe-a12d-d95ff304b335.jpg?1783944381",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{3}",
+   "n": "Grafted Wargear",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Artifact — Equipment"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "frc",
+     "27",
+     "2026",
+     "Reality Fracture Commander",
+     0.09,
+     "https://cards.scryfall.io/normal/front/e/5/e5b16141-d185-4be2-97c1-5b0ef5483728.jpg?1789599791",
+     1
+    ],
+    [
+     "fic",
+     "245",
+     "2025",
+     "Final Fantasy Commander",
+     0.14,
+     "https://cards.scryfall.io/normal/front/e/4/e464408d-3e50-4a9e-beca-b91e15baacaf.jpg?1783906288",
+     1
+    ],
+    [
+     "tdc",
+     "123",
+     "2025",
+     "Tarkir: Dragonstorm Commander",
+     0.12,
+     "https://cards.scryfall.io/normal/front/2/a/2a00c585-5bbc-4622-bf5b-4ec63b669f4c.jpg?1783907122",
+     1
+    ],
+    [
+     "inr",
+     "30",
+     "2025",
+     "Innistrad Remastered",
+     0.12,
+     "https://cards.scryfall.io/normal/front/0/9/09cd56b2-1987-40c2-a436-5f3cbc564f1c.jpg?1783908179",
+     0
+    ],
+    [
+     "tsr",
+     "296",
+     "2021",
+     "Time Spiral Remastered",
+     0.27,
+     "https://cards.scryfall.io/normal/front/2/7/278e97cf-312d-4e9e-bc39-023f4e547121.jpg?1787740575",
+     1
+    ],
+    [
+     "plst",
+     "MM3-12",
+     "2019",
+     "The List",
+     0.24,
+     "https://cards.scryfall.io/normal/front/8/f/8fcdbeda-f6cf-49c1-86cf-fa4ca2cbc201.jpg?1783931900",
+     0
+    ],
+    [
+     "mm3",
+     "12",
+     "2017",
+     "Modern Masters 2017",
+     0.21,
+     "https://cards.scryfall.io/normal/front/b/c/bcf1288a-8e2c-4a69-afcf-af293f66d007.jpg?1783936680",
+     0
+    ],
+    [
+     "md1",
+     "11",
+     "2014",
+     "Modern Event Deck 2014",
+     0.23,
+     "https://cards.scryfall.io/normal/front/7/0/70e33f45-7d47-423b-a123-8541f1d1afb4.jpg?1783939386",
+     0
+    ],
+    [
+     "ddk",
+     "24",
+     "2013",
+     "Duel Decks: Sorin vs. Tibalt",
+     0.33,
+     "https://cards.scryfall.io/normal/front/f/2/f28d352a-7254-45ad-afe7-299062f0de61.jpg?1783940078",
+     0
+    ],
+    [
+     "dka",
+     "12",
+     "2012",
+     "Dark Ascension",
+     0.24,
+     "https://cards.scryfall.io/normal/front/8/9/891a92d7-9ccf-4de1-8286-aa5254f27ba9.jpg?1783940852",
+     1
+    ],
+    [
+     "f12",
+     "9",
+     "2012",
+     "Friday Night Magic 2012",
+     null,
+     "https://cards.scryfall.io/normal/front/1/d/1d371239-b231-455f-a724-5025284ee023.jpg?1783940868",
+     0
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{W}",
+   "n": "Lingering Souls",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Sorcery"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "ecc",
+     "164",
+     "2026",
+     "Lorwyn Eclipsed Commander",
+     0.18,
+     "https://cards.scryfall.io/normal/front/e/7/e7482def-e87e-4a7f-9c18-7859483b2a66.jpg?1783904520",
+     1
+    ],
+    [
+     "tdm",
+     "266",
+     "2025",
+     "Tarkir: Dragonstorm",
+     0.18,
+     "https://cards.scryfall.io/normal/front/4/7/47f47e7f-39ba-4807-8e32-7262a61dfbba.jpg?1783907273",
+     1
+    ],
+    [
+     "cmm",
+     "1024",
+     "2023",
+     "Commander Masters",
+     0.4,
+     "https://cards.scryfall.io/normal/front/3/7/37f7d30c-91ec-4d02-9ee0-ed4de495cbf5.jpg?1783915380",
+     1
+    ],
+    [
+     "ltc",
+     "327",
+     "2023",
+     "Tales of Middle-earth Commander",
+     0.28,
+     "https://cards.scryfall.io/normal/front/1/a/1aa64692-264f-4410-b62f-5aa8833c435c.jpg?1783915861",
+     1
+    ],
+    [
+     "plst",
+     "KTK-241",
+     "2023",
+     "The List",
+     0.37,
+     "https://cards.scryfall.io/normal/front/0/f/0ff48ba1-1a91-4189-a24f-7a1a792fd9b0.jpg?1783916555",
+     0
+    ],
+    [
+     "onc",
+     "162",
+     "2023",
+     "Phyrexia: All Will Be One Commander",
+     0.2,
+     "https://cards.scryfall.io/normal/front/f/f/ff18cccb-863f-41ad-94b9-2cf643cfe2af.jpg?1783918094",
+     1
+    ],
+    [
+     "dmc",
+     "229",
+     "2022",
+     "Dominaria United Commander",
+     0.18,
+     "https://cards.scryfall.io/normal/front/b/5/b5265db7-5165-469c-bdff-978a5cefc034.jpg?1783921379",
+     1
+    ],
+    [
+     "c20",
+     "305",
+     "2020",
+     "Commander 2020",
+     0.25,
+     "https://cards.scryfall.io/normal/front/7/6/76357d95-9c86-411b-a115-36de5c2f123a.jpg?1783931114",
+     1
+    ],
+    [
+     "plst",
+     "CM2-264",
+     "2019",
+     "The List",
+     0.23,
+     "https://cards.scryfall.io/normal/front/b/7/b76a2917-7722-4d60-9a29-59f50d7e62b0.jpg?1783931827",
+     0
+    ],
+    [
+     "cm2",
+     "264",
+     "2018",
+     "Commander Anthology Volume II",
+     0.3,
+     "https://cards.scryfall.io/normal/front/7/9/799bf0da-20c3-432a-8283-646ceab76e35.jpg?1783934681",
+     0
+    ],
+    [
+     "c17",
+     "274",
+     "2017",
+     "Commander 2017",
+     0.21,
+     "https://cards.scryfall.io/normal/front/9/7/979cf461-2801-4b1a-89b1-257ef9b61c03.jpg?1783935844",
+     1
+    ],
+    [
+     "c16",
+     "320",
+     "2016",
+     "Commander 2016",
+     0.23,
+     "https://cards.scryfall.io/normal/front/7/d/7d035968-ba49-47c1-b26a-2faead68b2ac.jpg?1783937023",
+     1
+    ],
+    [
+     "cp3",
+     "6",
+     "2015",
+     "Magic Origins Clash Pack",
+     null,
+     "https://cards.scryfall.io/normal/front/7/c/7ce265fa-1b23-4d03-8675-6c9447d31115.jpg?1783938268",
+     0
+    ],
+    [
+     "ktk",
+     "241",
+     "2014",
+     "Khans of Tarkir",
+     0.22,
+     "https://cards.scryfall.io/normal/front/2/d/2dd40d90-c939-458a-9a98-27d10da6ff2f.jpg?1783939044",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "",
+   "n": "Sandsteppe Citadel",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Land"
+  },
+  {
+   "c": "145",
+   "cands": [
+    [
+     "fdn",
+     "145",
+     "2024",
+     "Foundations",
+     0.15,
+     "https://cards.scryfall.io/normal/front/9/4/940f3989-77cc-49a9-92e0-095a75d80f0f.jpg?1783909083",
+     1
+    ],
+    [
+     "plst",
+     "DMU-29",
+     "2024",
+     "The List",
+     0.09,
+     "https://cards.scryfall.io/normal/front/0/5/050b3d9a-0766-4efa-a244-b4d3e128c335.jpg?1783910408",
+     0
+    ],
+    [
+     "dmu",
+     "430",
+     "2022",
+     "Dominaria United",
+     0.35,
+     "https://cards.scryfall.io/normal/front/a/2/a25a8991-99ac-4fc5-97e2-4631ff234f65.jpg?1783921177",
+     1
+    ],
+    [
+     "dmu",
+     "29",
+     "2022",
+     "Dominaria United",
+     0.13,
+     "https://cards.scryfall.io/normal/front/3/e/3e11ad33-b9d7-43ef-840a-61955683b599.jpg?1783921361",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{W}",
+   "n": "Resolute Reinforcements",
+   "q": 1,
+   "s": "FDN",
+   "src": "Foto 27.11.",
+   "t": "Creature — Human Soldier"
+  },
+  {
+   "c": "51",
+   "cands": [
+    [
+     "mul",
+     "181z",
+     "2023",
+     "Multiverse Legends",
+     null,
+     "https://cards.scryfall.io/normal/front/c/2/c2c9065c-54e5-473b-b2cd-f2826d92bc17.jpg?1783916788",
+     0
+    ],
+    [
+     "mul",
+     "181",
+     "2023",
+     "Multiverse Legends",
+     null,
+     "https://cards.scryfall.io/normal/front/0/9/097ff232-477b-4b50-a8ea-4391b4ae9efe.jpg?1783916788",
+     0
+    ],
+    [
+     "mul",
+     "116",
+     "2023",
+     "Multiverse Legends",
+     null,
+     "https://cards.scryfall.io/normal/front/5/9/59aeb2ae-4adc-4e14-97c4-148afcc9f44d.jpg?1783916834",
+     0
+    ],
+    [
+     "mul",
+     "51",
+     "2023",
+     "Multiverse Legends",
+     2.15,
+     "https://cards.scryfall.io/normal/front/4/b/4b32771b-d89f-46b1-8c70-95a4f058ef05.jpg?1783916860",
+     1
+    ],
+    [
+     "q06",
+     "9",
+     "2021",
+     "Pioneer Challenger Decks 2021",
+     2.13,
+     "https://cards.scryfall.io/normal/front/7/b/7b76dafa-46ed-4b22-908a-8932505d4f4c.jpg?1783925158",
+     0
+    ],
+    [
+     "piko",
+     "226s",
+     "2020",
+     "Ikoria: Lair of Behemoths Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/5/b/5bad4456-d5f7-4f9b-91ee-fdae549a1e95.jpg?1783930888",
+     0
+    ],
+    [
+     "piko",
+     "226p",
+     "2020",
+     "Ikoria: Lair of Behemoths Promos",
+     1.75,
+     "https://cards.scryfall.io/normal/front/d/1/d1520f81-48ea-4970-b46e-00d01d425c63.jpg?1783930889",
+     0
+    ],
+    [
+     "iko",
+     "355",
+     "2020",
+     "Ikoria: Lair of Behemoths",
+     3.67,
+     "https://cards.scryfall.io/normal/front/2/c/2c89beb2-3467-4be0-a066-919f54331942.jpg?1783930961",
+     0
+    ],
+    [
+     "iko",
+     "226",
+     "2020",
+     "Ikoria: Lair of Behemoths",
+     1.69,
+     "https://cards.scryfall.io/normal/front/5/a/5ad36fb2-c44e-4085-ba0d-54277841ad3a.jpg?1783931010",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{W/B}{W/B}",
+   "n": "Lurrus of the Dream-Den",
+   "q": 1,
+   "s": "MUL",
+   "src": "Foto 27.11.",
+   "t": "Legendary Creature — Cat Nightmare"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "pneo",
+     "235s",
+     "2022",
+     "Kamigawa: Neon Dynasty Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/8/2/82219618-e280-4838-8eeb-bd484d9f6905.jpg?1783923636",
+     0
+    ],
+    [
+     "pneo",
+     "235p",
+     "2022",
+     "Kamigawa: Neon Dynasty Promos",
+     0.24,
+     "https://cards.scryfall.io/normal/front/9/1/91116243-b2eb-45b3-bae0-c63b9bb017de.jpg?1783923638",
+     0
+    ],
+    [
+     "neo",
+     "494",
+     "2022",
+     "Kamigawa: Neon Dynasty",
+     0.67,
+     "https://cards.scryfall.io/normal/front/8/0/80aa5a9e-5152-4dc0-9a98-089a3d4d7dda.jpg?1783923729",
+     1
+    ],
+    [
+     "neo",
+     "399",
+     "2022",
+     "Kamigawa: Neon Dynasty",
+     1.61,
+     "https://cards.scryfall.io/normal/front/a/0/a0dd5813-8c6e-4fa3-b11d-e13f14ce8c4e.jpg?1783923765",
+     1
+    ],
+    [
+     "neo",
+     "235",
+     "2022",
+     "Kamigawa: Neon Dynasty",
+     0.3,
+     "https://cards.scryfall.io/normal/front/0/1/0152575b-31b0-4142-9cc2-b87a81bd51a8.jpg?1783923830",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{G}{W}",
+   "n": "Satsuki, the Living Lore",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Legendary Creature — Human Druid"
+  },
+  {
+   "c": "193",
+   "cands": [
+    [
+     "j25",
+     "684",
+     "2024",
+     "Foundations Jumpstart",
+     0.21,
+     "https://cards.scryfall.io/normal/front/c/2/c2635b0c-c990-4cce-9ac4-97602a757cf0.jpg?1783908634",
+     1
+    ],
+    [
+     "plst",
+     "M21-193",
+     "2024",
+     "The List",
+     0.15,
+     "https://cards.scryfall.io/normal/front/b/f/bf25f069-4834-4d98-acc8-77f5d149deed.jpg?1783909924",
+     0
+    ],
+    [
+     "sld",
+     "771",
+     "2024",
+     "Secret Lair Drop",
+     null,
+     "https://cards.scryfall.io/normal/front/1/6/168b0af2-aa4f-421d-bb0a-54f5ac3f72fc.jpg?1783912482",
+     0
+    ],
+    [
+     "m21",
+     "397",
+     "2020",
+     "Core Set 2021",
+     0.58,
+     "https://cards.scryfall.io/normal/front/8/8/880c9523-717e-4903-a09e-d6c47614383d.jpg?1783930594",
+     0
+    ],
+    [
+     "m21",
+     "193",
+     "2020",
+     "Core Set 2021",
+     0.14,
+     "https://cards.scryfall.io/normal/front/d/6/d6e23afa-7e08-4049-baf0-d4d0134ba2c8.jpg?1783930671",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}{G}",
+   "n": "Llanowar Visionary",
+   "q": 1,
+   "s": "M21",
+   "src": "Foto 27.11.",
+   "t": "Creature — Elf Druid"
+  },
+  {
+   "c": "231",
+   "cands": [
+    [
+     "pkld",
+     "231s",
+     "2016",
+     "Kaladesh Promos",
+     null,
+     "https://cards.scryfall.io/normal/front/a/7/a7b24a91-0f0a-4c83-9d63-a0583626c4ce.jpg?1783937105",
+     0
+    ],
+    [
+     "kld",
+     "231",
+     "2016",
+     "Kaladesh",
+     0.17,
+     "https://cards.scryfall.io/normal/front/2/1/216a8e4e-ea7b-41c7-a982-b5751025ff25.jpg?1783937150",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{2}",
+   "n": "Scrapheap Scrounger",
+   "q": 1,
+   "s": "KLD",
+   "src": "Foto 27.11.",
+   "t": "Artifact Creature — Construct"
+  },
+  {
+   "c": "",
+   "cands": [
+    [
+     "sta",
+     "123",
+     "2021",
+     "Strixhaven Mystical Archive",
+     2.31,
+     "https://cards.scryfall.io/normal/front/8/2/8212125e-1742-41db-a7e9-32df59441f4e.jpg?1783927399",
+     0
+    ],
+    [
+     "sta",
+     "60",
+     "2021",
+     "Strixhaven Mystical Archive",
+     0.28,
+     "https://cards.scryfall.io/normal/front/0/8/08a4d142-b98b-4027-94cb-314f67fb1d4a.jpg?1783927424",
+     1
+    ],
+    [
+     "gk1",
+     "37",
+     "2018",
+     "GRN Guild Kit",
+     0.31,
+     "https://cards.scryfall.io/normal/front/b/7/b7dda3bf-08a9-42f7-bc64-4a41f6f210fa.jpg?1783934045",
+     1
+    ],
+    [
+     "ima",
+     "198",
+     "2017",
+     "Iconic Masters",
+     0.19,
+     "https://cards.scryfall.io/normal/front/5/1/5112af09-1305-4e00-8273-403eac40786f.jpg?1783935511",
+     0
+    ],
+    [
+     "mm2",
+     "174",
+     "2015",
+     "Modern Masters 2015",
+     0.21,
+     "https://cards.scryfall.io/normal/front/3/2/328d916a-5c87-4e16-b8e0-6d65b6d2ef53.jpg?1783938392",
+     0
+    ],
+    [
+     "mma",
+     "175",
+     "2013",
+     "Modern Masters",
+     0.19,
+     "https://cards.scryfall.io/normal/front/d/4/d415c502-208f-4615-b5d9-57db7f966ac1.jpg?1783939968",
+     0
+    ],
+    [
+     "pidw",
+     "3",
+     "2012",
+     "IDW Comics Inserts",
+     2.05,
+     "https://cards.scryfall.io/normal/front/6/9/69311f43-a025-4760-a81b-e5d91c1775d9.jpg?1783940638",
+     0
+    ],
+    [
+     "cmd",
+     "197",
+     "2011",
+     "Commander 2011",
+     0.32,
+     "https://cards.scryfall.io/normal/front/d/f/dfd8ac90-48fa-4107-8671-316bb2eb81f5.jpg?1783941180",
+     1
+    ],
+    [
+     "pcmp",
+     "1",
+     "2006",
+     "Champs and States",
+     1.43,
+     "https://cards.scryfall.io/normal/front/5/2/521a1843-e604-4954-be21-38b31867f670.jpg?1783943449",
+     0
+    ],
+    [
+     "gpt",
+     "111",
+     "2006",
+     "Guildpact",
+     0.18,
+     "https://cards.scryfall.io/normal/front/e/f/ef42b5b2-6504-486c-aaa0-9d5e4769ba1d.jpg?1783943479",
+     1
+    ]
+   ],
+   "f": false,
+   "lang": "en",
+   "mc": "{1}{U}{R}",
+   "n": "Electrolyze",
+   "q": 1,
+   "s": "",
+   "src": "Foto 27.11.",
+   "t": "Instant"
+  }
+ ]
+}
