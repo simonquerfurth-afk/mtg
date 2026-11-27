@@ -2,11 +2,17 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 26.11.2026, Version 38 „Freies Gespräch in der KI-Werkstatt“, Artifact-Version 1795763194-4d42).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 27.11.2026, Version 39 „Konflikte: direkt in die Sammlung“, Artifact-Version 1795812342-75c5).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Konflikte: Karten direkt in die Sammlung nachtragen (Version 39)
+
+Besitzt Simon eine Karte doch öfter, als die Sammlung kennt, trägt er sie ohne Umweg über die Sammlungsansicht nach:
+- **Konflikte**: je Karte „+N in die Sammlung“ (N = fehlende Originale, schließt den Konflikt) und bei N > 1 zusätzlich „+1 in die Sammlung“; ebenso in der eingeklappten Gruppe „nicht in der Sammlung“. Edition und Foil kommen vom Deckeintrag (der erste mit Set). Zielordner oben wählbar: „wie die vorhandenen Kopien“ (Standard; sonst zuletzt genutzter bzw. erster Ordner) oder ein fester Ordner (`localStorage` `dk-konbinder`).
+- **Kartenblatt** (Deck, Wantliste, KI-Vorschlag): bei „In der Sammlung“ der Knopf „+1 in die Sammlung“ mit der Edition der Karte, Ordner wie die vorhandenen Kopien.
 
 ## Freies Gespräch in der KI-Werkstatt (Version 38)
 

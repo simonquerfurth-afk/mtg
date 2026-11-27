@@ -981,7 +981,7 @@ function sheetHtml(c, ctx, title, sub, statusBlock, editBlock, webImg, qty) {
         <div class="line">${prod ? `<a class="btn small" href="${prod}" target="_blank" rel="noopener">Diese Edition auf Cardmarket</a>` : ""}<a class="btn small" href="${cmSearch(c.n)}" target="_blank" rel="noopener">Alle Editionen</a><a class="btn small" href="${gatherer(c)}" target="_blank" rel="noopener">Gatherer</a></div>
       </div>
       <div class="blk"><span class="lbl">Sammlung & Decks</span>
-        <div class="muted">In der Sammlung: ${isBasic(c.n) ? "Standardland" : own ? own + "×" : "nicht vorhanden"}</div>
+        <div class="muted line">In der Sammlung: ${isBasic(c.n) ? "Standardland" : own ? own + "×" : "nicht vorhanden"}${canWrite && !isBasic(c.n) && modalRef?.kind !== "coll" ? ` <button class="btn small" data-kadd="1" data-name="${esc(c.n)}" data-s="${esc(c.s || "")}" data-c="${esc(c.c || "")}" data-f="${c.f ? 1 : ""}" title="Du besitzt ein Original mehr: eine Kopie${c.s ? " (" + esc(c.s + " " + (c.c || "")) + ")" : ""} in die Sammlung eintragen">+1 in die Sammlung</button>` : ""}</div>
         <div class="muted">${isBasic(c.n) ? "" : uses.length ? "In Decks: " + uses.map(u => `<button class="link" data-open="${esc(u.id)}:${u.si}:${u.ci}">${esc(u.deck)}</button> (${esc(SECLABEL[u.sec] || u.sec)}, ${STLABEL[u.st]}${u.q > 1 ? ", " + u.q + "×" : ""})`).join(", ") : "In keinem Deck."}</div>
       </div>
       ${editBlock || ""}
@@ -2538,16 +2538,38 @@ function renderKonflikte() {
   let h = `<div class="card"><button class="btn back" data-act="home">← Alle Decks</button>
     <div class="dhead"><div><h1 class="t">Konflikte</h1><p class="muted" style="margin:0;max-width:72ch">Karten, die in mehr Decks (inkl. Includes und Cube) als Original eingeplant sind, als du Originale besitzt. Entscheide je Karte, wo ein Proxy hinkommt – oder kaufe ein weiteres Original. Cuts zählen nicht mit.</p></div></div>
     <div class="tally"><div class="${rows.length ? "off" : "ok"}"><b>${rows.length}</b><span>Karten mit Konflikt</span></div><div><b>${rows.reduce((a, r) => a + r.q - r.own, 0)}</b><span>Originale zu viel eingeplant</span></div></div>`;
+  if (canWrite && allRows.length) { const binders = [...new Set(collRows().map(x => x.b || "Sammlung"))].sort();
+    h += `<div class="imfilter"><label class="line" style="font-size:13px">Besitzt du doch mehr Originale? „In die Sammlung“ trägt sie nach – Ordner <select id="konbinder"><option value="__same">wie die vorhandenen Kopien</option>${binders.map(b => `<option ${b === konBinder ? "selected" : ""}>${esc(b)}</option>`).join("")}</select></label></div>`; }
+  const konAdd = r => { if (!canWrite) return ""; const gap = r.q - r.own, ref = r.uses.map(u => decks[u.id]?.sections[u.si]?.cards[u.ci]).find(c => c?.s) || { n: r.name }, at = `data-name="${esc(r.name)}" data-s="${esc(ref.s || "")}" data-c="${esc(ref.c || "")}" data-f="${ref.f ? 1 : ""}"`;
+    return `<button class="btn small primary" data-kadd="${gap}" ${at} title="Du besitzt ${gap} Original${gap > 1 ? "e" : ""} mehr: in die Sammlung eintragen${ref.s ? " (" + esc(ref.s + " " + (ref.c || "")) + ")" : ""}">+${gap} in die Sammlung</button>${gap > 1 ? `<button class="btn small" data-kadd="1" ${at}>+1 in die Sammlung</button>` : ""}`; };
   const konRow = (r, zero) => { const style = spriteStyle({ n: r.name, q: 1 }, r.uses[0]?.id);
     return `<div class="ubrow kon"><span class="ubimg ${style ? "" : "noimg"}" ${style ? `style="${style}"` : ""}></span><span class="ubtxt"><b>${esc(r.name)}</b> <span class="flag m">${r.q}× als Original eingetragen · ${r.own}× in der Sammlung</span>
       <span class="konuses">${r.uses.map(u => `<span class="line"><button class="link" data-open="${esc(u.id)}:${u.si}:${u.ci}">${esc(u.deck)}</button><span class="muted">${esc(SECLABEL[u.sec] || u.sec)}${u.q > 1 ? ", " + u.q + "×" : ""}</span>${!canWrite ? "" : zero ? `<button class="btn small" data-kon="mall" data-at="${esc(u.id)}:${u.si}:${u.ci}">als fehlend</button><button class="btn small" data-kon="pall" data-at="${esc(u.id)}:${u.si}:${u.ci}">als Proxy</button>` : `<button class="btn small" data-kon="p1" data-at="${esc(u.id)}:${u.si}:${u.ci}" title="Eine Kopie in diesem Deck als Proxy führen">hier Proxy</button>`}</span>`).join("")}</span>
-      <span class="line"><a class="btn small" href="${cmSearch(r.name)}" target="_blank" rel="noopener">Auf Cardmarket</a></span></span></div>`; };
+      <span class="line">${konAdd(r)}<a class="btn small" href="${cmSearch(r.name)}" target="_blank" rel="noopener">Auf Cardmarket</a></span></span></div>`; };
   h += !rows.length ? `<p class="empty">Keine Konflikte – jedes eingeplante Original ist so oft vorhanden wie eingeplant.</p>` : `<div class="ublist" style="margin-top:14px">${rows.map(r => konRow(r, false)).join("")}</div>`;
-  if (none.length) h += `<details class="aidone" style="margin-top:18px"><summary>Als Original eingetragen, aber nicht in der Sammlung (${none.length})</summary><p class="hint">Meist Karten in Builds, die noch nicht gekauft sind – dort gilt jede Karte der Hauptliste automatisch als Original. Entweder als fehlend oder Proxy markieren, oder die Karte fehlt in der Sammlung und gehört nachgetragen (über „Import prüfen“).</p><div class="ublist" style="margin-top:8px">${none.map(r => konRow(r, true)).join("")}</div></details>`;
+  if (none.length) h += `<details class="aidone" style="margin-top:18px"><summary>Als Original eingetragen, aber nicht in der Sammlung (${none.length})</summary><p class="hint">Meist Karten in Builds, die noch nicht gekauft sind – dort gilt jede Karte der Hauptliste automatisch als Original. Entweder als fehlend oder Proxy markieren – oder du besitzt die Karte doch: dann „in die Sammlung“ antippen.</p><div class="ublist" style="margin-top:8px">${none.map(r => konRow(r, true)).join("")}</div></details>`;
   $("#main").innerHTML = h + `</div>`;
   lazyImages();
 }
 function deckConflicts(id) { return conflictRows().filter(r => r.own > 0 && r.uses.some(u => u.id === id)); }
+/* ---------- Karten direkt in die Sammlung nachtragen (Konflikte, Kartenblatt) ---------- */
+// Edition und Foil kommen vom Deckeintrag; Ordner: gewählter Ordner oder der Ordner, in dem schon Kopien liegen.
+let konBinder = lsGet("dk-konbinder", "__same");
+function binderFor(name, pref) {
+  if (pref && pref !== "__same") return pref;
+  const own = collRows().find(r => front(r.n) === front(name));
+  return own?.b || addBinder || [...new Set(collRows().map(x => x.b || "Sammlung"))].sort()[0] || "Sammlung";
+}
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-kadd]"); if (!b || !canWrite) return;
+  e.preventDefault();
+  const name = b.dataset.name, q = Math.max(1, parseInt(b.dataset.kadd) || 1), binder = binderFor(name, view === "konflikte" ? konBinder : "__same");
+  const card = { n: name, q, ...(b.dataset.s ? { s: b.dataset.s } : {}), ...(b.dataset.c ? { c: b.dataset.c } : {}), ...(b.dataset.f ? { f: true } : {}) };
+  b.disabled = true;
+  await addToCollection([card], binder);
+  toast(`${q}× ${name} in „${binder}“ eingetragen – jetzt ${owned(name)}× in der Sammlung`);
+});
+document.addEventListener("change", e => { if (e.target.id === "konbinder") { konBinder = e.target.value; lsSet("dk-konbinder", konBinder); } });
 document.addEventListener("click", async e => {
   const b = e.target.closest("[data-kon]"); if (!b || !canWrite) return;
   const [id, si, ci] = b.dataset.at.split(":"), d = decks[id], mode = b.dataset.kon; if (!d) return;
