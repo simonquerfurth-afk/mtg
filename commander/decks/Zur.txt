@@ -34,6 +34,7 @@
 1 Inquisitive Glimmer (DSK) 217
 7 Island (MSH) 279
 1 Isolated Chapel (PIP) 269
+1 Karmic Justice (WOT) 7
 1 Mesa Enchantress (M12) 25
 1 Mirrormade (ELD) 55
 1 Mystic Remora (ICE) 87 #proxy
@@ -66,6 +67,7 @@
 1 Temple of Silence (FDN) 704
 1 The Eldest Reborn (DSC) 139
 1 The Master of Keys (DSC) 4
+1 Underground River (DRC) 181
 1 Vindicate (MH2) 294
 1 Zur the Enchanter (DMR) 206
 
@@ -80,10 +82,8 @@
 1 Entity Tracker (DSK) 53
 1 Estrid's Invocation (MH3) 269
 1 Hallowed Haunting (SPG) 64
-1 Karmic Justice (WOT) 7
 1 Mirror Room // Fractured Realm (DSK) 337
 1 Ondu Spiritdancer (DSC) 101
 1 Reconnaissance (SLD) 1575
 1 Silent Hallcreeper (DSK) 345
 1 Starfield of Nyx (CMM) 840
-1 Underground River (DRC) 181

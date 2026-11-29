@@ -1,13 +1,23 @@
+// Stand 26.11.2026 – offene Punkte für die KI-Werkstatt:
+// • Farben (Hybrid je halb): W 55,5 · U 54,5 · B 59,5 · R 65,5 · G 62 · mehrfarbig 63 · farblos 48 · Länder 42. Rot liegt über dem Korridor 54–64 → 1–2 rote Karten gegen Weiß/Blau tauschen.
+// • Mehrfarbige Karten je Paar: BR 8, UR 8, UB 7, WB 7, RG 6, BG 6, WU 5, UG 5, WR 4, WG 4, BRG 1, WUB 1, WBG 1. Ziel ca. 6 je Paar → vor allem Boros (WR) und Selesnya (WG) aufstocken, Rakdos/Izzet eher abgeben.
+// • Simon schickt noch die Liste der bereits bestellten Karten (ca. 30).
+// • Teamspiel: bei künftigen Cuts zuerst prüfen – Fault Line (trifft das Team doppelt), Renounce the Guilds, Savra, Necrogoyf. Fleshbag Marauder bleibt bewusst; Reforge the Soul ist als Wheel auch für den Partner gut.
+// • Entschieden 26.11.2026: Kiki-Jiki raus (Zwei-Karten-Combos mit Felidar Guardian/Restoration Angel) → Norin. Sneak Attack raus (Original bleibt in Miirym). Opposition bleibt in Kykar. Kodama's Reach und Harrow raus (Ramp-Regel), Cultivate bleibt. Neu: Bonecrusher Giant, Growth Spiral, Repudiate // Replicate (frei); Kitesail Freebooter, Ram Through, Duress (Kauf, je unter 0,50 €).
+
 [PLANESWALKER]
 1 Jace Beleren (CMM) 850
 1 Kaito, Dancing Shadow (ONE) 204
 1 Karn, Scion of Urza (DOM) 1
+1 Krenko, Baron of Tin Street (MKM) 135
 1 Saheeli, Sublime Artificer (DRC) 119 #proxy
+1 Teferi, Who Slows the Sunset
 1 Xenagos, the Reveler (CLB) 853
 
 [KREATUREN]
 1 Acidic Slime (M3C) 218
 1 Adorned Pouncer (HOU) 2
+1 Angel of Sanctions
 1 Arabella, Abandoned Doll (DSK) 208
 1 Baleful Strix (OTC) 215
 1 Birds of Paradise (DMR) 151
@@ -16,15 +26,18 @@
 1 Bloodfeather Phoenix (MOM) 132
 1 Bloodtracker (LCC) 186
 1 Body Snatcher (DMR) 75
+1 Bonecrusher Giant
 1 Bontu the Glorified (AKH) 82
 1 Brago, King Eternal (KHC) 82
 1 Brawn (M3C) 224
 1 Burnished Hart (FDN) 250
 1 Butcher of Malakir (LCC) 187
+1 Cankerbloom (ONE) 294
 1 Captain Lannery Storm (OTC) 158
 1 Captivating Crew (OTC) 159
 1 Carrier Thrall (CMM) 142
 1 Carrion Feeder (EMA) 84
+1 Cathar Commando (MID) 10
 1 Charforger (ONE) 199
 1 Chief of the Foundry (2XM) 238
 1 Clone (30A) 51
@@ -45,9 +58,11 @@
 1 Enclave Cryptologist (ROE) 66
 1 Endrek Sahr, Master Breeder (MM2) 82 #proxy
 1 Eternal Witness (CM2) 136
+1 Evolution Witness (MH3) 151
 1 Falkenrath Noble (DSC) 140
 1 Feldon of the Third Path (MOC) 277
 1 Felidar Guardian (AER) 19
+1 Figure of Destiny (2X2) 213
 1 Filigree Familiar (CMR) 308
 1 Fireblade Charger (ZNR) 139
 1 Fleshbag Marauder (CM2) 64
@@ -56,6 +71,7 @@
 1 Foundry Inspector (CMM) 385
 1 Galazeth Prismari (SOC) 311
 1 Genesis (MH1) 166
+1 Glissa Sunslayer
 1 Goblin Anarchomancer (MH2) 200
 1 Goblin Cratermaker (GRN) 103
 1 Goblin Engineer (MH1) 128
@@ -82,12 +98,14 @@
 1 Kefnet the Mindful (DSC) 118
 1 Kemba, Kha Enduring (ONE) 330
 1 Kemba, Kha Regent (CMM) 671
-1 Kiki-Jiki, Mirror Breaker (IMA) 136
 1 Krenko, Tin Street Kingpin (DMC) 124
 1 Leaden Myr (HOP) 116
 1 Leonin Warleader (M19) 23 #proxy
 1 Living Hive (HOP) 75
+1 Llanowar Visionary (PLST) M21-193
 1 Lotleth Troll (2X2) 245
+1 Lurrus of the Dream-Den (MUL) 51
+1 Man-o'-War (DMR) 58
 1 Mayhem Devil (EOC) 121
 1 Merfolk Looter (EXO) 39
 1 Meteor Golem (FDN) 256
@@ -103,6 +121,7 @@
 1 Necrogoyf (M3C) 202
 1 Neheb, the Eternal (CMM) 678 #proxy
 1 Nemata, Primeval Warden (DMU) 209
+1 Nested Shambler (MH2) 95
 1 Nether Traitor (SOC) 220
 1 Nezahal, Primal Tide (CMR) 401 #proxy
 1 Nimble Obstructionist (HOU) 40
@@ -119,21 +138,25 @@
 1 Putrid Imp (TOR) 77
 1 Qasali Pridemage (2X2) 267
 1 Reclamation Sage (FDN) 231
+1 Recruitment Officer (BRO) 23
 1 Reef Worm (MH3) 271
+1 Reflector Mage (PLST) OGW-157
 1 Remorseful Cleric (SOC) 164
+1 Resolute Reinforcements (FDN) 145
 1 Restoration Angel (INR) 38
 1 Ria Ivor, Bane of Bladehold (ONE) 214
+1 Rotting Regisaur
 1 Ryusei, the Falling Star (C17) 141
 1 Sai, Master Thopterist (DRC) 82
 1 Sakashima the Impostor (PLST) SOK-53 #proxy
 1 Sakura-Tribe Elder (CLB) 832
 1 Savra, Queen of the Golgari (RVR) 218
 1 Scavenging Ooze (FDN) 232
+1 Scrapheap Scrounger (KLD) 231
 1 Searslicer Goblin (FDN) 93
 1 Shadowmage Infiltrator (NCC) 351
 1 Shriekmaw (ECC) 85
 1 Silver Myr (NEC) 158
-1 Silvos, Rogue Elemental (EMA) 186
 1 Siren Stormtamer (LCC) 171
 1 Slumbering Dragon (M13) 148
 1 Smoldering Egg (MID) 159
@@ -144,6 +167,7 @@
 1 Sphinx of the Second Sun (MKC) 118
 1 Springbloom Druid (TDC) 271
 1 Squee, Goblin Nabob (SOC) 254
+1 Stalactite Stalker (LCI) 122
 1 Starnheim Courser (KHM) 32
 1 Steel Hellkite (TDC) 327
 1 Steel Overseer (EOC) 144
@@ -154,6 +178,7 @@
 1 Tatyova, Benthic Druid (FDN) 247
 1 Thieving Skydiver (OTC) 118
 1 Thopter Engineer (C21) 181
+1 Thraben Inspector (CMM) 66
 1 Thunderbreak Regent (TDC) 241
 1 Thundering Raiju (NEO) 166
 1 Tilonalli's Summoner (RIX) 121
@@ -162,9 +187,11 @@
 1 Traxos, Scourge of Kroog (BRC) 170
 1 Triplicate Titan (DRC) 143
 1 Troll Ascetic (CM2) 146
+1 Undead Butler (VOW) 133
 1 Venser, Shaper Savant (2X2) 66
 1 Vexing Devil (INR) 178
 1 Vile Entomber (FDN) 616
+1 Voldaren Epicure (INR) 182
 1 Wall of Blossoms (TDC) 277
 1 Whisper, Blood Liturgist (CMM) 198
 1 Wild Mongrel (UMA) 194
@@ -182,11 +209,12 @@
 1 Bonesplitter (CMR) 458
 1 Boros Signet (CLU) 220
 1 Chromatic Star (2XM) 239
-1 Colossus Hammer (M20) 223 #proxy
+1 Colossus Hammer (M20) 223
 1 Conjurer's Closet (DRC) 126
 1 Darksteel Axe (2XM) 247
 1 Dimir Signet (CLU) 221
 1 Embercleave (ELD) 120 #proxy
+1 Grafted Wargear (CMR) 312
 1 Grimoire of the Dead (C19) 213
 1 Helm of the Host (BLC) 276
 1 Isochron Scepter (2XM) 264
@@ -200,11 +228,12 @@
 1 Orochi Hatchery (C15) 260
 1 Orzhov Signet (DRC) 134
 1 Pithing Needle (M10) 217
+1 Pyrite Spellbomb (SLD) 676 *F*
 1 Rakdos Signet (DSC) 250
 1 Sculpting Steel (MOC) 374
 1 Swiftfoot Boots (TDC) 328
-1 Sword of Vengeance (BLB) 395
 1 Sword of the Animist (CMM) 413
+1 Sword of Vengeance (BLB) 395
 1 Symmetry Matrix (BRO) 252
 1 Talisman of Creativity (WHO) 248
 1 Thran Dynamo (CMM) 658
@@ -213,12 +242,15 @@
 
 [SPONTANZAUBER]
 1 Abrade (SOC) 234
+1 Ancient Grudge (TSR) 151
 1 Argivian Find (WTH) 6
 1 Brainstorm (CMD) 40
 1 Counterspell (7ED) 67
 1 Cryptic Command (PLST) IMA-48 #proxy
 1 Dark Ritual (ITP) 19
 1 Daze (JVC) 23
+1 Dromoka's Command (PLST) DTK-221
+1 Electrolyze (STA) 60 *F*
 1 Electrostatic Bolt (MRD) 89
 1 Essence Flux (INR) 64
 1 Evacuation (9ED) 75
@@ -227,7 +259,7 @@
 1 Fault Line (USG) 185
 1 Frantic Search (TDC) 153
 1 Go for the Throat (2X2) 76
-1 Harrow (40K) 216
+1 Growth Spiral (RNA) 178
 1 Inspiring Call (FDN) 226
 1 Into the Roil (CMR) 397
 1 Izzet Charm (2XM) 202
@@ -239,17 +271,21 @@
 1 Negate (ORI) 65
 1 Oblation (C21) 97
 1 Path to Exile (SOC) 159
-1 Prismari Command (SOC) 323 #proxy
+1 Prismari Command (SOC) 323
 1 Prizefight (SNC) 154
 1 Quandrix Command (SOC) 325
 1 Rakdos Charm (EOC) 125
+1 Reinterpret
 1 Renounce the Guilds (DGM) 5
+1 Repudiate // Replicate (RVR) 249
 1 Retaliate (5DN) 13
 1 Return of the Wildspeaker (ECC) 115
 1 Royal Treatment (WOE) 183
 1 Seething Song (C21) 179
+1 Supreme Will
 1 Swords to Plowshares (SOC) 179
 1 Terminate (DMC) 172
+1 Thirst for Discovery (VOW) 85
 1 Thirst for Knowledge (2XM) 71
 1 Tyvar's Stand (SOC) 291
 1 Untimely Malfunction (DSK) 161
@@ -263,6 +299,7 @@
 1 Cruel Edict (P02) 67
 1 Cultivate (LTC) 236
 1 Decree of Pain (CMM) 148
+1 Deep Analysis (SOC) 194
 1 Devil's Play (ISD) 140
 1 Dread Return (DDQ) 55
 1 Drown in Ichor (ONE) 91
@@ -271,7 +308,8 @@
 1 Faithless Looting (SOC) 244
 1 Firespout (CLU) 190
 1 Gleeful Demolition (ONE) 134
-1 Kodama's Reach (OTC) 196
+1 Light Up the Stage (SLD) 2528 *F*
+1 Lingering Souls (FIC) 245
 1 Living Death (TDC) 185
 1 March of Souls (PLS) 10
 1 Nature's Lore (S99) 136
@@ -313,7 +351,6 @@
 1 Rhythm of the Wild (RVR) 217
 1 Rite of Passage (5DN) 91
 1 Search for Azcanta (XLN) 74
-1 Sneak Attack (DMR) 139 #proxy
 1 The Eldest Reborn (DSC) 139
 
 [SCHLACHTEN]
@@ -331,7 +368,8 @@
 1 Darksteel Citadel (C21) 285
 1 Dimir Aqueduct (DSC) 270
 1 Drossforge Bridge (MH2) 246
-1 Goldmire Bridge (MOC) 407 #proxy
+1 Foreboding Ruins
+1 Goldmire Bridge (MOC) 407
 1 Golgari Rot Farm (ECC) 151
 1 Great Furnace (EOC) 161
 1 Gruul Turf (ECC) 152
@@ -340,15 +378,20 @@
 1 Mistvault Bridge (MH2) 249
 1 Mystic Monastery (BLC) 318
 1 Orzhov Basilica (DRC) 164
+1 Raging Ravine
 1 Rakdos Carnarium (ECC) 161
 1 Razortide Bridge (EOC) 171
+1 Rootbound Crag
 1 Rustvale Bridge (PIP) 285
+1 Sandsteppe Citadel (ECC) 164
 1 Seat of the Synod (EOC) 176
 1 Selesnya Sanctuary (CLU) 246
 1 Silverbluff Bridge (EOC) 180
 1 Simic Growth Chamber (DSC) 298
 1 Slagwoods Bridge (DRC) 171
 1 Tanglepool Bridge (DRC) 175
+1 Temple of Deceit
+1 Temple of Triumph
 1 Thornglint Bridge (MH2) 258
 1 Thriving Bluff (ECC) 170
 1 Thriving Grove (ECC) 171
@@ -361,78 +404,60 @@
 [INCLUDES]
 1 Adeline, Resplendent Cathar (MID) 1
 1 Alela, Artful Provocateur (SLD) 1197 *F*
-1 Ancient Grudge (TSR) 151
 1 Barbed Spike (MH2) 5
 1 Blade Splicer (2XM) 9
 1 Blood Fountain (J25) 407
 1 Bloodbraid Elf (M3C) 256
 1 Bloodsoaked Champion (CLB) 740
 1 Broadside Bombardiers (LCC) 86
-1 Cankerbloom (ONE) 294
-1 Cathar Commando (MID) 10
 1 Charming Prince (FDN) 568
 1 Consider (CLU) 84
 1 Containment Priest (M21) 314 *F*
 1 Courser of Kruphix (A25) 164
 1 Crime Novelist (MKM) 121
-1 Deep Analysis (SOC) 194
 1 Devilish Valet (BLC) 195
 1 Dragon's Rage Channeler (MH2) 121
 1 Dreadmalkin (RVR) 75
-1 Dromoka's Command (PLST) DTK-221
+1 Duress (FDN) 606
 1 Duskwatch Recruiter (INR) 193
-1 Electrolyze (STA) 60 *F*
 1 Emry, Lurker of the Loch (EOC) 71
 1 Enduring Curiosity (DSK) 51
-1 Evolution Witness (MH3) 151
 1 Faerie Vandal (SNC) 44
-1 Figure of Destiny (2X2) 213
 1 Frontier Bivouac (DRC) 157
 1 Ghave, Guru of Spores (SLD) 1137 *F*
 1 Goblin Sledder (ONS) 209
-1 Grafted Wargear (CMR) 312
 1 Grim Lavamancer (DMR) 434
 1 Grist, the Hunger Tide (M3C) 264
 1 Guardian of Ghirapur (MOM) 16
 1 Haywire Mite (SOC) 349
 1 Hopeful Initiate (INR) 27
+1 Hostage Taker
 1 Ichor Wellspring (BRR) 21
 1 Inti, Seneschal of the Sun (PLCI) 156p
 1 Keeper of Fables (JMP) 407
 1 Kitchen Finks (MMA) 190
+1 Kitesail Freebooter (M21) 107
 1 Knight of Autumn (GRN) 183
 1 Knight of the Ebon Legion (M20) 105
-1 Krenko, Baron of Tin Street (MKM) 135
 1 Kutzil, Malamet Exemplar (LCI) 304 *F*
 1 Ledger Shredder (SNC) 46
-1 Light Up the Stage (SLD) 2528 *F*
 1 Liliana's Standard Bearer (SCD) 87
-1 Lingering Souls (FIC) 245
 1 Lion Sash (NEO) 26
-1 Llanowar Visionary (PLST) M21-193
 1 Looter il-Kor (CMM) 102
 1 Loran of the Third Path (PBRO) 12p
 1 Loxodon Warhammer (DDG) 31
-1 Lurrus of the Dream-Den (MUL) 51
-1 Man-o'-War (DMR) 58
 1 Market Gnome (LCI) 22
-1 Nested Shambler (MH2) 95
 1 Nomad Outpost (C20) 294
 1 Opulent Palace (C19) 264
 1 Pelt Collector (GRN) 141
 1 Phantasmal Image (M12) 72
 1 Phyrexian Delver (INV) 115
 1 Ponder (M10) 68
-1 Pyrite Spellbomb (SLD) 676 *F*
 1 Quirion Beastcaller (DMU) 175
 1 Rabbit Battery (PLST) NEO-157
-1 Recruitment Officer (BRO) 23
-1 Reflector Mage (PLST) OGW-157
-1 Resolute Reinforcements (FDN) 145
-1 Sandsteppe Citadel (ECC) 164
+1 Ram Through (CMM) 314
 1 Savage Lands (ECC) 165
 1 Scrap Trawler (MOC) 373
-1 Scrapheap Scrounger (KLD) 231
 1 Scrapwork Mutt (BRO) 164
 1 Seaside Citadel (ECC) 166
 1 Seasoned Pyromancer (2X2) 123
@@ -447,20 +472,17 @@
 1 Soulherder (KHC) 93
 1 Spectral Procession (DDK) 26
 1 Spirited Companion (NEO) 38
-1 Stalactite Stalker (LCI) 122
 1 Stitcher's Supplier (TDC) 196
 1 Stonecoil Serpent (SOC) 356
 1 Storm-Kiln Artist (PLST) OTC-181
 1 Student of Warfare (PLST) ROE-47
 1 Temur Sabertooth (SLD) 308 *E*
-1 Thirst for Discovery (VOW) 85
-1 Thraben Inspector (CMM) 66
 1 Tireless Provisioner (MH2) 180
 1 Tough Cookie (WOE) 193
 1 Treasure Map (XLN) 250
-1 Undead Butler (VOW) 133
-1 Voldaren Epicure (INR) 182
 1 Walking Ballista (FIC) 371
 1 Wedding Announcement (VOW) 45
 1 Welcoming Vampire (TDC) 140
 1 Woe Strider (SOC) 231
+
+[CUTS]

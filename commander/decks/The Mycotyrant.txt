@@ -59,7 +59,7 @@
 1 Patchwork Beastie (DSK) 195
 1 Phyresis (MBS) 49
 1 Phyrexian Tower (UMA) 248 #proxy
-1 Remunap excavator #proxy
+1 Ramunap Excavator #proxy
 1 Riveteers Overlook (SNC) 255
 1 Sakura-Tribe Elder (CHK) 239
 1 Saryth, the Viper's Fang (MKC) 185 #proxy

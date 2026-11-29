@@ -92,3 +92,5 @@
 [INCLUDES]
 1 Anim Pakal, Thousandth Moon (LCI) 300
 1 Boros Charm (FDN) 721
+
+[CUTS]

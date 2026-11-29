@@ -1,10 +1,12 @@
 // STATUS: BUILD – unfertig, noch nicht gespielt
 // Idee: rote Binder-Karten verbauen; daraus wurde ein komplett verrücktes Chaos-Deck
+// Kiki-Jiki, Mirror Breaker aus dem Cube (26.11.2026): kopiert geklaute Kreaturen (Insurrection, Twist Allegiance) und Kreaturen mit Einsteige-Effekt; die Kopien bleiben. Risiko: Confusion in the Ranks kann ihn an Gegner geben.
 
 [COMMANDER]
-1 Norin the Wary (TSP) 171
+1 Norin the Wary (TSP) 171 #fehlt
 
 [KREATUREN]
+1 Kiki-Jiki, Mirror Breaker (IMA) 136
 1 Pain Distributor (MOC) 33
 1 Professional Face-Breaker (SNC) 116
 1 Runaway Steam-Kin (GRN) 115
@@ -20,7 +22,7 @@
 
 [SPONTANZAUBER]
 1 Brand (USG) 176
-1 Chaos Warp (LCC) 221
+1 Chaos Warp (LCC) 221 #proxy
 1 Fighting Chance (EXO) 82
 1 Final Fortune (7ED) 182
 1 Lightning Bolt (BTD) 41
@@ -29,7 +31,7 @@
 
 [HEXEREIEN]
 1 Breaking Point (JUD) 81
-1 Gamble (USG) 188
+1 Gamble (USG) 188 #proxy
 1 Game of Chaos (ICE) 186
 1 Illicit Auction (6ED) 190
 1 Insurrection (ONS) 213
@@ -47,6 +49,8 @@
 1 Risky Move (ONS) 223
 
 [LÄNDER]
+1 Darksteel Citadel (C21) 285
+26 Mountain (SOS) 278
 1 Myriad Landscape (ONC) 159
 
 [INCLUDES]
@@ -58,7 +62,6 @@
 1 Buried Ruin (EOC) 150
 1 Castle Embereth (TDC) 347
 1 Coveted Jewel (BLC) 268
-1 Darksteel Citadel (C21) 285
 1 Dwarven Mine (ELD) 243
 1 Endless Atlas (CMM) 947
 1 Faithless Looting (INR) 151
@@ -75,7 +78,6 @@
 1 Liquimetal Torque (MH2) 228
 1 Mogg Infestation (STH) 93
 1 Mogg War Marshal (DMR) 131
-26 Mountain (SOS) 278
 1 Pandemonium (TSB) 68
 1 Pia and Kiran Nalaar (PLST) ORI-157
 1 Possibility Storm (DGM) 34
