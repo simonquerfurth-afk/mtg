@@ -1,3 +1,11 @@
+// Strategie: Golgari-Descend-Bestie: Jede Runde kommen möglichst viele bleibende Karten in den Friedhof (Self-Mill, Länder opfern, Kreaturen opfern); The Mycotyrant macht daraus Fungus-Token und wächst mit ihnen. Die Token füttern Opfer- und Drain-Effekte, Smokestack und Oppression halten den Tisch klein. Das Deck darf richtig zuschlagen.
+// KI-Regeln:
+//   • Darf eine Bestie werden – hohes Power-Level ist erwünscht.
+//   • Neue Karten sind bleibende Karten (nur sie zählen fürs Descend); Spontanzauber und Hexereien nur mit sehr guter Begründung.
+//   • Land Destruction nur situativ.
+//   • Abgrenzung zu Disa (Goyfs) und Prossh (Token-Verdoppler).
+// Power-Level: Ziel 8, aktuell 7
+
 [COMMANDER]
 1 The Mycotyrant (LCI) 305
 

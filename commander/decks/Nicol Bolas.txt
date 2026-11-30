@@ -1,3 +1,11 @@
+// Strategie: Grixis-Superfriends: Nicol Bolas, the Ravager führt eine Planeswalker-Armee an, geschützt durch Counter, Sweeper und Discard; The Chain Veil, Rings of Brighthearth und Spark Double holen mehr aus den Fähigkeiten. Der einzige Bolas ist der Commander selbst – die übrigen Bolas-Versionen weichen für schnellere Planeswalker-Synergien.
+// KI-Regeln:
+//   • Commander bleibt Nicol Bolas, the Ravager (Rückseite Nicol Bolas, the Arisen ist der große Bolas).
+//   • Die übrigen Bolas-Planeswalker sind geplante Cuts (zu schwerfällig) – nicht wieder vorschlagen.
+//   • Bevorzugt: Planeswalker-Synergien, Schutz für Planeswalker und Board Wipes, die eigene Planeswalker verschonen.
+//   • Reality Fracture (FRA) liefert Planeswalker-Synergien, z. B. Sanctum Lurker und die Annex-Länder.
+// Power-Level: Ziel 6, aktuell 5
+
 [COMMANDER]
 1 Nicol Bolas, the Ravager (M19) 218
 

@@ -1,3 +1,9 @@
+// Strategie: Gruul-Dschungelbuch: Kibo verteilt Bananen an alle, und jedes gegnerische Artefakt, das im Friedhof landet, macht die ganze Affenbande größer. Artefakt-Zerstörung, Kibos Angriffe und große Affen wie Kogla und Gorilla Titan bringen den Sieg.
+// KI-Regeln:
+//   • Thema vor Effizienz: Kreaturen möglichst Affen oder Dschungelbuch-Figuren (Wolf, Tiger, Bär, Panther, Schlange, Elefant).
+//   • Artefakt-Zerstörung ist Synergie, auch gegnerische Bananen zählen.
+// Power-Level: Ziel 4, aktuell 4
+
 [COMMANDER]
 1 Kibo, Uktabi Prince (J22) 40
 

@@ -1,3 +1,10 @@
+// Strategie: Simic-Meeresungeheuer: Viel Ramp und viele Zauber wecken Arixmethes schnell, danach übernehmen Krakens, Leviathane und Seeschlangen das Meer – mit Kiora und Thassa als Herrscherinnen der Tiefe.
+// KI-Regeln:
+//   • Thema und Effizienz: Karten ohne Meeresbezug nicht vorschlagen (Seeungeheuer, Meervolk, Meeresgötter, Fluten). Unter den thematischen Karten die effizienteste wählen.
+//   • Ramp-Deck: Ramp für 3 Mana ist hier erlaubt.
+//   • Eines der wichtigsten Themendecks.
+// Power-Level: Ziel 5, aktuell 5
+
 [COMMANDER]
 1 Arixmethes, Slumbering Isle (C18) 38
 

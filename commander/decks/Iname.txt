@@ -1,3 +1,13 @@
+// Strategie: Mono-schwarzer Spirit-Friedhof: Iname wirft alle Spirits auf einmal in den Friedhof. Massenreanimation (Living Death, Twilight's Call, Dawn of the Dead) und wiederkehrende Spirits bringen sie zurück. Das Deck ist eine Glaskanone – Friedhofs-Hate fangen Elixir of Immortality, Feldon's Cane, Thran Foundry und Perpetual Timepiece ab.
+// KI-Regeln:
+//   • Nicht cutten: Feldon's Cane – Gehört zum Sicherheitsgurt der Strategie. Falls jemand den Friedhof entfernt mit bspw. Bojuka Bog kann er der rettende Anker sein. Oder auch um Iname neu zu zünden.
+//   • Nicht cutten: Elixir of Immortality – Gehört zum Sicherheitsgurt der Strategie. Falls jemand den Friedhof entfernt mit bspw. Bojuka Bog kann er der rettende Anker sein. Oder auch um Iname neu zu zünden.
+//   • Nicht cutten: Thran Foundry – Gehört zum Sicherheitsgurt der Strategie. Falls jemand den Friedhof entfernt mit bspw. Bojuka Bog kann er der rettende Anker sein. Oder auch um Iname neu zu zünden.
+//   • Nicht cutten: Perpetual Timepiece – Gehört zum Sicherheitsgurt gegen Friedhofs-Hate (mischt Karten aus dem Friedhof zurück in die Bibliothek).
+//   • Glaskanone: immer mindestens 4 Schutzkarten gegen Friedhofs-Hate (z. B. Bojuka Bog) im Deck halten.
+//   • Neue Kreaturen möglichst Spirits.
+// Power-Level: Ziel 6, aktuell 6
+
 [COMMANDER]
 1 Iname, Death Aspect (CHK) 118
 

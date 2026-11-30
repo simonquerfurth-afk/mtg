@@ -1,3 +1,10 @@
+// Strategie: Counter und Bounce bremsen den Gegner früh, danach übernehmen große Seeungeheuer.
+// KI-Regeln:
+//   • Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+//   • Keine Bibliothekssuche und keine Tutoren.
+//   • Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+//   • Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
 [DECK]
 2 Aether Channeler (BLC) 160
 1 Aetherize (ZNC) 23

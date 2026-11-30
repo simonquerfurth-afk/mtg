@@ -1,3 +1,9 @@
+// Strategie: Orzhov-Aristokraten in Dauerschleife: Billige Kreaturen werden geopfert und über Lurrus jede Runde aus dem Friedhof neu gewirkt. Elas macht jedes Kommen zu Leben und jedes Sterben zu Lebensverlust bei allen Gegnern.
+// KI-Regeln:
+//   • Pflicht: Lurrus ist Companion – jede bleibende Karte (Kreatur, Artefakt, Verzauberung, Planeswalker) hat MV ≤ 2. Länder, Spontanzauber und Hexereien sind frei.
+//   • Kein Token-Deck: keine Token-Verdoppler, Token nur als Nebeneffekt (Abgrenzung zu Prossh).
+// Power-Level: Ziel 6, aktuell 6
+
 [COMMANDER]
 1 Elas il-Kor, Sadistic Pilgrim (DMU) 297
 1 Lurrus of the Dream-Den (MUL) 51

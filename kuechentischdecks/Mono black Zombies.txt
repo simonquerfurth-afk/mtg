@@ -1,3 +1,10 @@
+// Strategie: Zombies kommen immer wieder (Jadar, Cemetery Reaper), Blood Artist und Carrion Feeder belohnen das Opfern, Grave Titan ist die Bombe.
+// KI-Regeln:
+//   • Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+//   • Keine Bibliothekssuche und keine Tutoren.
+//   • Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+//   • Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
 [DECK]
 2 Blood Artist (VOC) 119
 3 Carrion Feeder (SCG) 59

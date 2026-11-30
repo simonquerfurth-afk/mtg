@@ -1,3 +1,9 @@
+// Strategie: Bant-Politik: Jeder eigene Zauber lässt einen Gegner ziehen und macht eine Kreatur größer und fliegend; beim zweiten Auslösen pro Zug ziehst du selbst zwei Karten. Deals und Tempt-Karten lenken den Tisch, gewonnen wird über eigenes Kartenziehen (Psychosis Crawler, Triskaidekaphile) und Kreaturen mit Countern.
+// KI-Regeln:
+//   • Precon – bleibt so; keine Änderungsvorschläge, außer Simon fragt ausdrücklich.
+//   • Sol Ring bleibt (Precon).
+// Power-Level: Ziel 5, aktuell 5
+
 [COMMANDER]
 1 Ms. Bumbleflower (BLC) 3 *F*
 

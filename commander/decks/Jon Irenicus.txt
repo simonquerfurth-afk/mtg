@@ -1,3 +1,10 @@
+// Strategie: Dimir-Danaergeschenke: Jon verschenkt jede Runde eine Kreatur, die ihrem neuen Besitzer schadet (Abyssal Persecutor, Lord of the Pit, Phyrexian Negator); die Geschenke müssen die anderen Gegner angreifen, und jeder Angriff zieht dir eine Karte. Diebstahl- und Tauschkarten holen das Beste zurück. Im Endspiel eins gegen eins gewinnt das Deck über Kontrolltausch (Reins of Power, Mindslaver) und einen eigenen Finisher.
+// KI-Regeln:
+//   • Neue Kreaturen sollen als Geschenk funktionieren: Nachteil für den Kontrolleur oder Rückhol-Effekt.
+//   • Kontrollwechsel vor reinem Removal.
+//   • Bekannte Lücke: Finisher fürs Endspiel eins gegen eins (dort greifen verschenkte Kreaturen Simon an) – Exsanguinate ist als Finisher eingeplant (X groß über Cabal Coffers und Urborg).
+// Power-Level: Ziel 6, aktuell 5
+
 [COMMANDER]
 1 Jon Irenicus, Shattered One (CLB) 278
 

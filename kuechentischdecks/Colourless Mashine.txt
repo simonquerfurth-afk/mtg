@@ -1,3 +1,13 @@
+// Strategie: Kleine Myr bauen Mana und Masse auf, Steel Overseer und Myr Galvanizer machen sie größer, Myr Battlesphere ist das Finale.
+// KI-Regeln:
+//   • Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+//   • Keine Bibliothekssuche und keine Tutoren.
+//   • Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+//   • Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+//   • Nicht cutten: Alloy Myr – Wie bereits besprochen ist die Karte wegen den Kosten für Urtet wichtig, wichtig.
+//   • Nicht vorschlagen: Chief of the Foundry – Kein Myr, zu wenig synergie. Passt nicht zur Maschinen Idee.
+// Power-Level: aktuell 5.5
+
 [DECK]
 2 Copper Myr (MRD) 158
 3 Darksteel Citadel (2XM) 315

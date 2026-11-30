@@ -1,3 +1,9 @@
+// Strategie: Esper-Verzauberungen: Pillow-Fort (Ghostly Prison, Propaganda, Sphere of Safety) und Removal auf Verzauberungen sichern das Spiel. Zur macht teure Verzauberungen zu Kreaturen mit Deathtouch, Lifelink und Hexproof, Opalescence animiert alle auf einmal.
+// KI-Regeln:
+//   • Neue Nicht-Land-Karten bevorzugt Verzauberungen; höhere MV ergibt über Zur eine stärkere Kreatur.
+//   • Verteidigung und Aufbau, kein harter Lock – das Lock-Deck ist Kykar (Zurs Animation kostet {1}{W} pro Verzauberung und ist als Lock-Motor zu langsam).
+// Power-Level: Ziel 6, aktuell 5
+
 [COMMANDER]
 1 Zur, Eternal Schemer (DMU) 228
 

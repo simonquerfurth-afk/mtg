@@ -1,3 +1,11 @@
+// Strategie: Artefakt-Engine in vier Farben: Thopter, Servos und Schrott-Artefakte werden erzeugt und über Breya, Krark-Clan Ironworks und Co. geopfert – für Schaden, Removal und Kartenvorteil. Urza, Tezzeret und Daretti treiben die Engine an.
+// KI-Regeln:
+//   • Bekannte Schwachstelle: Removal und Board Wipes – Vorschläge zuerst dort. Ramp und Kartenvorteil sind reichlich da.
+//   • Nicht vorschlagen: Karn, Scion of Urza – zu langsam, löst kein Problem
+//   • Ramp für 3 Mana ist okay, wenn das Artefakt einen eigenen starken Effekt hat (z. B. Cursed Mirror).
+//   • Gewinnt über Engine und Opfern, nicht über Kampf – Abgrenzung zu Alibou ist wichtig.
+// Power-Level: Ziel 7, aktuell 6
+
 [COMMANDER]
 1 Breya, Etherium Shaper (MH3) 289
 

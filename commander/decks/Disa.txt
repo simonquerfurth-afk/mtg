@@ -1,3 +1,10 @@
+// Strategie: Jund-Goyfs: Self-Mill, Opfern und Looten füllen den Friedhof mit vielen Kartentypen. Disa bringt Lhurgoyfs, die aus Bibliothek oder Hand in den Friedhof kommen, direkt ins Spiel; Kampfschaden erzeugt zusätzliche Tarmogoyf-Token.
+// KI-Regeln:
+//   • Precon – vorerst unverändert lassen; keine Änderungsvorschläge, außer Simon fragt ausdrücklich.
+//   • Sol Ring bleibt (Precon).
+//   • Bei späteren Änderungen: Kartentyp-Vielfalt und Self-Mill bevorzugen; Abgrenzung zu The Mycotyrant (Disa = Goyfs + Kampf).
+// Power-Level: Ziel 5, aktuell 5
+
 [COMMANDER]
 1 Disa the Restless (M3C) 12 *F*
 

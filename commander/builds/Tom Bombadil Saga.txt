@@ -1,3 +1,10 @@
+// Strategie: Fünffarbiges Saga-Deck mit Tom als Geschichtenerzähler: Jede abgeschlossene Saga deckt die nächste auf, ab vier Lore-Countern ist Tom geschützt. Zu jeder Saga gibt es eine kleine Geschichte, die man am Tisch erzählen kann, wenn es sich anbietet.
+// KI-Regeln:
+//   • Bevorzugt: Sagas oder Karten, die Sagas beschleunigen oder wiederholen (Proliferate, Lore-Counter, Zurückholen).
+//   • Fremdwelten erlaubt (bewusste Ausnahme): Tom erzählt Geschichten aus allen Welten.
+//   • Zu jeder Saga soll eine kurze Geschichte entstehen – beim Schreiben unterstützen.
+// Power-Level: Ziel 6
+// Notizen:
 // STATUS: BUILD – unfertig, noch nicht gespielt
 
 [COMMANDER]

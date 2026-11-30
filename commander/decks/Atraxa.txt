@@ -1,3 +1,11 @@
+// Strategie: Blink-Value in vier Farben: Kreaturen mit starken ETB-Effekten werden über Flicker-Karten, Panharmonicon und Soulherder mehrfach ausgelöst. Atraxa ist der große Kartenvorteil-Zug und wird selbst geblinkt oder zurückgeholt. Gewonnen wird über wiederholte ETB-Effekte (Massacre Wurm, Elesh Norn), nicht über Endlos-Combos.
+// KI-Regeln:
+//   • Keine Endlos-Combos aus zwei Karten; Combos aus 3–4 Karten sind okay, werden aber nicht gezielt gesucht.
+//   • Neue Kreaturen nur mit relevantem ETB-Effekt.
+//   • Möglichst viele Kartentypen behalten (Atraxa nimmt pro Typ eine Karte).
+//   • Kern ist Blink – Abgrenzung zu Zur (Verzauberungen) und Elas/Lurrus (Rekursion).
+// Power-Level: Ziel 7, aktuell 7
+
 [COMMANDER]
 1 Atraxa, Grand Unifier (ONE) 196
 

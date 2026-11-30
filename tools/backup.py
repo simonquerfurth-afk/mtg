@@ -38,8 +38,28 @@ def def_st(sec):
     return "m" if sec == "SIDEBOARD" else "o"
 
 
+def meta_lines(d):
+    """Strategie, KI-Regeln und Power-Level aus der App als Kommentarzeilen."""
+    out = []
+    if (d.get("goal") or "").strip():
+        lines = [l.strip() for l in d["goal"].split("\n") if l.strip()]
+        out.append("// Strategie: " + lines[0])
+        out += ["//   " + l for l in lines[1:]]
+    if (d.get("aiRules") or "").strip():
+        out.append("// KI-Regeln:")
+        out += ["//   " + l.strip() for l in d["aiRules"].split("\n") if l.strip()]
+    pl = [f"Ziel {d['plWant']}" if d.get("plWant") else "", f"aktuell {d['plNow']}" if d.get("plNow") else ""]
+    if any(pl):
+        out.append("// Power-Level: " + ", ".join(x for x in pl if x))
+    return out
+
+
 def deck_text(d):
-    out = [f"// {n}" for n in (d.get("notes") or "").split("\n") if n.strip()]
+    out = meta_lines(d)
+    notes = [f"// {n}" for n in (d.get("notes") or "").split("\n") if n.strip()]
+    if out and notes:
+        out.append("// Notizen:")
+    out += notes
     for s in d["sections"]:
         if out: out.append("")
         out.append(f"[{SECTEXT.get(s['name'], s['name'])}]")

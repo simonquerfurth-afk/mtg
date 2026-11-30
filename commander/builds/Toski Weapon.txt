@@ -1,3 +1,11 @@
+// Strategie: Monogrünes Equipment als Deckbau-Challenge der Gruppe (bricht mit den üblichen Archetypen): Toski ist unzerstörbar und muss angreifen; Schwerter und andere Ausrüstung machen ihn zur Bedrohung, jeder Treffer zieht eine Karte. Geschützt wird Toski mit Antworten, die man in Grün nicht erwartet (grüne Counter, Schutzzauber).
+// KI-Regeln:
+//   • Monogrün + Equipment bleibt (Gruppen-Challenge).
+//   • Die Schwerter laufen als Proxy-Set (Aquarell) – Proxies sind hier ausdrücklich okay.
+//   • Ausrüstung mit Evasion, Schutz oder Kartenvorteil vor reinem Kraftzuwachs.
+//   • Bevorzugt: grüne Counter und überraschende Schutzkarten für Toski; Reality Fracture (FRA) darauf prüfen.
+// Power-Level: Ziel 5
+// Notizen:
 // STATUS: BUILD – unfertig, noch nicht gespielt
 // Idee: monogrünes Equipment-Deck mit Toski als Träger; falls es nicht funktioniert, Strategie aufheben und anpassen
 

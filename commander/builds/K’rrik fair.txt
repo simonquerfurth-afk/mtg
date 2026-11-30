@@ -1,3 +1,11 @@
+// Strategie: Mono-Schwarz mit Leben als Mana: K'rrik lässt jedes {B} mit 2 Leben bezahlen, Lifelink und Gray Merchant füllen das Leben wieder auf. Ziel ist ein Combo-Sieg über Tutoren, Bolas's Citadel und Drain-Effekte – budgetbewusst, nicht cEDH.
+// KI-Regeln:
+//   • Combo-Sieg ja, cEDH nein.
+//   • Nicht zu teuer: teure Einzelkarten nur, wenn sie das Konzept tragen (dann als Proxy).
+//   • Tutoren sind erlaubt.
+//   • Klare Abgrenzung zu Iname (Spirits/Friedhof) und Tinybones (Discard-Lock): K'rrik = Leben als Ressource + Combo.
+// Power-Level: Ziel 6
+// Notizen:
 // STATUS: BUILD – unfertig, noch nicht gespielt
 
 [COMMANDER]

@@ -1,3 +1,18 @@
+// Strategie: Group Hug als Zaubertrick: lange harmlos wirken, allen Karten schenken und dann in einem Zug überraschend gewinnen – Approach of the Second Sun (mit Narset's Reversal sofort zweimal gewirkt), Bibliothek leeren mit Thassa's Oracle, Laboratory Maniac oder Jace, oder Fractured Identity auf Leveler, damit jeder Gegner einen Leveler bekommt.
+// KI-Regeln:
+//   • Fassade wahren: Neue Karten sollen harmlos oder großzügig wirken.
+//   • Combos sind erlaubt, wenn sie zum Zaubertrick passen.
+//   • Nicht cutten: Approach of the Second Sun – Siegkarte
+//   • Nicht cutten: Narset's Reversal – kopiert Approach für den Sofortsieg
+//   • Nicht cutten: Thassa's Oracle – Siegkarte
+//   • Nicht cutten: Laboratory Maniac – Siegkarte
+//   • Nicht cutten: Jace, Wielder of Mysteries – Siegkarte
+//   • Nicht cutten: Fractured Identity – gibt jedem Gegner einen Leveler
+//   • Nicht cutten: Leveler – Siegkarte zusammen mit Fractured Identity
+//   • Schutz für den Sieg-Zug hat Vorrang (Gleaming Splendor und Bilbo's Gambit sind geplant).
+//   • Abgrenzung zu Ms. Bumbleflower: dort offenes Group Hug, hier versteckter Sieg.
+// Power-Level: Ziel 6, aktuell 6
+
 [COMMANDER]
 1 Kwain, Itinerant Meddler (PL23) 3 *F*
 

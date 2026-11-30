@@ -1,3 +1,10 @@
+// Strategie: Monoblaues Spellslinger-Deck (Wichtelgeschenk): viele billige Cantrips, Spontanzauber und Hexereien, jeder davon macht über Talrand einen 2/2-Drachen. Counter und Bounce halten den Tisch klein; die Drachenarmee und Day of the Dragons gewinnen in der Luft.
+// KI-Regeln:
+//   • Geschenk (Wichteldeck): DNA erhalten – nur wenige, gezielte Änderungen.
+//   • Sol Ring bleibt (Geschenk).
+//   • Wenige Kreaturen – Instants und Sorceries sind der Motor; billige Cantrips vor teuren Zaubern.
+// Power-Level: Ziel 5, aktuell 5
+
 [COMMANDER]
 1 Talrand, Sky Summoner (CMM) 124
 

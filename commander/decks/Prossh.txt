@@ -1,3 +1,9 @@
+// Strategie: Jund-Kobold-Aristokraten: Prossh bringt beim Wirken X Kobolde, Doubling Season und Parallel Lives vervielfachen die Token. Gewonnen wird über Schaden pro Token und Opfer: Impact Tremors, Goblin Bombardment, Goblin Sharpshooter, Blood Artist und Grave Pact.
+// KI-Regeln:
+//   • Effekte, die vom erneuten Wirken von Prossh profitieren, sind willkommen.
+//   • Abgrenzung zu Elas/Lurrus (Rekursion, kein Token-Deck) und The Mycotyrant (Friedhof/Länder).
+// Power-Level: Ziel 8, aktuell 8
+
 [COMMANDER]
 1 Prossh, Skyraider of Kher (SLD) 1717
 

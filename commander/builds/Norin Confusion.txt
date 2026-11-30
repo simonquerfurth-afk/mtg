@@ -1,3 +1,10 @@
+// Strategie: Rotes Chaos aus dem Binder: Die Kontrolle über Karten wechselt ständig (Confusion in the Ranks, Thieves' Auction, Insurrection, Bedlam). Norin ist kaum zu erwischen und löst bei jedem Zurückkommen Effekte aus. Hier finden die weirden roten Binder-Karten ein Zuhause – Simon nutzt das Chaos am besten.
+// KI-Regeln:
+//   • Zweck: rote Binder-Karten verwenden – zuerst freie Originale, Zukauf nur wenig.
+//   • Spaß vor Effizienz, aber das Deck braucht einen erkennbaren Weg, aus dem Chaos zu gewinnen.
+//   • Bevorzugt: Karten, die auf Zauber aller Spieler oder auf Norins Kommen und Gehen reagieren.
+// Power-Level: Ziel 5
+// Notizen:
 // STATUS: BUILD – unfertig, noch nicht gespielt
 // Idee: rote Binder-Karten verbauen; daraus wurde ein komplett verrücktes Chaos-Deck
 // Kiki-Jiki, Mirror Breaker aus dem Cube (26.11.2026): kopiert geklaute Kreaturen (Insurrection, Twist Allegiance) und Kreaturen mit Einsteige-Effekt; die Kopien bleiben. Risiko: Confusion in the Ranks kann ihn an Gegner geben.

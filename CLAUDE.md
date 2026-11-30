@@ -22,6 +22,7 @@ Sprache: Deutsch. Kartennamen und Regeltexte auf Englisch.
 
 ## Backup
 - Mindestens einmal pro Woche werden alle Decks, Listen und die Sammlung aus der App gelesen (ArtifactData, Collections `decks` und `collection`), mit `tools/backup.py` als Importdateien ins Repo geschrieben und committet. Das erledigt eine wöchentliche geplante Aufgabe.
+- Strategie, KI-Regeln und Power-Level eines Decks stehen im Backup als Kommentarzeilen oben in der Datei (`// Strategie: …`, `// KI-Regeln:`, `// Power-Level: …`), danach die Notizen.
 
 ## Bestand & Listen
 - Die App ist der aktuelle Stand; die neueste Fassung gilt und ersetzt frühere Versionen.

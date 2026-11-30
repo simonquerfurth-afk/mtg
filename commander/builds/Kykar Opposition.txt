@@ -1,3 +1,12 @@
+// Strategie: Erzfeind-Stax: ein richtig unangenehmes Deck aus den Stax- und Erzfeind-Karten des Binders. Kykar macht aus jedem Nichtkreatur-Zauber einen fliegenden Geist; mit Opposition tappt jeder Flieger ein gegnerisches Permanent. Massenlandzerstörung (Ruination, Wildfire, Armageddon) sowie Blood Moon und Back to Basics sperren den Tisch, während Kykars Geister weiter rotes Mana liefern.
+// KI-Regeln:
+//   • Darf hart sperren: Massenlandzerstörung, Stax und Tutoren sind erlaubt (Erzfeind-Deck).
+//   • Zweck: Stax- und Erzfeind-Karten aus dem Binder verwenden – zuerst freie Originale; Kaufkarten kommen in die Includes und müssen nicht alle gekauft werden.
+//   • Viele Nichtkreatur-Zauber – jeder bringt über Kykar einen Geist.
+//   • Rest in Peace darf rein, ist aber kein Muss.
+//   • Abgrenzung zu Zur (Pillow-Fort ohne harten Lock) und Tinybones (Hand-Lock).
+// Power-Level: Ziel 7
+// Notizen:
 // STATUS: BUILD – Erzfeind / Secret Commander: Kykar, Wind's Fury (Jeskai) als Fassade, Opposition + Landzerstörung als Motor
 // Kykar macht pro Nichtkreatur-Zauber einen Geist; Geister opfern = rotes Mana, auch nach Armageddon
 // Jeder Nichtkreatur-Zauber macht einen Flieger, jeder Flieger tappt mit Opposition ein Permanent

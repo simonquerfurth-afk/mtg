@@ -1,3 +1,9 @@
+// Strategie: Temur-Drachenhort: Ramp bringt große Drachen, und Miirym kopiert jeden als Token. Drachen mit starkem ETB- oder Angriffseffekt zählen doppelt; Sneak Attack und Dragon Tempest machen sie sofort angriffsbereit.
+// KI-Regeln:
+//   • Neue Drachen nur, wenn ihr Effekt die Kopie lohnt.
+//   • Drachen als Stammesthema nur in diesem Deck.
+// Power-Level: Ziel 8, aktuell 7
+
 [COMMANDER]
 1 Miirym, Sentinel Wyrm (CLB) 284
 

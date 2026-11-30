@@ -1,3 +1,10 @@
+// Strategie: Mana-Elfen beschleunigen, große Dinosaurier mit Trample überrennen den Gegner, Kampfkarten wie Ram Through dienen als Removal.
+// KI-Regeln:
+//   • Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+//   • Keine Bibliothekssuche und keine Tutoren.
+//   • Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+//   • Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
 [DECK]
 3 Colossal Dreadmaw (M21) 176
 2 Curious Altisaur (LCC) 90

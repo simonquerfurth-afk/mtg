@@ -1,3 +1,7 @@
+// Strategie: Forgetful Fish: Zwei Spieler teilen sich Bibliothek und Friedhof, Dandân greift an. Interaktives Monoblau, in dem Counter, Bibliothek-Manipulation und Extrazüge entscheiden.
+// KI-Regeln:
+//   • Die finale Liste ist bestätigt: keine Änderungen vorschlagen, nur Regelfragen beantworten.
+
 [KREATUREN]
 1 Dandân (5ED) 79
 5 Dandân (CHR) 18

@@ -1,3 +1,10 @@
+// Strategie: Hand-Lock als Erzfeind-Deck: Discard und Stax leeren die Hände der Gegner und halten sie leer; The Rack, Megrim und Waste Not bestrafen leere Hände. Tinybones zieht für jeden Abwurf und nimmt jedem Gegner ohne Handkarten 10 Leben. Zuhause für die schwarzen Discard-Karten und Artefakte aus dem Binder.
+// KI-Regeln:
+//   • Darf hart sperren (für Marc & Co.).
+//   • Zweck: Binder-Karten verwenden – zuerst freie Originale; die Hauptliste ist vorhanden, Kaufkarten kommen in die Includes.
+//   • Abgrenzung: Tinybones sperrt über die Hände; K'rrik (Combo) und Iname (Spirits) sind die anderen Schwarzdecks.
+// Power-Level: Ziel 7
+// Notizen:
 // STATUS: BUILD – Erzfeind-Deck, Hand-Lock für Marc & Co.
 // Idee: Hände leeren, Tinybones nimmt 10 Leben pro Gegner ohne Handkarten
 // Hauptliste = schon vorhanden (Black Prison, Artifacts Oldschool, Binder); SIDEBOARD = kaufen

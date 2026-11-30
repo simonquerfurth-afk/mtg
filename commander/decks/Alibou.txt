@@ -1,3 +1,13 @@
+// Strategie: Boros-Artefaktarmee: Myr, Thopter und Konstrukte bekommen über Alibou Eile; jeder Angriff wird über die getappten Artefakte zu Direktschaden plus Scry. Zusätzliche Kampfphasen (Relentless Assault, Seize the Day, Savage Beating) lösen Alibou erneut aus und sind das Finale.
+// KI-Regeln:
+//   • Gewinnt über Kampf und Alibou-Schaden – keine Opfer-Engines oder Combos (das ist Breyas Rolle).
+//   • Neue Kreaturen möglichst Artefaktkreaturen.
+//   • Karten, die viele Artefakte auf einmal bringen oder Artefakte tappen, haben Vorrang (getappte Artefakte = Alibou-Schaden).
+//   • Nicht cutten: Relentless Assault – Extra-Kampf = weiterer Alibou-Trigger, Finale des Decks
+//   • Nicht cutten: Seize the Day – Extra-Kampf = weiterer Alibou-Trigger, Finale des Decks
+//   • Nicht cutten: Savage Beating – Extra-Kampf = weiterer Alibou-Trigger, Finale des Decks
+// Power-Level: Ziel 5, aktuell 4
+
 [COMMANDER]
 1 Alibou, Ancient Witness (C21) 7 *F*
 

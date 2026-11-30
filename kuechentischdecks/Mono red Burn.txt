@@ -1,3 +1,10 @@
+// Strategie: Looten wirft Madness-Karten ab, die dann billig gewirkt werden. Torbran verstärkt jeden roten Schaden, Drakuseth ist das Finale.
+// KI-Regeln:
+//   • Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+//   • Keine Bibliothekssuche und keine Tutoren.
+//   • Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+//   • Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+
 [DECK]
 2 Abrade (INR) 139
 1 Aftershock (TMP) 160

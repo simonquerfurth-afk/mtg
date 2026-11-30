@@ -1,3 +1,11 @@
+// Strategie: Ritter tragen Schwerter und Rüstungen, Sun Titan holt gefallene Ritter und Ausrüstung zurück.
+// KI-Regeln:
+//   • Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+//   • Keine Bibliothekssuche und keine Tutoren.
+//   • Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
+//   • Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+//   • Nicht vorschlagen: Fiendslayer Paladin – Zu gut gegen das rote und schwarze deck
+
 [DECK]
 1 Argentum Armor (PLST) AFC-198
 1 Attended Knight (MM3) 1
