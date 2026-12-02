@@ -2,7 +2,7 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 27.11.2026, Version 41 „Umbauliste: Karte antippen öffnet Blatt“, Artifact-Version 1795823431-a08b).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 02.12.2026, Version 42 „Partien-Tagebuch, Probehand, Radar“, Artifact-Version 1796203561-4d1c).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
@@ -21,6 +21,14 @@ Alle Originale liegen im Ordner „Simson“ (Konstante `BINDER`). Die früheren
 Besitzt Simon eine Karte doch öfter, als die Sammlung kennt, trägt er sie ohne Umweg über die Sammlungsansicht nach:
 - **Konflikte**: je Karte „+N in die Sammlung“ (N = fehlende Originale, schließt den Konflikt) und bei N > 1 zusätzlich „+1 in die Sammlung“; ebenso in der eingeklappten Gruppe „nicht in der Sammlung“. Edition und Foil kommen vom Deckeintrag (der erste mit Set). Ziel ist immer der Ordner „Simson“ (seit Version 40).
 - **Kartenblatt** (Deck, Wantliste, KI-Vorschlag): bei „In der Sammlung“ der Knopf „+1 in die Sammlung“ mit der Edition der Karte.
+
+## Partien-Tagebuch, Probehand & Mana-Check, Neuerscheinungs-Radar (Version 42)
+
+**Partien-Tagebuch** – Knopf „Partien“ im Deck. Collection `games`, ein Dokument je Deck (`games/<deck-id>`): `{ list: [{ id, at: "YYYY-MM-DD", res: "win"|"2"|"3"|"4"|"loss"|"", opp, stars: [Karten], dead: [Karten], note }] }`, neueste zuerst. Kein Feld ist Pflicht. Auswertung: Partien, Siege, Ø Platz, „hat oft geglänzt“, „war oft tot“. Im Deckkopf eine Zeile „Partien: …“. Die KI bekommt über `deckBrief` eine Kurzfassung (Zähler, glänzende/tote Karten, letzte Notizen) – in schnellen Vorschlägen, Gespräch, Kartenidee, Diskussion und Tiefenrecherche.
+
+**Probehand & Mana-Check** – in „Analyse“. Probehand: 7 Karten aus dem Ziel-Build (ohne Commander/Cuts), London-Mulligan (in Commander erster Mulligan frei, Karten für unten antippen), danach Karte für Karte ziehen. Mana-Check: Simulation mit 4.000 Starthänden – Ø Länder, Anteil 2–4 Länder, „2-Mana-Ramp in Runde 2“ (≥ 2 Länder und eine Ramp-Karte ≤ 2 Mana unter den ersten 9 Karten), Commander pünktlich (Zug-für-Zug: ziehen ab Zug 1, ein Land pro Zug, Ramp sofort, wirkt ab dem nächsten Zug), Farbsymbole gegenüber Farbquellen der Länder.
+
+**Neuerscheinungs-Radar** – geplante Aufgabe „Deckkasten: Neuerscheinungs-Radar (3. und 17.)“, 4:37 Uhr, Anleitung `tools/radar.md` (im Artifact und hier), Skriptteil `sync.py radar --dump --since --out` (neue Erstdrucke seit `since` bei Scryfall, Kennzeichen Universes Beyond, je Deck Kandidaten in Farbidentität). Claude wählt höchstens 5 Karten je Deck und schreibt sie als `ai/<deck-id>.radar` (Format wie `deep`, mit `bild`); Stand in `meta/radar` (`checked`, `sets`, `decks: {id: Anzahl}`). Die App zeigt „Neuerscheinungen“ in der KI-Werkstatt (Quelle `radar`, rein/raus wie gewohnt) und einen Hinweis im Deckkopf. Der tägliche Abgleich liest `radar` und `own` mit, damit die Karten Bilder bekommen.
 
 ## Freies Gespräch in der KI-Werkstatt (Version 38)
 

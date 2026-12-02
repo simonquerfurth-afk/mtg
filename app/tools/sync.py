@@ -85,10 +85,12 @@ def card_rows(decks, coll, ai=None, imports=None):
     # KI-Vorschläge (ai/<deck-id>: quick/deep) und Import-Stapel bekommen ebenfalls Bilder und Kartendaten,
     # damit die App sie ohne externe Bilder zeigen kann.
     for did, doc in (ai or {}).items():
-        for k in ("quick", "deep"):
+        for k in ("quick", "deep", "radar"):
             for lst in ("includes", "cuts"):
                 for x in ((doc or {}).get(k) or {}).get(lst) or []:
                     if x.get("name"): rows.append((x["name"], "", "", did, None))
+        for x in (doc or {}).get("own") or []:   # eigene Kartenideen
+            if x.get("name"): rows.append((x["name"], "", "", did, None))
     for iid, doc in (imports or {}).items():
         for r in (doc or {}).get("rows", []):
             if r.get("n") and not r.get("skip"): rows.append((r["n"], r.get("s", ""), r.get("c", ""), "imports", None))
@@ -238,6 +240,52 @@ def prepare(a):
     print(json.dumps(plan, ensure_ascii=False, indent=1))
     if not new_sheets: finalize(a)
 
+def radar(a):
+    """Neuerscheinungs-Radar: neue Karten (Erstdruck) seit --since bei Scryfall und je Deck die Kandidaten,
+    die in seine Farbidentität passen und noch nicht drinstehen. Die Auswahl trifft danach Claude (siehe tools/radar.md)."""
+    from datetime import date
+    decks = load_dir(os.path.join(a.dump, "decks"))
+    ora = {}
+    parts = load_dir(os.path.join(a.dump, "oracle"))
+    gen = max((x.get("gen", "") for x in parts.values()), default="")
+    for x in parts.values():
+        if x.get("gen") == gen: ora.update(x.get("cards", {}))
+    today = date.today().isoformat()
+    q = f"date>={a.since} date<={today} game:paper not:reprint -is:funny -t:token -t:emblem"
+    found = sf_all("/cards/search", q=q, unique="cards", order="released")
+    ub = {c["name"] for c in sf_all("/cards/search", q=q + " is:universesbeyond", unique="cards")}   # Simon: Universes Beyond eher nicht
+    cards = {}
+    for c in found:
+        faces = c.get("card_faces") or []
+        txt = c.get("oracle_text") or "\n//\n".join(f.get("oracle_text", "") for f in faces)
+        cards[c["name"]] = {"typ": c.get("type_line", ""), "mana": c.get("mana_cost") or " // ".join(f.get("mana_cost", "") for f in faces if f.get("mana_cost")),
+            "cmc": c.get("cmc"), "ci": "".join(c.get("color_identity", [])), "text": txt[:600], "bild": face_img(c),
+            "eur": (c.get("prices") or {}).get("eur") or (c.get("prices") or {}).get("eur_foil"), "set": c.get("set_name", ""),
+            "commander_legal": (c.get("legalities") or {}).get("commander") == "legal",
+            "universes_beyond": c["name"] in ub}
+    def ci_of(n):
+        o = ora.get(front(n)) or ora.get(norm(n))
+        if o: return o.get("ci", "")
+        c = sf("/cards/named", exact=n)
+        return "".join(c.get("color_identity", [])) if c else ""
+    out_decks = []
+    for did, d in sorted(decks.items()):
+        fmt = d.get("format") or ("commander" if d.get("category") in ("commander", "build") else "cube" if d.get("category") == "cube" else "constructed")
+        if fmt == "dandan" or re.search(r"dand[aâ]n", d.get("name", ""), re.I): continue
+        secs = d.get("sections", [])
+        names = {front(c["n"]) for s_ in secs for c in s_["cards"]}
+        cmd = [c["n"] for s_ in secs if s_["name"] == "COMMANDER" for c in s_["cards"]]
+        if fmt == "commander" and cmd: ci = set("".join(ci_of(n) for n in cmd))
+        elif fmt == "cube": ci = set("WUBRG")
+        else: ci = set("".join(ci_of(c["n"]) for s_ in secs if s_["name"] != "MAYBEBOARD" for c in s_["cards"]))
+        cands = [n for n, x in cards.items() if set(x["ci"]) <= ci and front(n) not in names and (fmt != "commander" or x["commander_legal"])]
+        out_decks.append({"id": did, "name": d.get("name"), "format": fmt, "ci": "".join(c for c in "WUBRG" if c in ci),
+            "goal": d.get("goal", ""), "aiRules": d.get("aiRules", ""), "plWant": d.get("plWant"), "commander": cmd, "kandidaten": cands})
+    res = {"since": a.since, "today": today, "sets": sorted({x["set"] for x in cards.values()}), "karten": cards, "decks": out_decks}
+    json.dump(res, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(json.dumps({"since": a.since, "neue_karten": len(cards), "sets": res["sets"],
+        "kandidaten_je_deck": {x["id"]: len(x["kandidaten"]) for x in out_decks}}, ensure_ascii=False, indent=1))
+
 def check(a):
     """Schnelle Vorprüfung ohne Downloads: Gibt es Karten (Decks, Sammlung, KI-Vorschläge, Imports) ohne Kartendaten/Bild?
     Nur dann ist ein voller Abgleich nötig (außer an Preis-Tagen)."""
@@ -378,6 +426,7 @@ if __name__ == "__main__":
     p1 = sp.add_parser("prepare"); p1.add_argument("--dump", required=True); p1.add_argument("--out", required=True); p1.add_argument("--images-seed")
     p2 = sp.add_parser("finalize"); p2.add_argument("--out", required=True)
     pc = sp.add_parser("check"); pc.add_argument("--dump", required=True)
+    pr = sp.add_parser("radar"); pr.add_argument("--dump", required=True); pr.add_argument("--since", required=True); pr.add_argument("--out", required=True)
     p3 = sp.add_parser("backup"); p3.add_argument("--dump", required=True); p3.add_argument("--repo", default=os.path.join(os.path.dirname(__file__), "..", ".."))
     p4 = sp.add_parser("enrich", help="Import-Stapel ohne cands über Scryfall ergänzen")
     p4.add_argument("--doc", required=True, help="imports-Dokument (ArtifactData get mit out_dir)"); p4.add_argument("--out", required=True)
@@ -385,5 +434,6 @@ if __name__ == "__main__":
     a = ap.parse_args()
     if a.cmd == "backup": backup(a)
     elif a.cmd == "check": check(a)
+    elif a.cmd == "radar": radar(a)
     elif a.cmd == "enrich": enrich(a)
     else: os.makedirs(a.out, exist_ok=True); prepare(a) if a.cmd == "prepare" else finalize(a)

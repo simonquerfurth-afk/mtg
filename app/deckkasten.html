@@ -371,6 +371,16 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .aictl { display: grid; gap: 6px }
 .aiopts > summary { cursor: pointer; font-size: 12.5px; color: var(--muted) } .aiopts[open] { display: grid; gap: 8px } .aiopts[open] > summary { margin-bottom: 2px }
 .aictl .status:empty { display: none }
+/* Partien-Tagebuch, Probehand */
+.gform { display: grid; gap: 10px }
+.gform input[type=text], .gform input[type=date] { padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); min-width: 0 }
+.gform .line label { display: grid; gap: 3px; font-size: 12px; color: var(--muted) } .gform .line label.grow { flex: 1 1 220px } .gform .line label.grow input { width: 100% }
+.gres button { padding: 8px 12px }
+.gcards { display: grid; gap: 5px; font-size: 12px; color: var(--muted) } .gcards input { width: 100% } .gcards .tchips:empty { display: none }
+.tag.gstar { background: var(--plus-soft); color: var(--plus) } .tag.gdead { background: var(--cut-soft); color: var(--cut) }
+.phgrid { --tile: 104px; --tile-m: 88px }
+.phgrid .tile .cx { width: 22px; height: 22px; line-height: 22px; font-size: 14px }
+@media (max-width: 760px) { .gres { width: 100% } .gres button { flex: 1 1 auto; padding: 8px 6px } }
 /* KI-Werkstatt: eigene Kartenidee einschätzen lassen */
 .aiidea { background: var(--bg); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px }
 .aiidea h3 { font: 600 11px var(--f-body); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 0 }
@@ -742,11 +752,12 @@ function deckHeader(d) {
   const s = stats(d), t = targetOf(d), ds = deckStatus(d, s);
   const upd = d.updatedAt ? new Date(d.updatedAt).toLocaleDateString("de-DE") : "";
   return `<button class="btn back" data-act="home">← Alle Decks</button>
-  <div class="dhead"><div style="min-width:0"><h1 class="t">${esc(d.name)}</h1><span class="chip">${esc(CATNAME[d.category] || "Ohne Kategorie")}</span> <span class="chip" style="background:var(--bg);color:var(--muted)">${esc(FMT[fmtOf(d)].label)}</span><span class="meta">zuletzt geändert ${esc(upd)}</span>${plLine(d)}</div>
+  <div class="dhead"><div style="min-width:0"><h1 class="t">${esc(d.name)}</h1><span class="chip">${esc(CATNAME[d.category] || "Ohne Kategorie")}</span> <span class="chip" style="background:var(--bg);color:var(--muted)">${esc(FMT[fmtOf(d)].label)}</span><span class="meta">zuletzt geändert ${esc(upd)}</span>${plLine(d)}${gameLine(sel)}</div>
   <div class="tools">
     <div class="seg" role="group" aria-label="Ansicht"><button data-act="mode-img" aria-pressed="${view === "list" && mode === "img"}">Bilder</button><button data-act="mode-list" aria-pressed="${view === "list" && mode === "list"}">Liste</button></div>
     ${view === "list" && canWrite ? `<button class="btn" data-act="pickstart" aria-pressed="${selMode}" title="Mehrere Karten auswählen (oder lange auf eine Karte tippen)">Auswählen</button>` : ""}
     <button class="btn" data-act="stats" aria-pressed="${view === "stats"}">Analyse</button>
+    <button class="btn" data-act="games" aria-pressed="${view === "games"}" title="Partien-Tagebuch: Ergebnisse, starke und tote Karten">Partien</button>
     <button class="btn" data-act="aiopen" aria-pressed="${ai.open && ai.id === sel}">✦ Mit KI bearbeiten</button>
     <button class="btn" data-act="text" aria-pressed="${view === "text"}">Als Text</button>
     <button class="btn" data-act="meta" aria-pressed="${view === "meta"}">Details</button>
@@ -768,6 +779,7 @@ function deckHeader(d) {
   </div>
   ${(() => { const kc = deckConflicts(sel); return kc.length ? `<p class="warnline">⚠ ${kc.length} Karte${kc.length > 1 ? "n sind" : " ist"} öfter als Original eingeplant, als du besitzt: ${kc.slice(0, 5).map(r => esc(r.name)).join(", ")}${kc.length > 5 ? " …" : ""}. <button class="link" data-act="konflikte">Konflikte lösen</button></p>` : ""; })()}
   ${(() => { const n = umbauSteps().filter(s => ubDoable(s) && (s.to === sel || s.from === sel)).length; return n ? `<p class="hint" style="margin-top:8px">${n} offene Handgriffe für Includes und Cuts · <button class="link" data-act="umbaudeck">Umbauliste für dieses Deck</button></p>` : ""; })()}
+  ${radarLine(sel)}
   ${d.goal ? `<p class="strat"><b>Strategie:</b> ${esc(d.goal)}</p>` : ""}
   ${d.notes ? `<p class="notes">${esc(d.notes)}</p>` : ""}`;
 }
@@ -917,6 +929,8 @@ function renderDeck() {
       <div class="tools" style="margin-top:8px"><button class="btn primary" data-act="savetext" ${canWrite ? "" : "disabled"}>Speichern</button><button class="btn" data-act="list">Abbrechen</button></div>`;
   } else if (view === "stats") {
     h += renderStats(d);
+  } else if (view === "games") {
+    h += renderGames(d);
   } else if (view === "meta") {
     const f = fmtOf(d);
     h += `<form class="form" id="metaform">
@@ -1612,6 +1626,7 @@ function renderStats(d) {
         <span class="cv">${c.n}${an.tag && c.hi ? `<small>${c.hi}</small>` : ""}</span><span class="col" style="height:${c.n / cmax * 100}%">${an.tag ? `<i style="height:${c.n ? c.hi / c.n * 100 : 0}%"></i>` : ""}</span><span class="ck">${c.k === "7" ? "7+" : c.k}</span></button>`).join("")}</div>
       <p class="hint">${an.tag ? `Dunkler Anteil = ${esc(TAGLABEL[an.tag])}. ` : "Funktion antippen, um sie in der Kurve hervorzuheben. "}Säule antippen zeigt die Karten.${unknown.length ? ` ${q(unknown)} Karten ohne Kartendaten nicht gezählt.` : ""}</p>
     </section>`;
+  h += manaHtml2(d) + phHtml(d);
   if (tags.length) {
     const cell = (t, k) => q(spells.filter(x => mvKey(x.c.n) === k && hasTag(x.c.n, t)));
     const mmax = Math.max(1, ...tags.flatMap(t => MVS.map(k => cell(t, k))));
@@ -1642,6 +1657,214 @@ function renderStats(d) {
       <p class="hint">Automatisch geprüft: Game Changers (${GC_DATE}), Massen-Landzerstörung, Extrazüge. Nicht automatisch: frühe Zwei-Karten-Kombos (verboten bis Bracket 3) – dafür die KI-Werkstatt nutzen. Bracket 1 (Exhibition) und 5 (cEDH) hängen von der Absicht des Decks ab.${d.plWant || d.plNow ? ` Power-Level: ${d.plNow ? "aktuell " + d.plNow : ""}${d.plWant ? " · Ziel " + d.plWant : ""}.` : " Power-Level (Ziel/aktuell) unter „Details“ eintragen."}</p></section>`;
   } else if (d.plWant || d.plNow) h += `<section class="panel"><h2>Power-Level</h2><p style="margin:0">${d.plNow ? "aktuell " + d.plNow : ""}${d.plWant ? " · Ziel " + d.plWant : ""}</p></section>`;
   return h + `</div>`;
+}
+
+/* ---------- Partien-Tagebuch ---------- */
+// games/<deck-id>: { list: [{ id, at: "YYYY-MM-DD", res: "win"|"2"|"3"|"4"|"loss"|"", opp, stars: [Karten], dead: [Karten], note }] }, neueste zuerst.
+// Nichts davon ist Pflicht – auch nur das Ergebnis oder nur eine Notiz reicht.
+let games = {}, gameDraft = null, gameDelAsk = null;
+const GRES = [["win", "Sieg"], ["2", "Platz 2"], ["3", "Platz 3"], ["4", "Platz 4"], ["loss", "verloren"]];
+const GRESLABEL = Object.fromEntries(GRES);
+const todayIso = () => new Date().toLocaleDateString("sv-SE");
+const dateDe = iso => { const [y, m, d] = String(iso || "").split("-"); return d ? `${d}.${m}.${y}` : String(iso || ""); };
+function gamesOf(id) { return games[id]?.list || []; }
+function deckIdOf(d) { return Object.keys(decks).find(k => decks[k] === d) || Object.keys(decks).find(k => decks[k].name === d?.name) || null; }
+function deckCardNames(d) { return [...new Set(d.sections.filter(s => s.name !== "MAYBEBOARD").flatMap(s => s.cards.map(c => c.n)))].sort((a, b) => a.localeCompare(b, "en")); }
+function gameStats(list) {
+  const stars = new Map(), dead = new Map(); let wins = 0, ranked = 0, placeSum = 0;
+  for (const g of list) {
+    if (g.res === "win") wins++;
+    const pl = g.res === "win" ? 1 : /^\d$/.test(g.res || "") ? +g.res : 0; if (pl) { ranked++; placeSum += pl; }
+    (g.stars || []).forEach(n => stars.set(n, (stars.get(n) || 0) + 1)); (g.dead || []).forEach(n => dead.set(n, (dead.get(n) || 0) + 1));
+  }
+  const top = m => [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "en"));
+  return { n: list.length, wins, withRes: list.filter(g => g.res).length, avgPlace: ranked ? placeSum / ranked : null, stars: top(stars), dead: top(dead) };
+}
+// Kurzfassung für die KI (Teil von deckBrief): echte Spielerfahrung wiegt schwer.
+function gameBrief(d) {
+  const list = gamesOf(deckIdOf(d)); if (!list.length) return "Partien-Tagebuch: noch keine Partien eingetragen.";
+  const st = gameStats(list), f = arr => arr.slice(0, 10).map(([n, k]) => `${n} (${k}×)`).join(", ") || "–";
+  const notes = list.filter(g => g.note || g.opp).slice(0, 6).map(g => `- ${dateDe(g.at)}${g.res ? " " + GRESLABEL[g.res] : ""}${g.opp ? " gegen " + g.opp : ""}${g.note ? ": " + g.note : ""}`).join("\n");
+  return `Partien-Tagebuch (Simons echte Erfahrungen – stark gewichten: oft tote Karten sind Cut-Kandidaten, oft glänzende Karten nicht cutten, Notizen zeigen Schwächen):
+${st.n} Partie${st.n === 1 ? "" : "n"}, ${st.wins} Sieg${st.wins === 1 ? "" : "e"}${st.withRes ? ` (Siegquote ${Math.round(st.wins / st.withRes * 100)} %)` : ""}${st.avgPlace ? `, Ø Platz ${st.avgPlace.toLocaleString("de-DE", { maximumFractionDigits: 1 })}` : ""}.
+Hat geglänzt: ${f(st.stars)}
+War tot oder nutzlos: ${f(st.dead)}${notes ? "\nLetzte Notizen:\n" + notes : ""}`;
+}
+function gameLine(id) {
+  const list = gamesOf(id); if (!list.length) return "";
+  const st = gameStats(list);
+  return `<div class="muted" style="font-size:12.5px;margin-top:2px">Partien: ${st.n} · ${st.wins} Sieg${st.wins === 1 ? "" : "e"}${st.avgPlace ? ` · Ø Platz ${st.avgPlace.toLocaleString("de-DE", { maximumFractionDigits: 1 })}` : ""} · <button class="link" data-act="games">Tagebuch</button></div>`;
+}
+function gameReadDraft() {
+  if (!gameDraft || !$("#gameform")) return;
+  const at = $("#gat"), op = $("#gopp"), no = $("#gnote");
+  if (at) gameDraft.at = at.value; if (op) gameDraft.opp = op.value; if (no) gameDraft.note = no.value;
+}
+function gameChips(kind) { return (gameDraft[kind] || []).map((n, i) => `<button type="button" class="tchip" aria-pressed="true" data-gchip="${kind}:${i}" title="Entfernen">${esc(n)} ×</button>`).join(""); }
+function renderGames(d) {
+  if (!gameDraft || gameDraft.deck !== sel) gameDraft = { at: todayIso(), res: "", opp: "", stars: [], dead: [], note: "", deck: sel };
+  const list = gamesOf(sel), st = gameStats(list);
+  const kpi = (v, l, sub) => `<div class="kpi"><b>${v}</b><span>${l}</span>${sub ? `<small>${sub}</small>` : ""}</div>`;
+  const tops = (arr, cls) => arr.length ? `<div class="tags">${arr.slice(0, 12).map(([n, k]) => `<span class="tag ${cls}">${esc(n)} · ${k}×</span>`).join("")}</div>` : `<p class="muted" style="margin:0">noch nichts eingetragen</p>`;
+  let h = `<div class="stats">
+    <section class="panel"><h2>Partie eintragen</h2>
+      <form id="gameform" class="gform">
+        <div class="seg gres" role="group" aria-label="Ergebnis">${GRES.map(([k, l]) => `<button type="button" data-gres="${k}" aria-pressed="${gameDraft.res === k}">${l}</button>`).join("")}</div>
+        <div class="line"><label>Datum <input type="date" id="gat" value="${esc(gameDraft.at)}"></label><label class="grow">Gegner <input type="text" id="gopp" value="${esc(gameDraft.opp)}" placeholder="z. B. Krenko, Atraxa (Tom)" autocomplete="off"></label></div>
+        <label class="gcards"><span>Hat geglänzt</span><span class="tchips">${gameChips("stars")}</span><input type="text" id="gstars" list="gdeck" placeholder="Karte aus dem Deck …" autocomplete="off" enterkeyhint="done"></label>
+        <label class="gcards"><span>War tot oder nutzlos</span><span class="tchips">${gameChips("dead")}</span><input type="text" id="gdead" list="gdeck" placeholder="Karte aus dem Deck …" autocomplete="off" enterkeyhint="done"></label>
+        <label class="ailabel">Notiz ${taMic("gnote", gameDraft.note, 2, "z. B. Mana-Probleme, Combo zu früh gezeigt, Gegner hatte viel Friedhofs-Hate")}</label>
+        <datalist id="gdeck">${deckCardNames(d).map(n => `<option value="${esc(n)}">`).join("")}</datalist>
+        <div class="line"><button class="btn primary" type="submit" ${canWrite ? "" : "disabled"}>Partie speichern</button><span class="hint">Alles freiwillig – auch nur das Ergebnis reicht. Die KI-Werkstatt bezieht das Tagebuch in alle Vorschläge ein.</span></div>
+      </form></section>`;
+  if (list.length) h += `<div class="kpis">${kpi(st.n, "Partien")}${kpi(st.wins, "Siege", st.withRes ? `Siegquote ${Math.round(st.wins / st.withRes * 100)} %` : "")}${st.avgPlace ? kpi(st.avgPlace.toLocaleString("de-DE", { maximumFractionDigits: 1 }), "Ø Platz") : ""}${kpi(dateDe(list[0].at), "zuletzt gespielt")}</div>
+    <div class="panels2"><section class="panel"><h2>Hat oft geglänzt</h2>${tops(st.stars, "gstar")}</section><section class="panel"><h2>War oft tot</h2>${tops(st.dead, "gdead")}</section></div>
+    <section class="panel"><h2>Alle Partien</h2><ul class="hist">${list.map(g => `<li><span style="min-width:0"><b>${esc(dateDe(g.at))}</b>${g.res ? ` <span class="flag ${g.res === "win" ? "o" : "foil"}">${esc(GRESLABEL[g.res] || g.res)}</span>` : ""}${g.opp ? ` <span class="muted">gegen ${esc(g.opp)}</span>` : ""}${g.stars?.length ? `<div class="hint">★ ${g.stars.map(esc).join(", ")}</div>` : ""}${g.dead?.length ? `<div class="hint">✕ ${g.dead.map(esc).join(", ")}</div>` : ""}${g.note ? `<div class="hint" style="white-space:pre-wrap">${esc(g.note)}</div>` : ""}</span>${!canWrite ? "" : gameDelAsk === g.id ? `<span class="line"><button class="btn small danger" data-gdel="${esc(g.id)}" data-sure="1">Wirklich löschen</button><button class="btn small" data-gdel="">Nein</button></span>` : `<button class="btn small" data-gdel="${esc(g.id)}">Löschen</button>`}</li>`).join("")}</ul></section>`;
+  else h += `<p class="hint">Noch keine Partien. Trag nach dem Spiel kurz ein, wie es lief – nach ein paar Partien zeigt sich hier, welche Karten tragen und welche nur rumliegen.</p>`;
+  return h + `</div>`;
+}
+function gameAddCard(kind, raw) {
+  const v = String(raw || "").trim(); if (!v) return;
+  const inp = $("#" + (kind === "stars" ? "gstars" : "gdead")); if (inp) inp.value = "";   // sonst meldet das Feld beim Neuzeichnen die Eingabe ein zweites Mal
+  const d = decks[sel], match = d ? deckCardNames(d).find(n => norm(n) === norm(v) || front(n) === front(v)) : null, name = match || v;
+  gameReadDraft(); if (!gameDraft[kind].some(n => norm(n) === norm(name))) gameDraft[kind] = [...gameDraft[kind], name];
+  renderDeck(); setTimeout(() => $("#" + (kind === "stars" ? "gstars" : "gdead"))?.focus(), 0);
+}
+async function gameSave() {
+  gameReadDraft(); const id = sel, g = gameDraft;
+  const ex = $("#gstars")?.value.trim(), ex2 = $("#gdead")?.value.trim();   // noch nicht bestätigte Eingaben mitnehmen
+  if (ex) gameDraft.stars = [...gameDraft.stars, ex]; if (ex2) gameDraft.dead = [...gameDraft.dead, ex2];
+  if (!g.res && !g.opp.trim() && !g.stars.length && !g.dead.length && !g.note.trim()) return toast("Bitte mindestens das Ergebnis oder eine Notiz eintragen.");
+  const entry = { id: "g" + Date.now().toString(36), at: g.at || todayIso(), res: g.res, opp: g.opp.trim(), stars: g.stars, dead: g.dead, note: g.note.trim() };
+  const list = [entry, ...gamesOf(id)].sort((a, b) => (b.at || "").localeCompare(a.at || "")).slice(0, 300);
+  games[id] = { list }; gameDraft = null; renderDeck();
+  await write(() => db.doc("games/" + id).set({ list }), "Partie gespeichert");
+}
+document.addEventListener("click", async e => {
+  const r = e.target.closest("[data-gres]");
+  if (r && gameDraft) { gameReadDraft(); gameDraft.res = gameDraft.res === r.dataset.gres ? "" : r.dataset.gres; return renderDeck(); }
+  const c = e.target.closest("[data-gchip]");
+  if (c && gameDraft) { gameReadDraft(); const [k, i] = c.dataset.gchip.split(":"); gameDraft[k] = gameDraft[k].filter((_, j) => j !== +i); return renderDeck(); }
+  const del = e.target.closest("[data-gdel]");
+  if (del && canWrite) {
+    const gid = del.dataset.gdel; gameReadDraft();
+    if (!gid) { gameDelAsk = null; return renderDeck(); }
+    if (!del.dataset.sure) { gameDelAsk = gid; return renderDeck(); }
+    const id = sel, list = gamesOf(id).filter(g => g.id !== gid); games[id] = { list }; gameDelAsk = null; renderDeck();
+    return write(() => db.doc("games/" + id).set({ list }), "Partie gelöscht");
+  }
+});
+document.addEventListener("change", e => { if (e.target.id === "gstars" || e.target.id === "gdead") gameAddCard(e.target.id === "gstars" ? "stars" : "dead", e.target.value); });
+document.addEventListener("keydown", e => {
+  if ((e.target.id === "gstars" || e.target.id === "gdead") && e.key === "Enter") { e.preventDefault(); gameAddCard(e.target.id === "gstars" ? "stars" : "dead", e.target.value); }
+});
+document.addEventListener("submit", e => { if (e.target.id !== "gameform") return; e.preventDefault(); e.stopImmediatePropagation(); gameSave(); }, true);
+
+/* ---------- Probehand & Mana-Check (in „Analyse“) ---------- */
+// Bibliothek = Ziel-Build ohne Commander/Companion (Hauptliste + Includes, ohne Cuts).
+let ph = { deck: null };
+function libraryOf(d) { const out = []; for (const x of deckItems(d, false)) for (let i = 0; i < x.c.q; i++) out.push({ n: x.c.n, si: x.si, ci: x.ci, c: x.c }); return out; }
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function phDeal(d, mull) { const lib = shuffle(libraryOf(d)); ph = { deck: sel, hand: lib.slice(0, 7), lib: lib.slice(7), drawn: [], mull, bottom: new Set(), kept: false, turn: 0 }; }
+const phFree = d => fmtOf(d) === "commander";   // Commander (Mehrspieler): erster Mulligan ist frei
+const phNeed = d => Math.max(0, ph.mull - (phFree(d) ? 1 : 0));
+function phAction(a, d) {
+  if (a === "new") phDeal(d, 0);
+  else if (a === "mull") phDeal(d, ph.mull + 1);
+  else if (a === "keep") { if (ph.bottom.size !== phNeed(d)) return toast(`Bitte genau ${phNeed(d)} Karte(n) für unter die Bibliothek wählen.`); const keep = ph.hand.filter((_, i) => !ph.bottom.has(i)); ph.lib = [...ph.lib, ...ph.hand.filter((_, i) => ph.bottom.has(i))]; ph.hand = keep; ph.bottom = new Set(); ph.kept = true; }
+  else if (a === "draw") { if (!ph.lib.length) return toast("Bibliothek leer."); ph.turn++; ph.drawn.push(ph.lib.shift()); }
+  else if (a.startsWith("pick:")) { const i = +a.slice(5); if (ph.bottom.has(i)) ph.bottom.delete(i); else if (ph.bottom.size < phNeed(d)) ph.bottom.add(i); }
+}
+function phHtml(d) {
+  if (ph.deck !== sel || !ph.hand) phDeal(d, 0);
+  const need = phNeed(d), cards = [...ph.hand, ...ph.drawn];
+  const lands = cards.filter(x => isLandCard(x.n)).length, ramp = cards.filter(x => !isLandCard(x.n) && hasTag(x.n, "ramp")).length;
+  const tile = (x, i, drawn) => { const style = spriteStyle(x.c, sel), picked = !drawn && ph.bottom.has(i), attr = !ph.kept && need ? `data-ph="pick:${i}"` : `data-card="${x.si}:${x.ci}"`;
+    return `<button type="button" class="tile ${style ? "" : "noimg"} ${picked ? "cutx" : ""}" ${style ? `style="${style}"` : ""} ${attr} aria-label="${esc(x.n)}${picked ? ", kommt unter die Bibliothek" : ""}">${style ? "" : esc(x.n)}${picked ? `<span class="cx">↓</span>` : ""}${drawn ? `<span class="qb">Zug ${drawn}</span>` : ""}</button>`; };
+  return `<section class="panel" id="phpanel"><h2>Probehand${ph.mull ? ` · ${ph.mull}. Mulligan` : ""}${ph.kept ? ` · behalten${ph.turn ? `, Zug ${ph.turn}` : ""}` : ""}</h2>
+    <div class="line"><button class="btn small" data-ph="new">Neue Hand</button>${!ph.kept ? `<button class="btn small" data-ph="mull">Mulligan</button><button class="btn small primary" data-ph="keep" ${ph.bottom.size === need ? "" : "disabled"}>Behalten${need ? ` (${ph.bottom.size}/${need} unten)` : ""}</button>` : `<button class="btn small primary" data-ph="draw">Karte ziehen</button>`}</div>
+    ${!ph.kept && need ? `<p class="hint">London-Mulligan: Wähle ${need} Karte${need > 1 ? "n" : ""}, die unter die Bibliothek ${need > 1 ? "kommen" : "kommt"} (antippen).${phFree(d) ? " Der erste Mulligan ist in Commander frei." : ""}</p>` : ""}
+    <div class="grid phgrid" style="margin-top:8px">${ph.hand.map((x, i) => tile(x, i, 0)).join("")}${ph.drawn.map((x, i) => tile(x, -1, i + 1)).join("")}</div>
+    <p class="hint">${lands} Länder · ${ramp} Ramp · ${cards.length - lands - ramp} andere${ph.kept ? "" : phFree(d) && !ph.mull ? " · Mulligan: 7 neue Karten, der erste ist frei" : ""}. Karte antippen: groß ansehen.</p></section>`;
+}
+// Simulation: Starthände und erste Züge, gemischt aus der echten Bibliothek.
+const simCache = new Map();
+function landColors(n, deckCi) {
+  if (isBasic(n)) { const b = { plains: "W", island: "U", swamp: "B", mountain: "R", forest: "G" }; for (const [k, v] of Object.entries(b)) if (norm(n).includes(k)) return new Set([v]); return new Set(); }
+  const o = oracle(n), t = String(o?.t || "").split(" // ")[0], txt = String(o?.o || ""), out = new Set();
+  for (const [k, v] of [["Plains", "W"], ["Island", "U"], ["Swamp", "B"], ["Mountain", "R"], ["Forest", "G"]]) if (new RegExp("\\b" + k + "\\b").test(t)) out.add(v);
+  if (/any color|any one color|one color of your choice|mana of any type/i.test(txt)) for (const c of deckCi) out.add(c);
+  for (const m of txt.matchAll(/add[^.]*?\./gi)) for (const c of "WUBRG") if (m[0].includes("{" + c + "}")) out.add(c);
+  for (const m of txt.matchAll(/search your library for an? ([^.]*?)card/gi)) { const s = m[1]; if (/basic land/i.test(s) && !/(Plains|Island|Swamp|Mountain|Forest)/.test(s)) for (const c of deckCi) out.add(c); for (const [k, v] of [["Plains", "W"], ["Island", "U"], ["Swamp", "B"], ["Mountain", "R"], ["Forest", "G"]]) if (s.includes(k)) out.add(v); }
+  return new Set([...out].filter(c => deckCi.includes(c)));
+}
+function manaSim(d) {
+  const lib = libraryOf(d), cmd = d.sections.find(s => s.name === "COMMANDER")?.cards.filter(c => !isCompanion(c, "COMMANDER")) || [];
+  const cmdCmc = cmd.length ? Math.min(...cmd.map(c => cmcOf(c.n) ?? 99)) : null;
+  const key = sel + "|" + lib.length + "|" + lib.map(x => x.n).join(",") + "|" + cmdCmc + "|" + oracleMap.size; if (simCache.has(key)) return simCache.get(key);
+  const L = lib.length, isL = lib.map(x => isLandCard(x.n)), rampC = lib.map((x, i) => !isL[i] && hasTag(x.n, "ramp") ? (cmcOf(x.n) ?? 9) : -1);
+  const N = 4000, T = cmdCmc && cmdCmc < 9 ? cmdCmc : 0, seen = Math.max(9, 7 + T + 1), base = Int16Array.from({ length: L }, (_, i) => i), idx = new Int16Array(L);
+  const dist = new Array(8).fill(0); let ramp2 = 0, two = 0, onTime = 0, late = 0, okHands = 0;
+  for (let tr = 0; tr < N && L >= 9; tr++) {
+    idx.set(base); const m = Math.min(seen, L);
+    for (let k = 0; k < m; k++) { const j = k + Math.floor(Math.random() * (L - k)); const tmp = idx[k]; idx[k] = idx[j]; idx[j] = tmp; }
+    let l7 = 0; for (let k = 0; k < 7; k++) if (isL[idx[k]]) l7++;
+    dist[l7]++; if (l7 >= 2 && l7 <= 4) okHands++;
+    let l9 = 0, r2 = false; for (let k = 0; k < 9; k++) { if (isL[idx[k]]) l9++; else if (rampC[idx[k]] >= 0 && rampC[idx[k]] <= 2) r2 = true; }
+    if (l9 >= 2) two++; if (l9 >= 2 && r2) ramp2++;
+    if (T) {   // Zug für Zug: ziehen (auch in Zug 1, Mehrspieler), Land spielen, Ramp wirken (wirkt ab dem nächsten Zug)
+      let landsHand = 0, landsPlay = 0, rampOn = 0; const rampHand = [];
+      for (let k = 0; k < 7; k++) { const c = idx[k]; if (isL[c]) landsHand++; else if (rampC[c] >= 0) rampHand.push(rampC[c]); }
+      for (let t = 1; t <= T + 1; t++) {
+        const c = idx[6 + t]; if (c !== undefined && 6 + t < m) { if (isL[c]) landsHand++; else if (rampC[c] >= 0) rampHand.push(rampC[c]); }
+        if (landsHand) { landsHand--; landsPlay++; }
+        const mana = landsPlay + rampOn;
+        if (t === T && mana >= cmdCmc) onTime++;
+        if (t === T + 1 && mana >= cmdCmc) late++;
+        rampHand.sort((a, b) => a - b); let avail = mana, cast = 0;
+        while (rampHand.length && rampHand[0] <= avail) { avail -= rampHand.shift(); cast++; }
+        rampOn += cast;
+      }
+    }
+  }
+  const n = L >= 9 ? N : 1;
+  const ci = (() => { const c = cmd.flatMap(x => (ciOf(x.n) || "").split("")); if (c.length) return [...new Set(c)]; const p = new Set(); for (const x of lib) for (const k of cardColors(x.n) || []) p.add(k); return [...p]; })();
+  const pips = { W: 0, U: 0, B: 0, R: 0, G: 0 }; for (const x of deckItems(d, true)) { const p = pipsOf(x.c.n); for (const k in pips) pips[k] += p[k] * x.c.q; }
+  const src = { W: 0, U: 0, B: 0, R: 0, G: 0 }, landN = lib.filter(x => isLandCard(x.n)).length;
+  for (const x of lib) if (isLandCard(x.n)) for (const c of landColors(x.n, ci)) src[c]++;
+  const res = { L, landN, dist: dist.map(v => v / n), avgLands: dist.reduce((a, v, i) => a + v * i, 0) / n, okHands: okHands / n, two: two / n, ramp2: ramp2 / n,
+    ramp2N: rampC.filter(v => v >= 0 && v <= 2).length, rampN: rampC.filter(v => v >= 0).length, cmdCmc, onTime: T ? onTime / n : null, late: T ? late / n : null, pips, src, ci };
+  simCache.set(key, res); return res;
+}
+function manaHtml2(d) {
+  const r = manaSim(d), pct = v => v == null ? "–" : Math.round(v * 100) + " %";
+  if (r.L < 9) return `<section class="panel"><h2>Mana-Check</h2><p class="muted">Zu wenige Karten für eine Simulation.</p></section>`;
+  const kpi = (v, l, sub) => `<div class="kpi"><b>${v}</b><span>${l}</span>${sub ? `<small>${sub}</small>` : ""}</div>`;
+  const pipTot = Object.values(r.pips).reduce((a, b) => a + b, 0) || 1;
+  const COL = { W: "Weiß", U: "Blau", B: "Schwarz", R: "Rot", G: "Grün" };
+  const rows = "WUBRG".split("").filter(c => r.pips[c] || r.src[c]).map(c => {
+    const ps = r.pips[c] / pipTot, ss = r.landN ? r.src[c] / r.landN : 0, low = r.pips[c] && (ss < ps * 0.8 || r.src[c] < Math.min(10, Math.round(r.landN * ps * 0.8)));
+    return `<tr><th>${COL[c]}</th><td class="num">${r.pips[c]}</td><td class="num">${Math.round(ps * 100)} %</td><td class="num">${r.src[c]}</td><td class="num">${Math.round(ss * 100)} %</td><td>${low ? `<span style="color:var(--cut)">⚠ wenig Quellen</span>` : r.pips[c] ? `<span style="color:var(--plus)">passt</span>` : `<span class="muted">nur Quellen</span>`}</td></tr>`; }).join("");
+  const distRows = r.dist.map((v, i) => [`${i} Länder`, Math.round(v * 100)]).filter(x => x[1] > 0);
+  return `<section class="panel"><h2>Mana-Check · Simulation mit 4.000 Starthänden</h2>
+    <div class="kpis">${kpi(r.avgLands.toLocaleString("de-DE", { maximumFractionDigits: 1 }), "Ø Länder in der Starthand", `${r.landN} Länder im Deck`)}${kpi(pct(r.okHands), "Starthand mit 2–4 Ländern")}${kpi(pct(r.ramp2), "2-Mana-Ramp in Runde 2", `${r.ramp2N} Ramp-Karten für ≤ 2 Mana (von ${r.rampN})`)}${r.cmdCmc ? kpi(pct(r.onTime), `Commander in Runde ${r.cmdCmc}`, `eine Runde später: ${pct(r.late)}`) : ""}</div>
+    <div class="panels2" style="margin-top:12px"><div>${hbars(distRows.map(([l, v]) => [l, v]), 0, " %")}<p class="hint">Länder in der Starthand (ohne Mulligan).</p></div>
+    <div class="tablewrap" style="margin-top:0"><table class="res" style="min-width:0"><thead><tr><th>Farbe</th><th class="num">Symbole</th><th class="num">Anteil</th><th class="num">Länder</th><th class="num">Anteil</th><th></th></tr></thead><tbody>${rows || `<tr><td colspan="6" class="muted">Keine farbigen Kosten.</td></tr>`}</tbody></table>
+    <p class="hint">Farbsymbole in Manakosten gegenüber Ländern, die diese Farbe erzeugen (inkl. Fetch- und „any color“-Länder). Manasteine und -kreaturen zählen hier nicht.</p></div></div>
+    <p class="hint">Annahmen: Du ziehst jeden Zug eine Karte (Mehrspieler, auch in Zug 1), spielst jedes Mal ein Land, wenn du eins hast, und wirkst Ramp so früh wie möglich; Ramp liefert ab dem nächsten Zug 1 Mana. „2-Mana-Ramp in Runde 2“: unter den ersten 9 Karten mindestens 2 Länder und eine Ramp-Karte für höchstens 2 Mana (deine Ramp-Regel).</p></section>`;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-ph]"); if (!b || view !== "stats" || !decks[sel]) return;
+  phAction(b.dataset.ph, decks[sel]); renderDeck(); $("#phpanel")?.scrollIntoView({ block: "nearest" });
+});
+
+/* ---------- Neuerscheinungs-Radar ---------- */
+// Eine geplante Aufgabe (3. und 17., tools/radar.md im Artefakt) legt passende neue Karten als ai/<deck-id>.radar ab
+// und merkt sich den Stand in meta/radar: { checked, at, sets, decks: { <deck-id>: Anzahl } }.
+let radarMeta = null;
+function radarLine(id) {
+  const n = radarMeta?.decks?.[id]; if (!n) return "";
+  return `<p class="hint" style="margin-top:8px">✦ Neuerscheinungs-Radar${radarMeta.sets?.length ? " (" + radarMeta.sets.slice(0, 3).map(esc).join(", ") + ")" : ""}: ${n} neue Karte${n > 1 ? "n" : ""} für dieses Deck · <button class="link" data-act="aiopen">in der KI-Werkstatt ansehen</button></p>`;
 }
 
 /* ---------- KI-Werkstatt ---------- */
@@ -1684,6 +1907,7 @@ Simons Regeln speziell für dieses Deck (haben Vorrang vor allem anderen): ${d.a
 Notizen: ${d.notes || "–"}
 Power-Level: Ziel ${d.plWant || "nicht angegeben"}, aktuell eingeschätzt ${d.plNow || "nicht angegeben"}${b ? `\nBracket (berechnet): ${b.b} – Game Changers: ${b.gcs.join(", ") || "keine"}` : ""}
 Stand: ${st.inDeck} Karten im Deck, ${st.sb} Includes, ${st.mb} Cuts. Ziel-Build (Hauptliste + Includes, ohne Cuts): ${st.ziel} von ${targetOf(d)} Karten. Manakurve (ohne Länder): ${curve}
+${gameBrief(d)}
 Liste:
 ${lines.join("\n")}`;
 }
@@ -2025,6 +2249,7 @@ function renderAi() {
         ${ai.deepMsg ? `<p class="hint">${esc(ai.deepMsg)}</p>` : ""}
       </section>
       ${quick ? `<section class="aires"><h2>Vorschläge <span class="muted">${(quick.includes?.length || quick.cuts?.length) ? "schnell & aus dem Gespräch · " : ""}${esc(when(quick.at) || "gerade eben")}</span></h2>${aiResultHtml(quick, "quick")}</section>` : ""}
+      ${sv.radar ? `<section class="aires"><h2>Neuerscheinungen <span class="muted">${(sv.radar.sets || []).slice(0, 3).map(esc).join(", ")}${sv.radar.sets?.length ? " · " : ""}${esc(when(sv.radar.at))}</span></h2>${aiResultHtml(sv.radar, "radar")}</section>` : ""}
       ${deep ? `<section class="aires"><h2>Tiefenrecherche <span class="muted">${esc(when(deep.at))}</span></h2>${aiResultHtml(deep, "deep")}</section>` : ds?.status === "läuft" ? `<p class="hint">Tiefenrecherche läuft seit ${esc(when(ds.at))}${ds.session ? ` · <a href="https://claude.ai/code/${esc(ds.session)}" target="_blank" rel="noopener">Sitzung ansehen</a>` : ""}</p>` : ""}
       <details class="aifold" data-keep="idea" ${ai.det?.idea || ai.ideaBusy || ai.ideaErr ? "open" : ""}><summary>Karte gezielt einschätzen lassen (Note, Stärken, Schwächen)${(sv.own || []).length ? " · " + sv.own.length : ""}</summary>${ideaHtml(d)}</details>
       <details class="aifold" data-keep="strat" ${ai.det?.strat ? "open" : ""}><summary>Strategie & Regeln für dieses Deck</summary><section class="aistrat">
@@ -2143,7 +2368,7 @@ function aiThumb(x, key) {
 }
 function aiFind(src, kind, name) {
   if (src === "own") { const x = (ai.saved?.own || []).find(y => y.name === name); return x ? { ...x, grund: x.einschaetzung || "", own: true } : null; }
-  const sv = ai.saved || {}, r = src === "deep" ? sv.deep : (ai.res || sv.quick);
+  const sv = ai.saved || {}, r = src === "deep" ? sv.deep : src === "radar" ? sv.radar : (ai.res || sv.quick);
   return ((kind === "cut" ? r?.cuts : r?.includes) || []).find(x => x.name === name) || null;
 }
 function renderAiCard() {
@@ -2159,7 +2384,7 @@ function renderAiCard() {
   const rejB = canWrite && !done && src !== "own" ? `<button class="btn small" data-aiadd="rej" data-kind="${esc(kind)}" data-name="${esc(name)}" data-src="${esc(src)}">Ablehnen …</button>` : "";
   const scry = `https://scryfall.com/search?q=${encodeURIComponent('!"' + name.split(" // ")[0] + '"')}`;
   const ownD = x.own ? `${x.frage?.why ? `<div class="muted">Deine Begründung: ${esc(x.frage.why)}</div>` : ""}${x.staerken?.length ? `<div><b>Stärken</b><ul class="pc">${x.staerken.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}${x.schwaechen?.length ? `<div><b>Schwächen</b><ul class="pc">${x.schwaechen.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}${x.alternativen?.length ? `<div class="muted">Alternativen: ${x.alternativen.map(a => `<b>${esc(a.name)}</b>${a.grund ? " (" + esc(a.grund) + ")" : ""}`).join(" · ")}</div>` : ""}` : "";
-  const status = `<div class="blk"><span class="lbl">${x.own ? "Deine Idee · Einschätzung der KI" : `KI-Vorschlag · ${kind === "cut" ? "Cut" : "Include"}${x.quelle ? " · " + esc(x.quelle) : ""}${src === "deep" ? " · Tiefenrecherche" : ""}`}</span>
+  const status = `<div class="blk"><span class="lbl">${x.own ? "Deine Idee · Einschätzung der KI" : `KI-Vorschlag · ${kind === "cut" ? "Cut" : "Include"}${x.quelle ? " · " + esc(x.quelle) : ""}${src === "deep" ? " · Tiefenrecherche" : src === "radar" ? " · Neuerscheinung" : ""}`}</span>
     ${x.own ? `<div>${verdictHtml(x)}</div>` : ""}<div>${esc(x.grund || "")}</div>${x.ersetzt ? `<div class="muted">${x.own ? "dafür raus" : "ersetzt"}: ${esc(x.ersetzt)}</div>` : ""}${ownD}
     ${!o && (ci.typ || ci.text) ? `<div class="oracle">${esc([ci.typ, ci.mana].filter(Boolean).join(" · "))}${ci.text ? "\n\n" + esc(ci.text) : ""}</div><span class="hint">Kartentext laut KI – die Karte ist noch nicht in deinen Kartendaten. Bild, Preis und Kartentext kommen mit dem nächsten Abgleich.</span>` : ""}
     <div class="line">${acts}${rejB}<a class="btn small" href="${scry}" target="_blank" rel="noopener">Auf Scryfall ansehen</a></div></div>`;
@@ -2717,7 +2942,7 @@ document.addEventListener("click", async e => {
   if (a === "ubclear") { umbau.checked = {}; ubSaveChecks(); return renderUmbau(); }
   if (a === "more") { cLimit += 240; return renderColl(); }
   if (a === "mode-img" || a === "mode-list") { mode = a === "mode-img" ? "img" : "list"; lsSet("dk-mode", mode); if (!["coll", "free", "wants", "print"].includes(view)) view = "list"; return render(); }
-  if (["list", "text", "meta", "hist", "stats"].includes(a)) { view = a; pendingDelete = false; if (a !== "list") endPick(); return render(); }
+  if (["list", "text", "meta", "hist", "stats", "games"].includes(a)) { view = a; pendingDelete = false; if (a !== "list") endPick(); return render(); }
   if (a === "export") { modalRef = { kind: "export" }; return renderExport(); }
   if (a === "exp") { const kind = b.dataset.kind; closeModal(); return copyText(exportText(d, kind), "Deckliste kopiert"); }
   if (a === "copycoll") return copyText(collRows().sort((x, y) => x.n.localeCompare(y.n, "en")).map(r => plainLine(r)).join("\n"), "Sammlung kopiert");
@@ -2917,6 +3142,8 @@ function ensurePrints() {
   }, err => { clearTimeout(timer); setState("Daten nicht erreichbar", true); console.error(err); });
   db.doc("meta/categories").onSnapshot(snap => { setCats(snap.exists ? snap.data().list : null); soft(); }, err => console.error(err));
   db.doc("meta/umbau").onSnapshot(snap => { umbau = { checked: {}, ...(snap.exists ? snap.data() : {}) }; if (view === "umbau" && document.activeElement?.dataset?.ub) return; soft(); }, err => console.error(err));
+  db.collection("games").onSnapshot(snap => { const next = {}; snap.docs.forEach(x => next[x.id] = x.data()); games = next; soft(); }, err => console.error(err));
+  db.doc("meta/radar").onSnapshot(snap => { radarMeta = snap.exists ? snap.data() : null; soft(); }, err => console.error(err));
   db.doc("meta/shelf").onSnapshot(snap => { shelfOrder = snap.exists ? (snap.data().order || []) : []; soft(); }, err => console.error(err));
   db.collection("collection").onSnapshot(snap => { coll = {}; snap.docs.forEach(d => coll[d.id] = d.data().rows || []); rebuildOwn(); soft(); }, err => console.error(err));
   db.collection("images").onSnapshot(snap => { const p = latestGen(snap.docs); imgMeta = p ? p[0] : null; soft(); }, err => console.error(err));
