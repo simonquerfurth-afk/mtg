@@ -31,6 +31,16 @@
 2 Perilous Myr
 1 Silver Myr
 2 Urtet, Remnant of Memnarch
+1 Myr Reservoir
+1 Herald's Horn
+1 Myr Kinsmith
+1 Vanquisher's Banner
+1 Myr Turbine
+1 Urza's Mine
+1 Urza's Power Plant
+1 Urza's Tower
 
 [MAYBEBOARD]
 3 Palladium Myr (CMM) 967
+1 Lodestone Myr
+3 Wastes
