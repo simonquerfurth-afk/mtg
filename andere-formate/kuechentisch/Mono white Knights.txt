@@ -5,7 +5,7 @@
 1 Buried Ruin (BRC) 177
 2 Condemn (RVR) 14
 2 Danitha Capashen, Paragon (WOC) 64
-1 Danitha, Benalia's Hope (DMU) 287
+1 Danitha, Benalia's Hope (DMU) 287 *F*
 1 Dauntless Bodyguard (DOM) 14
 2 Greatsword of Tyr (CLB) 22
 1 Gryffwing Cavalry (VOW) 16
@@ -23,10 +23,10 @@
 1 Sun Titan (KHC) 34
 1 Sword of Vengeance (BLB) 395
 1 Valorous Stance (INR) 352
-1 Valorous Stance (INR) 352
+1 Valorous Stance (INR) 352 *F*
 1 Venerable Knight (ELD) 35
 
-[INCLUDES]
+[GEPLANTE INCLUDES]
 1 Valiant Knight
 1 Gryffwing Cavalry
 1 Wingsteed Rider
@@ -35,7 +35,7 @@
 1 Youthful Knight
 1 Vulshok Morningstar
 
-[CUTS]
+[MAYBEBOARD]
 1 Balan, Wandering Knight (CMM) 16
 1 Syr Alin, the Lion's Claw (FDN) 582
 1 Skyhunter Skirmisher (MM2) 32

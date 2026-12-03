@@ -304,14 +304,23 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 
 ### Colourless Mashine
 
-**Strategie:** Kleine Myr bauen Mana und Masse auf, Steel Overseer und Myr Galvanizer machen sie größer, Myr Battlesphere ist das Finale.
+**Strategie:** Myr-Maschine um Urtet: Viele Myr kommen ins Spiel und vermehren sich, denn jeder Myr-Zauber bringt über Urtet einen weiteren Myr. Die fünf Farben kommen nicht aus Ländern (nur Wastes und farblose Länder), sondern von den farbigen Myr und Alloy Myr. Steht WUBRG zusammen, macht Urtet alle Myr groß: einmal in der ersten Hauptphase und, weil Urtet zu Kampfbeginn alle Myr enttappt, gleich noch einmal. Der Aufbau ist mühsam, danach darf es hart abgehen. Rückholung bringt Urtet und gestorbene Myr zurück, früher Kartennachzug hält die Maschine am Laufen, farbloses Removal und Meteor Golem räumen auf. Myr Battlesphere ist das Finale.
 
 **Regeln:**
 
-- Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
-- Keine Bibliothekssuche und keine Tutoren.
-- Power-Level auf einer Höhe mit den anderen sechs Einsteigerdecks halten.
-- Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+- Myr-Deck: Neue Kreaturen sind Myr. Nicht-Myr nur mit klarem Myr-Bezug (z. B. Kreaturtyp wählen). Ausnahme Removal, weil es kein Myr-Removal gibt (Meteor Golem, farblose Zauber).
+- Farben kommen nur von den Myr: keine Farbländer und nichts, was Länder farbiges Mana erzeugen lässt (z. B. Chromatic Lantern). Farblose Länder (Wastes, Urza-Länder, Darksteel Citadel) sind okay.
+- Bedarf: 3-Drops und vor allem 4- und 5-Drops; Rückholung für Urtet und gestorbene Myr; früher Kartennachzug; etwas farbloses Removal.
+- Sammlung ist kein Maßstab mehr: Die passenden freien Karten sind ausgeschöpft. Vorschläge nach Stärke und Synergie, Zukauf ist normal.
+- Regelbruch erlaubt: Ist eine Karte wirklich stark und die Synergie klar, darf sie vorgeschlagen werden, auch wenn sie einer Regel widerspricht (z. B. ein Tutor, der Myr sucht). Mit Begründung.
+- Power-Level: Der Aufbau bleibt fair und auf Höhe der anderen Küchentischdecks. Steht die Maschine, darf es hart abgehen (auch zwei Myr Galvanizer).
+- Eine legendäre Kreatur als Mittelpunkt (Urtet) und eine große Bombe als Finale (Myr Battlesphere).
+- Karten sollen sich weitgehend selbst erklären.
+- Nicht cutten: Alloy Myr – Wie bereits besprochen ist die Karte wegen den Kosten für Urtet wichtig, wichtig.
+- Nicht vorschlagen: Chief of the Foundry – Kein Myr, zu wenig synergie. Passt nicht zur Maschinen Idee.
+- Nicht vorschlagen: Myr Incubator – passt nicht zum Deck.
+- Nicht vorschlagen: Sol Ring – zu stark.
+- Nicht vorschlagen: Mind's Eye – zu teuer für Kartennachzug, der soll früher kommen.
 
 ### Mono black Zombies
 

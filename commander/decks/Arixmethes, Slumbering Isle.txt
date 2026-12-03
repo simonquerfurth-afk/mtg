@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Arixmethes, Slumbering Isle (C18) 38
 
+[DECK]
 1 Aesi, Tyrant of Gyre Strait (CMR) 365 *F*
 1 Arcane Denial (ALL) 22b
 1 Bala Ged Recovery (ZNR) 180
@@ -29,17 +30,17 @@
 16 Island (REX) 22
 1 Kenessos, Priest of Thassa (J22) 13
 1 Khalni Heart Expedition (ZNC) 72
-1 Kiora's Follower (BNG) 150
 1 Kiora, Behemoth Beckoner (WAR) 232
 1 Kiora, Master of the Depths (BFZ) 213
 1 Kiora, Sovereign of the Deep (MAT) 85
+1 Kiora's Follower (BNG) 150
 1 Kodama's Reach (CHK) 225
 1 Koma, Cosmos Serpent (PKHM) 221p
 1 Koma, World-Eater (FDN) 480
 1 Lorthos, the Tidemaker (ZEN) 53
 1 Merfolk Looter (EMA) 61
 1 Mikokoro, Center of the Sea (C21) 302
-1 Misty Rainforest (MH2) 477
+1 Misty Rainforest (MH2) 477 #proxy
 1 Mosswort Bridge (C20) 291
 1 Mystic Remora (TLE) 16
 1 Nadir Kraken (NCC) 228
@@ -69,9 +70,10 @@
 1 Summon: Leviathan (FIN) 361
 1 Tatyova, Benthic Druid (CMM) 358
 1 Temple of Mystery (M20) 255
-1 Thespian's Stage (WHO) 323
 1 Thassa, God of the Sea (LCC) 176
+1 Thespian's Stage (WHO) 323
 1 Thieving Skydiver (LCC) 177
+1 Thrasios, Triton Hero (SPG) 16
 1 Tishana's Tidebinder (LCI) 81
 1 Trench Behemoth (CMR) 366
 1 Vineglimmer Snarl (STX) 274
@@ -80,5 +82,4 @@
 1 Xolatoyac, the Smiling Flood (LCC) 8
 1 Yavimaya Coast (C20) 322
 
-// SIDEBOARD
-1 Thrasios, Triton Hero (SPG) 16
+[GEPLANTE INCLUDES]

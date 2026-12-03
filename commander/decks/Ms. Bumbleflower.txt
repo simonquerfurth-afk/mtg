@@ -1,7 +1,7 @@
-Commander
+[COMMANDER]
 1 Ms. Bumbleflower (BLC) 3 *F*
 
-Deck
+[DECK]
 1 Adarkar Wastes (BLC) 291
 1 An Offer You Can't Refuse (BLC) 170
 1 Arcane Signet (BLC) 127

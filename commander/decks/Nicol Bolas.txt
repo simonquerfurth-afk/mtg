@@ -1,6 +1,7 @@
-// COMMANDER
+[COMMANDER]
 1 Nicol Bolas, the Ravager (M19) 218
 
+[DECK]
 1 An Offer You Can't Refuse (FDN) 160
 1 Angrath, the Flame-Chained (RIX) 152
 1 Arcane Signet (ONC) 125
@@ -38,12 +39,15 @@
 2 Island (4ED) 368
 1 Izzet Boilerworks (C20) 283
 1 Izzet Signet (GPT) 152
+1 Jace Beleren
+1 Karn, Scion of Urza
 1 Karn's Bastion (ONC) 156
 1 Kaya's Ghostform (WAR) 94
 1 Lethal Vapors (SCG) 68
 1 Liliana of the Veil (DMU) 97
-1 Liliana's Talent (MOC) 76
+1 Liliana Vess
 1 Liliana, Dreadhorde General (WAR) 97
+1 Liliana's Talent (MOC) 76
 1 Mana Geyser (5DN) 75
 1 Midnight Clock (CLB) 727
 1 Mind Stone (WTH) 153
@@ -72,7 +76,9 @@
 2 Swamp (ICE) 373
 1 Swan Song (THS) 65
 1 Tainted Aether (USG) 161
+1 Talisman of Creativity (MH1) 231
 1 Talisman of Dominance (MRD) 253
+1 Talisman of Indulgence (DSC) 254
 1 Teferi, Master of Time (M21) 290
 1 Tezzeret's Gambit (STA) 21
 1 The Chain Veil (CMM) 943
@@ -90,13 +96,9 @@
 1 Xander's Lounge (SNC) 358
 1 Yawgmoth's Vile Offering (DOM) 114
 
-// SIDEBOARD
+[GEPLANTE INCLUDES]
 1 Breach the Multiverse (MOM) 94
-1 Talisman of Creativity (MH1) 231
-1 Talisman of Indulgence (DSC) 254
 
-// MAYBEBOARD
+[MAYBEBOARD]
 1 Nicol Bolas, Dragon-God (PWAR) 207p
 1 Nicol Bolas, God-Pharaoh (2X2) 260
-1 Nicol Bolas, Planeswalker (DDH) 42 *F*
-1 Nicol Bolas, the Deceiver (HOU) 205 *F*

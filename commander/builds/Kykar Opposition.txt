@@ -4,90 +4,74 @@
 // Harte Version: Massenlandzerstörung erlaubt, Tutoren erlaubt
 // Hauptliste = vorhanden (Binder); SIDEBOARD = kaufen; Kykar, Wind's Fury muss ebenfalls gekauft werden
 
-[COMMANDER]
-1 Kykar, Wind's Fury
-
-[LOCK]
-1 Opposition (UDS) 40
-1 Decree of Silence (SCG) 32
-1 Back to Basics (USG) 62
-1 Windborn Muse (LGN) 28
-
-[KARTENZIEHEN]
-1 Brainstorm (2XM) 44
-1 Read the Runes (ONS) 104
-1 Arcanis the Omnipotent (C17) 80
-1 Alms Collector (CMM) 10
-
-[COUNTER]
-1 Forbid (EXO) 35
-1 Squelch (CHK) 92
-
-[ENTFERNUNG]
-1 Austere Command (LCC) 126
-1 Final Judgment (BOK) 4
-
-[RAMP]
-1 Azorius Signet (C18) 196
-1 Arcane Signet (LCC) 299
-
-[LOCK & LANDZERSTÖRUNG]
-1 Ruination (STH) 95
-1 Wildfire (USG) 228
-1 Impending Disaster (ULG) 82
-1 Manabarbs (6ED) 194
-1 Lightning Bolt (4ED) 208
-1 Talisman of Conviction (WHO) 247
-
-[LÄNDER]
-13 Island
-11 Plains
-9 Mountain
-
-[SIDEBOARD]
-1 Rising Waters
-1 Frozen Aether
-1 Kismet
-1 Grand Arbiter Augustin IV
-1 Teferi, Time Raveler
-1 Lavinia, Azorius Renegade
-1 Drannith Magistrate
-1 Archangel of Tithes
-1 Icy Manipulator
-1 Monastery Mentor
-1 Murmuring Mystic
-1 Intangible Virtue
-1 Battle Screech
-1 Spectral Procession
-1 Secure the Wastes
-1 Elspeth, Sun's Champion
-1 Thirst for Discovery
-1 Memory Deluge
-1 Enlightened Tutor
-1 Mystical Tutor
-1 Idyllic Tutor
-1 Counterspell
+[GEPLANTE INCLUDES]
 1 Absorb
-1 Render Silent
+1 Alms Collector (CMM) 10 #original
 1 Arcane Denial
-1 Cryptic Command
-1 Swords to Plowshares
-1 Path to Exile
-1 Generous Gift
-1 Oblivion Ring
+1 Arcane Signet (LCC) 299 #original
+1 Arcanis the Omnipotent (C17) 80 #original
+1 Archangel of Tithes
+1 Armageddon
+1 Austere Command (LCC) 126 #original
+1 Azorius Signet (C18) 196 #original
+1 Back to Basics (USG) 62 #original
+1 Battle Screech
+1 Blood Moon
+1 Brainstorm (2XM) 44 #original
 1 Cast Out
-1 Council's Judgment
-1 Supreme Verdict
-1 Swiftfoot Boots
-1 Talisman of Progress
-1 Mind Stone
-1 Fellwar Stone
-1 Coldsteel Heart
 1 Castle Ardenvale
 1 Castle Vantress
-1 Armageddon
-1 Ravages of War
+1 Coldsteel Heart
+1 Council's Judgment
+1 Counterspell
+1 Cryptic Command
+1 Decree of Silence (SCG) 32 #original
+1 Drannith Magistrate
+1 Elspeth, Sun's Champion
+1 Enlightened Tutor
+1 Fellwar Stone
+1 Final Judgment (BOK) 4 #original
+1 Forbid (EXO) 35 #original
+1 Frozen Aether
+1 Generous Gift
+1 Grand Arbiter Augustin IV
 1 Hokori, Dust Drinker
-1 Static Orb
+1 Icy Manipulator
+1 Idyllic Tutor
+1 Impending Disaster (ULG) 82 #original
+1 Intangible Virtue
+13 Island #original
+1 Kismet
+1 Kykar, Wind's Fury
+1 Lavinia, Azorius Renegade
+1 Lightning Bolt (4ED) 208 #original
+1 Manabarbs (6ED) 194 #original
+1 Memory Deluge
+1 Mind Stone
+1 Monastery Mentor
+9 Mountain #original
+1 Murmuring Mystic
+1 Mystical Tutor
+1 Oblivion Ring
+1 Opposition (UDS) 40 #original
+1 Path to Exile
+11 Plains #original
+1 Ravages of War
+1 Read the Runes (ONS) 104 #original
+1 Render Silent
 1 Rest in Peace
-1 Blood Moon
+1 Rising Waters
+1 Ruination (STH) 95 #original
+1 Secure the Wastes
+1 Spectral Procession
+1 Squelch (CHK) 92 #original
+1 Static Orb
+1 Supreme Verdict
+1 Swiftfoot Boots
+1 Swords to Plowshares
+1 Talisman of Conviction (WHO) 247 #original
+1 Talisman of Progress
+1 Teferi, Time Raveler
+1 Thirst for Discovery
+1 Wildfire (USG) 228 #original
+1 Windborn Muse (LGN) 28 #original

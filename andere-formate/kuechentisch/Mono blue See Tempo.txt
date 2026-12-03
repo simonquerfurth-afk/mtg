@@ -16,7 +16,7 @@
 1 Mischievous Mystic (FDN) 47
 2 Mulldrifter (2X2) 60
 1 Nadir Kraken (MKC) 112
-1 Quick Study (SOS) 65
+2 Quick Study (SOS) 65
 2 Snap (WOC) 110
 2 Thirst for Discovery (DBL) 352
 1 Tolarian Kraken (M21) 80
@@ -25,5 +25,6 @@
 1 Vapor Snag (MM2) 66
 24 Island (SOS) 274
 
-[INCLUDES]
-1 Quick Study (SOS) 65
+[GEPLANTE INCLUDES]
+
+[MAYBEBOARD]

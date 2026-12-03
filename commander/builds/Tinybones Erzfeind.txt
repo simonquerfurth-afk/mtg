@@ -2,94 +2,76 @@
 // Idee: Hände leeren, Tinybones nimmt 10 Leben pro Gegner ohne Handkarten
 // Hauptliste = schon vorhanden (Black Prison, Artifacts Oldschool, Binder); SIDEBOARD = kaufen
 
-[COMMANDER]
-1 Tinybones, Trinket Thief (JMP) 17
-
-[VERZAUBERUNGEN & ARTEFAKTE – LOCK]
-1 Bottomless Pit (STH) 51
-1 Necrogen Mists (MRD) 69
-1 Oppression (USG) 143
-1 Noetic Scales (USG) 304
-1 Uba Mask (CHK) 272
-1 Ensnaring Bridge (2XM) 253
-
-[VERZAUBERUNGEN & ARTEFAKTE – BELOHNUNG]
-1 Waste Not (C16) 117
-1 Geth's Grimoire (DST) 123
-1 The Rack (DPA) 95
-1 Shrieking Affliction (RTR) 76
-
-[KREATUREN]
-1 Burglar Rat (FDN) 170
-1 Ravenous Rats (GVL) 37
-1 Platinum Angel (MRD) 228
-1 Tetravus (REN) 161
-
-[ABWERFEN]
-1 Smallpox (TSR) 139
-1 Funeral Charm (TSB) 44
-1 Head Games (ONS) 155
-
-[STAX]
-1 Portcullis (STH) 139
-1 Cursed Totem (MIR) 299
-1 Damping Matrix (MRD) 161
-1 Tsabo's Web (INV) 317
-1 Jester's Cap (DMR) 227
-
-[ENTFERNUNG]
-1 Black Sun's Twilight (ONE) 84
-
-[RAMP]
-1 Dark Ritual (A25) 82
-1 Arcane Signet (LCC) 299
-1 Mind Stone (LCC) 309
-
-[LÄNDER]
-1 Urza's Mine (8ED) 328
-1 Urza's Power Plant (8ED) 329
-1 Urza's Tower (8ED) 330
-31 Swamp (FRA) 285
-
-[SIDEBOARD]
-1 Megrim
-1 Liliana's Caress
-1 Painful Quandary
-1 Raiders' Wake
-1 Tergrid's Lantern
-1 The Raven Man
-1 Asylum Visitor
-1 Fell Specter
-1 Kitesail Freebooter
-1 Rankle, Master of Pranks
-1 Hypnotic Specter
+[GEPLANTE INCLUDES]
 1 Abyssal Specter
-1 Sangromancer
-1 Liliana, Waker of the Dead
-1 Mind Twist
-1 Hymn to Tourach
-1 Unnerve
-1 Dark Deal
-1 Duress
-1 Torment of Hailfire
+1 Arcane Signet (LCC) 299 #original
+1 Asylum Visitor
 1 Bitter Triumph
-1 Go for the Throat
-1 Infernal Grasp
+1 Black Sun's Twilight (ONE) 84 #original
 1 Bloodchief's Thirst
-1 Hero's Downfall
-1 Liliana's Triumph
-1 Feed the Swarm
-1 Decree of Pain
-1 Read the Bones
-1 Night's Whisper
-1 Sign in Blood
-1 Underworld Connections
-1 Charcoal Diamond
-1 Fellwar Stone
-1 Jet Medallion
-1 Thought Vessel
-1 Castle Locthwain
 1 Bojuka Bog
+1 Bottomless Pit (STH) 51 #original
+1 Burglar Rat (FDN) 170
+1 Castle Locthwain
+1 Charcoal Diamond
+1 Cursed Totem (MIR) 299 #original
+1 Damping Matrix (MRD) 161 #original
+1 Dark Deal
+1 Dark Ritual (A25) 82
+1 Decree of Pain
+1 Duress
+1 Ensnaring Bridge (2XM) 253
+1 Feed the Swarm
+1 Fell Specter
+1 Fellwar Stone
+1 Funeral Charm (TSB) 44
+1 Geth's Grimoire (DST) 123 #original
+1 Go for the Throat
+1 Head Games (ONS) 155 #original
+1 Hero's Downfall
+1 Hymn to Tourach
+1 Hypnotic Specter
+1 Infernal Grasp
+1 Jester's Cap (DMR) 227 #original
+1 Jet Medallion
+1 Kitesail Freebooter
+1 Liliana, Waker of the Dead
+1 Liliana's Caress
+1 Liliana's Triumph
+1 Megrim
+1 Mind Stone (LCC) 309
+1 Mind Twist
+1 Necrogen Mists (MRD) 69 #original
+1 Night's Whisper
+1 Noetic Scales (USG) 304 #original
+1 Oppression (USG) 143 #original
+1 Painful Quandary
+1 Platinum Angel (MRD) 228 #original
+1 Portcullis (STH) 139 #original
+1 Raiders' Wake
+1 Rankle, Master of Pranks
+1 Ravenous Rats (GVL) 37
+1 Read the Bones
+1 Sangromancer
+1 Shrieking Affliction (RTR) 76
+1 Sign in Blood
+1 Smallpox (TSR) 139
+31 Swamp (FRA) 285 #original
+1 Tergrid's Lantern
+1 Tetravus (REN) 161 #original
+1 The Rack (DPA) 95
+1 The Raven Man
+1 Thought Vessel
+1 Tinybones, Trinket Thief (JMP) 17
+1 Torment of Hailfire
+1 Tsabo's Web (INV) 317 #original
+1 Uba Mask (CHK) 272 #original
+1 Underworld Connections
+1 Unnerve
+1 Urza's Mine (8ED) 328 #original
+1 Urza's Power Plant (8ED) 329 #original
+1 Urza's Tower (8ED) 330 #original
+1 Waste Not (C16) 117
 
-[CUTS]
+[MAYBEBOARD]
 1 Triskelion (MRD) 269 *F*

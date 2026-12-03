@@ -1,7 +1,7 @@
-Commander
+[COMMANDER]
 1 Disa the Restless (M3C) 12 *F*
 
-Deck
+[DECK]
 1 Accursed Marauder (MH3) 512 *F*
 1 Altar of the Goyf (M3C) 282 *F*
 1 Anger (M3C) 208 *F*

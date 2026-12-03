@@ -1,10 +1,12 @@
-// COMMANDER
+[COMMANDER]
 1 Alibou, Ancient Witness (C21) 7 *F*
 
+[DECK]
 1 Ancient Den (PLST) MRD-278
 1 Arcane Signet (LCC) 299
 1 Basalt Monolith (LTC) 274
 1 Blinkmoth Nexus (EOS) 3
+1 Boros Charm (FDN) 721
 1 Boros Garrison (ONC) 146
 1 Boros Signet (C15) 247
 1 Bronze Guardian (BRC) 70
@@ -88,6 +90,7 @@
 1 Wake the Past (C21) 75
 1 Windcrag Siege (TDM) 392 *F*
 
-// SIDEBOARD
+[GEPLANTE INCLUDES]
 1 Anim Pakal, Thousandth Moon (LCI) 300
-1 Boros Charm (FDN) 721 *F*
+
+[MAYBEBOARD]

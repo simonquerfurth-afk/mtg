@@ -4,9 +4,9 @@
 1 Alchemist's Greeting (INR) 140
 2 Big Score (PLST) SNC-102
 3 Blazing Rootwalla (MH2) 115
-1 Cinder Pyromancer (PD2) 9
+1 Cinder Pyromancer (PD2) 9 *F*
 3 Cinder Pyromancer (EVE) 50
-1 Drakuseth, Maw of Flames (FDN) 193
+1 Drakuseth, Maw of Flames (FDN) 193 *F*
 2 Faithless Looting (DKA) 87
 1 Faithless Looting (INR) 151
 4 Fiery Temper (INR) 154
@@ -20,6 +20,8 @@
 1 Torbran, Thane of Red Fell (ELD) 147
 2 Viashino Pyromancer (M19) 166
 
-[INCLUDES]
+[GEPLANTE INCLUDES]
 1 Aftershock
 1 Torbran, Thane of Red Fell
+
+[MAYBEBOARD]

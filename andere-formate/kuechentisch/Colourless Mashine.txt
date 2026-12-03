@@ -1,35 +1,36 @@
 [DECK]
-1 Copper Myr (MRD) 158
-2 Darksteel Citadel (2XM) 315
-1 Darksteel Citadel (C21) 285
+2 Copper Myr (MRD) 158
+3 Darksteel Citadel (2XM) 315
 2 Endless Atlas (CMM) 947
 1 Gold Myr (NEC) 153
+1 Howling Mine
 1 Introduction to Annihilation (STX) 3
 1 Iron Myr (MRD) 187
-1 Leaden Myr (MRD) 191
+2 Leaden Myr (MRD) 191
 1 Lodestone Myr
 1 Myr Battlesphere (MOC) 366
 1 Myr Enforcer (MM2) 224
 1 Myr Galvanizer (SOM) 181
 1 Myr Matrix (DST) 132
-1 Myr Moonvessel
 2 Myr Retriever (2XM) 277
-3 Palladium Myr (CMM) 967
 1 Silver Myr (NEC) 158
 2 Spatial Contortion (CMM) 809
-2 Steel Overseer (DDF) 44
 1 Symmetry Matrix (BRO) 252
-1 Triskelion (MRD) 269
-6 Wastes (OGW) 184
-5 Wastes (OGW) 183
-2 Wastes (CMM) 1055
+7 Wastes (OGW) 184
+6 Wastes (OGW) 183
 4 Wastes (EOC) 191
 
-[INCLUDES]
-3 Alloy Myr
+[GEPLANTE INCLUDES]
+2 Alloy Myr
+1 Gold Myr
+1 Iron Myr
 2 Meteor Golem
+1 Myr Galvanizer
 1 Myr Propagator
-1 Myr Sire
-1 Myr Superion
-1 Perilous Myr
+2 Myr Superion
+2 Perilous Myr
+1 Silver Myr
 2 Urtet, Remnant of Memnarch
+
+[MAYBEBOARD]
+3 Palladium Myr (CMM) 967

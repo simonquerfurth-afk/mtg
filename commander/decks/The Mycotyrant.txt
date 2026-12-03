@@ -1,16 +1,17 @@
-// COMMANDER
+[COMMANDER]
 1 The Mycotyrant (LCI) 305
 
+[DECK]
 1 Accursed Marauder (MH3) 80
 1 Aftermath Analyst (MKM) 148 *F*
-1 Altar of Dementia (MH1) 218
+1 Altar of Dementia (MH1) 218 #proxy
 1 Animate Dead (3ED) 93
 1 Ash Barrens (CMM) 419 *F*
-1 Assassin's Trophy (GRN) 152
+1 Assassin's Trophy (GRN) 152 #proxy
 1 Barren Moor (MH1) 236
 1 Beast Within (ONC) 104
 1 Blood Artist (C17) 99
-1 Bloodstained Mire (MH3) 216
+1 Bloodstained Mire (MH3) 216 #proxy
 1 Bottomless Pit (STH) 51
 1 Braids, Cabal Minion (ODY) 117
 1 Buried Ruin (JMP) 491
@@ -18,8 +19,8 @@
 1 Cemetery Tampering (SNC) 418
 1 Chrome Mox (MRD) 152
 1 Command Tower (M3C) 331
-1 Conduit Pylons (OTJ) 254 *F*
 1 Conduit of Worlds (ONE) 163
+1 Conduit Pylons (OTJ) 254 *F*
 1 Dakmor Salvage (M3C) 333
 1 Dockside Chef (PLST) NEO-93
 1 Dread Return (CMM) 637
@@ -28,20 +29,23 @@
 1 Elvish Mystic (CMM) 648
 1 Enduring Vitality (DSK) 176
 1 Erebos, Bleak-Hearted (THB) 93
+1 Fabled passage #proxy
 1 Forest (MRD) 305 *F*
 1 Forest (MRD) 304
 2 Forest (MRD) 303
-3 Forest (ONE) 266
-2 Forest (ONE) 266 *F*
-1 Forest (ONE) 271
+4 Forest (ONE) 266
+1 Forest (ONE) 266 *F*
+1 Forest (ONE) 271 *F*
 1 Golgari Grave-Troll (PLST) UMA-167
 1 Golgari Thug (RVR) 76
-1 Grave Pact (10E) 144
-1 Haywire Mite (SOC) 349
+1 Grave Pact (8ED) 137
+1 Haywire Mite (SOC) 349 #proxy
+1 Hermit druid #proxy
 1 Insidious Roots (MKM) 208 *F*
+1 Life from the loam #proxy
 1 Llanowar Elves (M10) 189
 1 Lotus Petal (TMP) 294
-1 Marsh Flats (MH2) 248
+1 Marsh Flats (MH2) 248 #proxy
 1 Matzalantli, the Great Door (LCI) 256
 1 Mesmeric Orb (MRD) 204
 1 Millikin (PLST) EMA-226
@@ -50,18 +54,22 @@
 1 Nyx Weaver (DSC) 226
 1 Old Rutstein (VOW) 326
 1 Oppression (USG) 143
-1 Overgrown Tomb (RAV) 279
+1 Overgrown Tomb (RAV) 279 #proxy
 1 Oversold Cemetery (DMR) 428
 1 Patchwork Beastie (DSK) 195
 1 Phyresis (MBS) 49
-1 Phyrexian Tower (UMA) 248
+1 Phyrexian Tower (UMA) 248 #proxy
+1 Ramunap Excavator #proxy
 1 Riveteers Overlook (SNC) 255
 1 Sakura-Tribe Elder (CHK) 239
-1 Saryth, the Viper's Fang (MKC) 185
+1 Saryth, the Viper's Fang (MKC) 185 #proxy
+1 Satyr wayfinder #proxy
+1 Seal of primordium #proxy
 1 Skull Prophet (IKO) 206
-1 Skullclamp (40K) 248
+1 Skullclamp (C16) 271
 1 Smokestack (USG) 309
 1 Smothering Abomination (BFZ) 99
+1 Soldevi adnate #proxy
 1 Splinterfright (INR) 420 *F*
 1 Stinkweed Imp (GK1) 53
 1 Stitcher's Supplier (M19) 121
@@ -70,20 +78,23 @@
 2 Swamp (ONE) 269
 1 Swamp (ONE) 269 *F*
 2 Swamp (ONE) 264
+1 Sylvan safekeeper #proxy
 1 Syr Konrad, the Grim (ELD) 107
-1 Takenuma, Abandoned Mire (NEO) 278
+1 Takenuma, Abandoned Mire (NEO) 278 #proxy
 1 Tarrian's Journal (LCI) 371
 1 The Gitrog Monster (INR) 489
+1 Twilight mire #proxy
 1 Utopia Sprawl (PLST) DIS-99
-1 Verdant Catacombs (SLU) 3
+1 Verdant Catacombs (SLU) 3 #proxy
+1 Victimize #proxy
 1 Viscera Seer (LCC) 213
 1 Whisper, Blood Liturgist (DOM) 111
 1 Wild Growth (MKC) 195
-1 Windswept Heath (MH3) 235
+1 Windswept Heath (MH3) 235 #proxy
 1 Woe Strider (THB) 123 *F*
-1 Wooded Foothills (MH3) 236
+1 Wooded Foothills (MH3) 236 #proxy
 
-// SIDEBOARD
+[GEPLANTE INCLUDES]
 1 Boseiju, Who Endures (PNEO) 266p
 1 Exploration Broodship (EOC) 14
 1 Flare of Malice (MH3) 95

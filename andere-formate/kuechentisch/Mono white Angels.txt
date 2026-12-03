@@ -16,11 +16,11 @@
 2 Rally of Wings (WAR) 27
 4 Segovian Angel (MH1) 25
 1 Seraph of Dawn (AVR) 35
+2 Shelter
+1 Speaker of the Heavens (M21) 38 *F*
 1 Speaker of the Heavens (M21) 38
 1 Valkyrie Harbinger (KHM) 374
 1 Youthful Valkyrie (KHM) 382
 2 Youthful Valkyrie (J25) 280
 
-[INCLUDES]
-2 Shelter
-1 Speaker of the Heavens (M21) 38
+[GEPLANTE INCLUDES]
