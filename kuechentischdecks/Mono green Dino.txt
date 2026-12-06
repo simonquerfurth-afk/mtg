@@ -26,10 +26,11 @@
 1 Return of the Wildspeaker (C21) 205
 1 Rishkar's Expertise (M3C) 411
 1 Snapping Sailback (XLN) 208
+1 Territorial Allosaurus (DOM) 184
 2 Thrashing Brontodon (FDN) 560
 
 [INCLUDES]
-1 Territorial Allosaurus (DOM) 184
+1 Colossal Majesty
 1 Ghalta, Primal Hunger
 
 [CUTS]

@@ -59,6 +59,7 @@
 1 Anger (AFC) 113
 1 Anger (M3C) 208 *F*
 1 Angrath, the Flame-Chained (RIX) 152
+1 Anim Pakal, Thousandth Moon (LCI) 300
 2 Animate Dead (3ED) 93
 1 Another Round (OTJ) 1
 1 Anticipate (M20) 45
@@ -160,6 +161,7 @@
 1 Bident of Thassa (BRC) 80
 1 Bident of Thassa (LCC) 146
 2 Big Score (SNC) 102
+1 Bilbo's Gambit (HOB)
 1 Bilious Skulldweller (ONE) 83
 1 Bind (INV) 182
 1 Binding the Old Gods (KHM) 206
@@ -223,8 +225,10 @@
 1 Bonesplitter (MRD) 146
 1 Bontu the Glorified (AKH) 82
 1 Boon-Bringer Valkyrie (MOM) 9
+1 Boros Charm (fdn) 721 *F*
 1 Boros Garrison (IMA) 233
 1 Boros Garrison (ONC) 146
+1 Boros Signet (C15) 247
 1 Boros Signet (RVR) 251
 3 Bottomless Pit (STH) 51
 1 Brago, King Eternal (EMA) 198
@@ -247,6 +251,7 @@
 1 Breaking Point (DDK) 67
 1 Breaking Point (JUD) 81
 1 Breya, Etherium Shaper (MH3) 289
+1 Bribery (sld) 1786
 1 Brilliant Restoration (NEO) 7 *F*
 3 Brineborn Cutthroat (M20) 50
 1 Brinelin, the Moon Kraken (CMR) 60
@@ -416,6 +421,7 @@
 1 Crux of Fate (STA) 25
 1 Crypt Ghast (GTC) 61
 1 Crypt of Agadeem (ZEN) 212
+1 Cryptbreaker (drc) 41
 1 Cryptic Gateway (ONS) 306
 1 Cryptolith Rite (INR) 408
 1 Cultivate (BLC) 212
@@ -623,6 +629,7 @@
 1 Exotic Orchard (M3C) 341 *F*
 1 Exotic Orchard (MIC) 173
 1 Exotic Orchard (MOC) 398
+1 Experimental Augury (EOC) 73
 2 Experimental Augury (ONE) 49
 1 Explore (DMC) 131
 2 Expressive Iteration (STX) 186
@@ -687,7 +694,7 @@
 1 Fisher's Talent (BLC) 36
 1 Fist of Suns (5DN) 123
 1 Flesh Reaver (DMR) 86 *F*
-1 Fleshbag Marauder (ALA) 76
+2 Fleshbag Marauder (ALA) 76
 1 Fleshbag Marauder (CM2) 64
 1 Fleshbag Marauder (CN2) 136
 1 Fleshtaker (MID) 222
@@ -718,7 +725,7 @@
 1 Foundry Inspector (CMM) 385
 1 Foundry Inspector (KLD) 215
 1 Fractured Identity (WHO) 236
-1 Frantic Search (PLST) UMA-57
+2 Frantic Search (PLST) UMA-57
 1 Frantic Search (ULG) 32
 1 Frantic Search (WOC) 93
 1 Freed from the Real (SOK) 38
@@ -811,11 +818,13 @@
 1 Grave Pact (10E) 144
 1 Grave Pact (8ED) 137
 1 Grave Titan (MKC) 129
+1 Grave Titan (drc) 42
 1 Graveborn Muse (LGN) 73
 1 Gravelighter (NEO) 98
 1 Graveshifter (M3C) 198 *F*
 1 Graveshifter (MH1) 94
 1 Gravewaker (M19) 293
+2 Gray Merchant of Asphodel (dsc) 142
 1 Great Furnace (C18) 250
 1 Great Furnace (C21) 292
 1 Great Furnace (EOC) 161
@@ -1229,6 +1238,7 @@
 1 Mishra's Foundry (BRO) 372
 1 Mission Briefing (GRN) 44
 2 Mistvault Bridge (MH2) 249
+1 Misty Rainforest (ZEN) 220
 1 Mite Overseer (ONE) 404
 1 Mitotic Slime (NCC) 302
 1 Modify Memory (CLB) 83
@@ -1293,6 +1303,7 @@
 1 Myr Retriever (2XM) 277 *F*
 1 Myr Retriever (2XM) 277
 1 Myr Retriever (CM2) 203
+1 Myr Retriever (MRD) 215
 1 Myr Turbine (MBS) 117
 1 Myriad Landscape (C19) 261
 2 Myriad Landscape (C21) 304
@@ -1428,6 +1439,7 @@
 1 Path of Ancestry (M3C) 363 *F*
 1 Path to Exile (CMM) 49
 1 Path to Exile (E02) 3
+1 Path to Exile (MKC) 78
 1 Path to Exile (ONC) 84
 1 Patriar's Seal (CLB) 332
 2 Pattern of Rebirth (UMA) 176
@@ -1526,6 +1538,7 @@
 1 Quest for Renewal (WWK) 110
 1 Quest for Ula's Temple (WWK) 35
 1 Quick Study (WOE) 65 *F*
+1 Quick Study (woe) 65
 1 Radiate (TOR) 113
 1 Ragavan, Nimble Pilferer (MH2) 138
 1 Raging Ravine (M3C) 367 *F*
@@ -1599,6 +1612,7 @@
 1 Resurgent Belief (MH2) 385
 1 Retaliate (5DN) 13
 1 Retrofitter Foundry (DRC) 136
+1 Retrofitter Foundry (c18) 57
 1 Return of the Wildspeaker (AFC) 168
 1 Return of the Wildspeaker (C21) 205
 1 Return of the Wildspeaker (ELD) 172
@@ -1732,6 +1746,7 @@
 1 Shatterstorm (5ED) 266
 2 Shelter (MH1) 28
 1 Shelter (ODY) 46
+2 Shelter (cmm) 56 *F*
 1 Sheltered Thicket (M3C) 374 *F*
 1 Sheoldred's Edict (ONE) 108
 1 Sheoldred, Whispering One (SLD) 211
@@ -1827,6 +1842,7 @@
 2 Spatial Contortion (OGW) 8
 1 Spawning Kraken (C21) 33
 1 Speaker of the Heavens (M21) 38 *F*
+1 Speaker of the Heavens (j25) 102
 1 Spellbook (M10) 220
 2 Spelljack (JUD) 51
 1 Sphinx of Enlightenment (BLC) 175
@@ -2007,6 +2023,7 @@
 1 Terramorphic Expanse (M3C) 394 *F*
 1 Terramorphic Expanse (ONE) 261
 1 Terravore (ODY) 278
+1 Territorial Allosaurus (dom) 184
 1 Terror (P05) 2
 1 Terror of the Peaks (M21) 164
 1 Tetravus (REN) 161
@@ -2072,6 +2089,7 @@
 2 Thran Dynamo (CMM) 658
 1 Thran Foundry (UDS) 140
 2 Thrashing Brontodon (M21) 209
+1 Thrasios, Triton Hero (spg) 16
 1 Threefold Thunderhulk (LCI) 390
 2 Thrill of Possibility (M21) 165
 3 Thriving Bluff (LCC) 361
@@ -2095,6 +2113,7 @@
 1 Tolarian Terror (DMU) 72
 2 Tolarian Terror (FDN) 167
 1 Tolarian Winds (USG) 104
+1 Tom Bombadil (hoc) 38
 1 Tombstone Stairwell (MIR) 149
 1 Tooth and Nail (MRD) 134
 1 Tooth of Ramos (MMQ) 313
@@ -2316,6 +2335,7 @@
 1 Zenith Chronicler (ONE) 246
 1 Ziatora's Proving Ground (PSNC) 261p
 1 Ziatora, the Incinerator (M3C) 279 *F*
+1 Zodiac Monkey (9ed) 285
 1 Zopandrel, Hunger Dominus (ONE) 315
 1 Zulaport Cutthroat (BFZ) 126
 1 Zulaport Cutthroat (CLB) 775

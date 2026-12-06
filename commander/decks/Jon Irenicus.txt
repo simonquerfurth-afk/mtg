@@ -70,6 +70,7 @@
 
 [HEXEREIEN]
 1 Blatant Thievery (ONS) 71
+1 Bribery (SLD) 1786 *F*
 1 Cultural Exchange (ODY) 79
 1 Damnation (2X2) 73
 1 Fateful Handoff (BRO) 94 *F*
@@ -115,5 +116,4 @@
 1 Watery Grave (UNF) 278 #proxy
 
 [INCLUDES]
-1 Bribery (SLD) 1786 *F*
 1 Exsanguinate

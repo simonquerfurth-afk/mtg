@@ -8,7 +8,7 @@
 // STATUS: BUILD – unfertig, noch nicht gespielt
 
 [COMMANDER]
-1 Tom Bombadil (HOC) 38 #fehlt
+1 Tom Bombadil (HOC) 38
 
 [DECK]
 1 Arcane Signet (LCC) 299

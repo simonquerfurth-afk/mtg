@@ -12,8 +12,10 @@
 1 Cemetery Recruitment (FDN) 517
 1 Corrupted Conviction
 1 Cover of Darkness (ONS) 133
-2 Fleshbag Marauder (ALA) 76
+1 Cryptbreaker (EMN) 86
+2 Fleshbag Marauder (GNT) 29
 1 Grave Titan (DRC) 42
+1 Gray Merchant of Asphodel (THS) 89
 2 Jadar, Ghoulcaller of Nephalia (SOC) 217
 1 Nether Traitor (TSR) 127
 1 Oversold Cemetery (DMR) 428
@@ -31,7 +33,5 @@
 2 Victimize (C14) 169
 
 [INCLUDES]
-1 Cryptbreaker (EMN) 86
-1 Gray Merchant of Asphodel (THS) 89
 
 [CUTS]

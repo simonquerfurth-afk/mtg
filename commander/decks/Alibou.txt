@@ -13,9 +13,11 @@
 
 [DECK]
 1 Ancient Den (PLST) MRD-278
+1 Anim Pakal, Thousandth Moon (LCI) 300
 1 Arcane Signet (LCC) 299
 1 Basalt Monolith (LTC) 274
 1 Blinkmoth Nexus (EOS) 3
+1 Boros Charm (FDN) 721
 1 Boros Garrison (ONC) 146
 1 Boros Signet (C15) 247
 1 Bronze Guardian (BRC) 70
@@ -74,7 +76,7 @@
 1 Platoon Dispenser (BRO) 36
 1 Power Depot (MH2) 251
 1 Relentless Assault (DDT) 54
-1 Retrofitter Foundry (DRC) 136 #proxy
+1 Retrofitter Foundry (DRC) 136
 1 Rogue's Passage (LCC) 349
 1 Rustvale Bridge (PIP) 285
 1 Saheeli's Directive (C18) 26
@@ -100,7 +102,5 @@
 1 Windcrag Siege (TDM) 392 *F*
 
 [INCLUDES]
-1 Anim Pakal, Thousandth Moon (LCI) 300
-1 Boros Charm (FDN) 721
 
 [CUTS]

@@ -96,4 +96,4 @@
 1 Wily Bandar (KLD) 175
 1 Yavimaya Steelcrusher (DMU) 152 *F*
 1 Yavimaya, Cradle of Growth (MH2) 261
-1 Zodiac Monkey (9ED) 285 #proxy
+1 Zodiac Monkey (9ED) 285

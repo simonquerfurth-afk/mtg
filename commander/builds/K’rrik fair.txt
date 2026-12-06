@@ -18,7 +18,7 @@
 1 Chainer, Dementia Master (CMM) 144
 1 Crypt Ghast (DSC) 368 *F* #proxy
 1 Dimir House Guard (RVR) 324
-1 Gray Merchant of Asphodel (DSC) 142 #proxy
+1 Gray Merchant of Asphodel (DSC) 142
 1 Grim Servant (MH3) 97
 1 Mindslicer (DMR) 91
 1 Necrotic Ooze (SOM) 72

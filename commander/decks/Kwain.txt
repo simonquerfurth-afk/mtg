@@ -27,6 +27,7 @@
 1 Austere Command (LCC) 126
 1 Azorius Chancery (CMD) 265
 1 Azorius Signet (KHC) 97
+1 Bilbo's Gambit (HOB)
 1 Brainstorm (5ED) 76
 1 Command Tower (LCC) 325
 1 Consecrated Sphinx (SLD) 165 *F*
@@ -51,8 +52,8 @@
 4 Island (4ED) 367
 2 Island (4ED) 368
 1 Island (3ED) 295
-1 Jace's Archivist (M12) 59
 1 Jace, Wielder of Mysteries (WAR) 54 #proxy
+1 Jace's Archivist (M12) 59
 1 Jin-Gitaxias (MOM) 65
 1 Kami of the Crescent Moon (SOK) 42
 1 Kor Haven (NEM) 141
@@ -95,6 +96,7 @@
 1 Temple Bell (M11) 217
 1 Thassa's Oracle (THB) 73
 1 The Council of Four (CLB) 530 *F* *E*
+1 Theft of Dreams (P02) 55
 1 Thought Vessel (MKC) 245
 1 Tolarian Winds (USG) 104
 1 Toothy, Imaginary Friend (BBD) 12 #proxy
@@ -103,8 +105,5 @@
 1 Windfall (C16) 104
 
 [INCLUDES]
-1 Bilbo's Gambit (HOB)
-1 Gleaming Splendor (HOB) 239
 
 [CUTS]
-1 Theft of Dreams (P02) 55

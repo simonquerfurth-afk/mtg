@@ -73,7 +73,7 @@
 1 Torment of Hailfire
 1 Tsabo's Web (INV) 317 #original
 1 Uba Mask (CHK) 272 #original
-1 Underworld Connections
+1 Underworld Connections #original
 1 Unnerve
 1 Urza's Mine (8ED) 328 #original
 1 Urza's Power Plant (8ED) 329 #original

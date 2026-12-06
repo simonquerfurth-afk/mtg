@@ -87,7 +87,6 @@
 1 Cloud Key (TSR) 265
 1 Cloudshift (AVR) 12
 1 Coastal Piracy (ACR) 84
-1 Colossal Majesty (J22) 87
 1 Combustible Gearhulk (DRC) 102
 1 Comeuppance (MKC) 58
 1 Commander's Sphere (AFC) 203
@@ -424,6 +423,7 @@
 1 Shared Triumph (ONS) 53
 1 Sharktocrab (RNA) 206
 2 Shattering Pulse (EXO) 102
+1 Shelter (cmm) 56 *F*
 1 Shimmer Myr (C16) 269
 1 Shimmer Myr (MOC) 376
 1 Short Bow (BLB) 248
@@ -503,7 +503,6 @@
 1 The Hunter Maze (ONE) 253
 1 The Scorpion God (HOU) 146
 1 The Watcher in the Water (LTR) 75
-1 Theft of Dreams (P02) 55
 1 Thieving Skydiver (LCC) 177
 1 Thirst for Meaning (THB) 74
 1 Thopter Assembly (PMBS) 140★ *F*
