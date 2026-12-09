@@ -353,6 +353,7 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 - Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
 - Keine Bibliothekssuche und keine Tutoren.
 - Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+- Nicht cutten: Equilibrium – Lieblingskarte, Synergie mit Barrin.
 
 ### Mono green Dino
 
