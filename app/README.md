@@ -2,11 +2,19 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 09.12.2026, Version 43 „Want-/Druckliste: Decks filtern“, Artifact-Version 1796780829-617a).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 09.12.2026, Version 44 „KI: kompletter Kartenbestand“).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
-Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`, `cards`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## KI: kompletter Kartenbestand (Version 44)
+
+Die App-KI kannte bisher nur Karten aus Decks und Sammlung; alles andere kam aus dem Gedächtnis des Modells, das die neuesten Sets nicht kennt (Beispiel: The Queen of Dale, Herbst 2026). Jetzt liegt der komplette Kartenbestand (Scryfall `oracle_cards`, nur Papier, ohne Tokens/Funny-Sets, rund 31.500 Karten) in der Collection `cards` (Generationen `g<gen>-<teil>`, je ca. 200 KB, Zeile `[name, mana, typ, text, farbidentität, mv, p/t, jahr der Ersterscheinung, eur, game_changer]`). Erzeugt mit `sync.py kartenindex`, aufgefrischt im Abgleich am 1. und 15. (`tools/anleitung.md`, Schritt 6). Die Seite lädt den Index erst, wenn die KI ihn braucht.
+
+- Werkzeug `kartensuche` (Text mit `&`/Regex, Name, Typ, Farbidentität, MV, Höchstpreis, „seit Jahr“, Sortierung mv/neu/preis, max. 40 Treffer, mit „frei“-Angabe).
+- `karteninfo` schlägt unbekannte Namen im Index nach.
+- Alle KI-Aufträge (Vorschläge, Chat, Kartenidee, Rückfrage) sagen: breit suchen, auch neue Sets, nichts Abgelehntes wiederholen. Die Tiefenrecherche sucht jetzt vor allem mit der Scryfall-Suche (EDHREC/Commander Spellbook nur noch bei Commander-Decks) und beachtet „Nicht vorschlagen“ und Erledigtes.
 
 ## Want- und Druckliste: Decks ein- und ausschalten (Version 43)
 

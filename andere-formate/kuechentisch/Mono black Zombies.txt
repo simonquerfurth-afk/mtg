@@ -4,7 +4,6 @@
 2 Cemetery Reaper (DRC) 87
 1 Cemetery Recruitment (FDN) 517
 1 Corrupted Conviction
-1 Cover of Darkness (ONS) 133
 1 Cryptbreaker (EMN) 86
 2 Fleshbag Marauder (ALA) 76
 1 Grave Titan (DRC) 42
@@ -28,3 +27,4 @@
 [GEPLANTE INCLUDES]
 
 [MAYBEBOARD]
+1 Cover of Darkness (ONS) 133

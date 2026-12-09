@@ -367,6 +367,7 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 - Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
 - Keine Bibliothekssuche und keine Tutoren.
 - Eine legendäre Kreatur als Mittelpunkt und eine große Bombe als Finale.
+- Nicht vorschlagen: Primal Might – Ghalta ist groß genug gegen Drakuseth und Tromokratis.
 
 ### Mono red Burn
 

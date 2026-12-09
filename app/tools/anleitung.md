@@ -15,9 +15,10 @@ Arbeitsordner anlegen: `W=$(mktemp -d)`.
    Die Ergebniszeilen unverändert nach `$W/out/assets.txt` schreiben, dann `python3 $W/sync.py finalize --out $W/out`.
 4. **Schreiben** – jede Datei `$W/out/batches/batch_NN.json` als `ArtifactData` `action: "batch"`, `writes` = Dateiinhalt.
 5. **Aufräumen** – danach `$W/out/deletes.json` als `ArtifactData` `batch` (bei mehr als 50 Einträgen in Portionen). Fehler beim Löschen sind harmlos.
-6. **Bericht** – kurz auf Deutsch: neue Bilder, Preisstand, unbekannte Karten (`missing` aus der Ausgabe).
+6. **Kartenindex** (nur am 1. und 15. des Monats) – kompletter Kartenbestand für die Kartensuche der App-KI (`kartensuche`, `karteninfo`). `ArtifactData` `list` für `cards` mit `query.limit: 1000`, `out_dir: "$W/dump"`, dann `python3 $W/sync.py kartenindex --out $W/kidx --dump $W/dump` (lädt die Scryfall-Bulk-Daten, dauert etwa 5 Minuten). Jede Datei `$W/kidx/batches/batch_NN.json` als `ArtifactData` `batch` schreiben, danach `$W/kidx/deletes.json` als `batch` (alte Generation; bei mehr als 50 Einträgen in Portionen).
+7. **Bericht** – kurz auf Deutsch: neue Bilder, Preisstand, unbekannte Karten (`missing` aus der Ausgabe), ggf. Kartenindex (Zahl der Karten).
 
-Nur `cardinfo`, `oracle`, `prints`, `images` schreiben. Decks und Sammlung nie verändern.
+Nur `cardinfo`, `oracle`, `prints`, `images`, `cards` schreiben. Decks und Sammlung nie verändern.
 Bei Netzfehlern (403 vom Proxy) abbrechen und den Host nennen.
 
 ## Import-Stapel ergänzen

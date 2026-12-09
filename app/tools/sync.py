@@ -421,6 +421,51 @@ def backup(a):
     stale = [os.path.relpath(os.path.join(dp, f), a.repo) for fold in set(FOLDER.values()) for dp, _, fs in os.walk(os.path.join(a.repo, fold)) for f in fs if f.endswith(".txt")]
     print("geschrieben:", len(written)); print("nicht mehr im Deckkasten:", sorted(set(stale) - set(written)))
 
+KIDX_BAD = {"token", "double_faced_token", "art_series", "emblem", "scheme", "planar", "vanguard", "reversible_card"}
+def kartenindex(a):
+    """Kompletter Kartenbestand (Scryfall oracle_cards) als Suchindex für die KI der App: Collection `cards`.
+    Zeile: [name, mana, typ, text (ohne Erinnerungstext, max. 320 Zeichen), farbidentität, mv, stärke/widerstand, jahr (Ersterscheinung), eur, game_changer]
+    Etwa alle zwei Wochen (und nach neuen Sets) neu einlesen; siehe anleitung.md."""
+    os.makedirs(a.out, exist_ok=True)
+    uri = [d for d in get("https://api.scryfall.com/bulk-data")["data"] if d["type"] == "oracle_cards"][0]
+    raw = get(uri.get("jsonl_download_uri") or uri["download_uri"], binary=True)
+    p = os.path.join(a.out, "oracle_cards.gz"); open(p, "wb").write(raw if raw[:2] == b"\x1f\x8b" else gzip.compress(raw))
+    first = {}  # Jahr der Ersterscheinung (oracle_cards liefert nur irgendeinen Druck, z. B. eine Neuauflage)
+    for x in sf_all("/cards/search", q="is:firstprint game:paper", unique="cards", order="released"):
+        y = int((x.get("released_at") or "0")[:4]); first[x["name"]] = min(y, first.get(x["name"], y))
+    rows = []
+    for c in read_bulk(p):
+        if c.get("layout") in KIDX_BAD or "paper" not in c.get("games", []) or c.get("set_type") in ("funny", "memorabilia", "token"): continue
+        lg = c.get("legalities", {})
+        if lg.get("vintage") == "not_legal" and lg.get("commander") == "not_legal": continue
+        f = c.get("card_faces") if "oracle_text" not in c else None
+        mana = c.get("mana_cost") if "mana_cost" in c else " // ".join(x.get("mana_cost", "") for x in f or [])
+        txt = c.get("oracle_text") if f is None else " // ".join(x.get("oracle_text", "") for x in f)
+        txt = re.sub(r" ?\([^()]*\)", "", txt or "")[:320]
+        f0 = (f or [{}])[0]
+        pt = f"{c['power']}/{c['toughness']}" if "power" in c else (f"{f0['power']}/{f0['toughness']}" if "power" in f0 else "")
+        pr = c.get("prices", {}); eur = pr.get("eur") or pr.get("eur_foil"); usd = pr.get("usd")
+        eur = round(float(eur), 2) if eur else (round(float(usd) * 0.92, 2) if usd else None)
+        rows.append([c["name"], mana or "", c["type_line"], txt, "".join(c.get("color_identity", [])), int(c.get("cmc", 0)), pt, first.get(c["name"], int((c.get("released_at") or "0")[:4])), eur, 1 if c.get("game_changer") else 0])
+    rows.sort(key=lambda r: r[0])
+    gen = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
+    parts, cur, size = [], [], 0
+    for r in rows:
+        n = len(json.dumps(r, ensure_ascii=False).encode()) + 1
+        if cur and size + n > 200000: parts.append(cur); cur, size = [], 0
+        cur.append(r); size += n
+    if cur: parts.append(cur)
+    ddir = os.path.join(a.out, "docs"); bdir = os.path.join(a.out, "batches"); os.makedirs(ddir, exist_ok=True); os.makedirs(bdir, exist_ok=True)
+    writes = []
+    for i, part in enumerate(parts):
+        fp = os.path.join(ddir, f"cards__g{gen}-{i}.json")
+        json.dump({"gen": gen, "part": i, "parts": len(parts), "at": datetime.now(timezone.utc).isoformat(), "rows": part}, open(fp, "w"), ensure_ascii=False, separators=(",", ":"))
+        writes.append({"op": "set", "collection": "cards", "doc_id": f"g{gen}-{i}", "file_path": os.path.abspath(fp)})
+    for n in range(0, len(writes), 4): json.dump(writes[n:n + 4], open(os.path.join(bdir, f"batch_{n // 4:02d}.json"), "w"), indent=1)
+    old = sorted(load_dir(os.path.join(a.dump, "cards"))) if a.dump else []
+    json.dump([{"op": "delete", "collection": "cards", "doc_id": i, "if_version": 1} for i in old], open(os.path.join(a.out, "deletes.json"), "w"), indent=1)
+    print(json.dumps({"gen": gen, "karten": len(rows), "dokumente": len(parts), "batches": (len(writes) + 3) // 4, "alte_dokumente": len(old)}, ensure_ascii=False))
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
     p1 = sp.add_parser("prepare"); p1.add_argument("--dump", required=True); p1.add_argument("--out", required=True); p1.add_argument("--images-seed")
@@ -431,9 +476,12 @@ if __name__ == "__main__":
     p4 = sp.add_parser("enrich", help="Import-Stapel ohne cands über Scryfall ergänzen")
     p4.add_argument("--doc", required=True, help="imports-Dokument (ArtifactData get mit out_dir)"); p4.add_argument("--out", required=True)
     p4.add_argument("--id", default=""); p4.add_argument("--all", action="store_true", help="auch Zeilen mit vorhandenen cands neu laden")
+    pk = sp.add_parser("kartenindex", help="kompletten Kartenbestand als Suchindex (Collection cards) vorbereiten")
+    pk.add_argument("--out", required=True); pk.add_argument("--dump", default="", help="Dump mit DUMP/cards (alte Generation löschen)")
     a = ap.parse_args()
     if a.cmd == "backup": backup(a)
     elif a.cmd == "check": check(a)
     elif a.cmd == "radar": radar(a)
     elif a.cmd == "enrich": enrich(a)
+    elif a.cmd == "kartenindex": kartenindex(a)
     else: os.makedirs(a.out, exist_ok=True); prepare(a) if a.cmd == "prepare" else finalize(a)

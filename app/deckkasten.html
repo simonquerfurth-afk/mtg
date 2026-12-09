@@ -1932,8 +1932,66 @@ function aiTools() {
       execute: input => { ai.prog = "durchsucht deine freien Karten …"; updAi(); return freeSearch(input || {}); } },
     { name: "karteninfo", description: "Kartentext, Typ, Manakosten und Funktionen zu Kartennamen, dazu ob Simon sie besitzt und wie viele frei sind.",
       inputSchema: { type: "object", properties: { namen: { type: "array", items: { type: "string" } } }, required: ["namen"] },
-      execute: input => { ai.prog = "prüft Kartentexte …"; updAi(); return (input?.namen || []).slice(0, 30).map(n => { const o = oracle(n); return o ? { name: o.n || n, typ: o.t, mana: o.mc, text: String(o.o || "").slice(0, 400), funktionen: (o.tg || []).map(t => TAGLABEL[t]), besitzt: owned(n), frei: freeOrig(n) } : { name: n, unbekannt: "nicht in Simons Kartendaten – Text aus eigenem Wissen nehmen", besitzt: owned(n), frei: freeOrig(n) }; }); } }
+      execute: async input => {
+        ai.prog = "prüft Kartentexte …"; updAi();
+        const names = (input?.namen || []).slice(0, 30).map(String);
+        if (names.some(n => !oracle(n))) await loadKidx().catch(() => null);
+        return names.map(n => { const o = oracle(n); if (o) return { name: o.n || n, typ: o.t, mana: o.mc, text: String(o.o || "").slice(0, 400), funktionen: (o.tg || []).map(t => TAGLABEL[t]), besitzt: owned(n), frei: freeOrig(n) };
+          const r = kidxFind(n); return r ? { ...kidxRow(r, 400), besitzt: owned(r[0]), frei: freeOrig(r[0]) } : { name: n, unbekannt: "Kein Treffer im Kartenbestand – Schreibweise prüfen (englischer Name) oder mit kartensuche nach Namensteilen suchen.", besitzt: owned(n), frei: freeOrig(n) }; });
+      } },
+    { name: "kartensuche", description: "Durchsucht den KOMPLETTEN Kartenbestand (alle rund 31.000 Karten laut Scryfall, inklusive der neuesten Sets, die du vielleicht noch nicht kennst). Nutze sie für breite Suchen nach Funktion, Typ und Farbe, statt nur bekannte Karten aus dem Gedächtnis vorzuschlagen; mehrere verschiedene Suchen pro Anfrage sind gut. Liefert Treffer mit Text, Preis (EUR, grob), Erscheinungsjahr und ob Simon die Karte frei besitzt.",
+      inputSchema: { type: "object", properties: {
+        text: { type: "string", description: "Begriffe im Kartentext (englisch, Groß-/Kleinschreibung egal). Mehrere Begriffe mit & verknüpfen (alle müssen vorkommen), z. B. \"reach & trample\" oder \"destroy target & creature\". Reguläre Ausdrücke erlaubt." },
+        name: { type: "string", description: "Teil des englischen Kartennamens, optional" },
+        typ: { type: "string", description: "Teil der Typzeile, z. B. Dinosaur, Knight, Instant, Legendary Creature; mehrere mit & verknüpfen" },
+        farben: { type: "string", description: "Erlaubte Farbidentität als Buchstaben WUBRG (Karte darf nur diese Farben haben), z. B. G oder WU; C = nur farblos; leer = alle" },
+        mv_min: { type: "number" }, mv_max: { type: "number", description: "Manabetrag höchstens" },
+        preis_max: { type: "number", description: "Höchstpreis in EUR, optional" },
+        seit_jahr: { type: "number", description: "nur Karten, die ab diesem Jahr erstmals erschienen sind (Ersterscheinung; z. B. 2025 für neue Sets)" },
+        sortierung: { type: "string", enum: ["mv", "neu", "preis"], description: "Reihenfolge der Treffer, Standard mv" },
+        max: { type: "number", description: "höchstens so viele Treffer zurückgeben (Standard 30, maximal 40)" } } },
+      execute: async input => { ai.prog = "durchsucht alle Karten …"; updAi(); await loadKidx(); return kidxSearch(input || {}); } }
   ];
+}
+/* Kompletter Kartenbestand (Scryfall oracle_cards, Collection `cards`, vom Abgleich geschrieben) für die KI-Werkzeuge; wird erst bei Bedarf geladen.
+   Zeile: [name, mana, typ, text, farbidentität, mv, stärke/widerstand, jahr, eur, game_changer] */
+let kidx = null, kidxReq = null, kidxName = null;
+function loadKidx() {
+  if (kidx) return Promise.resolve(kidx);
+  if (!db) return Promise.reject(new Error("Datenbank nicht verfügbar"));
+  if (!kidxReq) kidxReq = db.collection("cards").get().then(snap => {
+    const parts = latestGen(snap.docs); if (!parts) throw new Error("Der Kartenbestand ist noch nicht eingelesen (Abgleich: sync.py kartenindex).");
+    kidx = parts.sort((a, b) => a.part - b.part).flatMap(x => x.rows || []);
+    kidxName = new Map(); for (const r of kidx) { kidxName.set(norm(r[0]), r); kidxName.set(front(r[0]), r); }
+    return kidx;
+  }).catch(e => { kidxReq = null; throw e; });
+  return kidxReq;
+}
+function kidxFind(n) { if (!kidxName) return null; return kidxName.get(norm(n)) || kidxName.get(front(n)) || kidx.find(r => norm(r[0]).startsWith(front(n))) || null; }
+function kidxRow(r, len = 200) { return { name: r[0], mana: r[1], typ: r[2], ...(r[6] ? { pt: r[6] } : {}), text: String(r[3] || "").slice(0, len), farbidentitaet: r[4] || "farblos", mv: r[5], jahr: r[7], eur: r[8], ...(r[9] ? { game_changer: true } : {}) }; }
+function kidxMatcher(q) {
+  const parts = String(q || "").split("&").map(x => x.trim()).filter(Boolean);
+  return parts.map(x => { try { return new RegExp(x, "i"); } catch (e) { const t = x.toLowerCase(); return { test: v => String(v).toLowerCase().includes(t) }; } });
+}
+function kidxSearch({ text = "", name = "", typ = "", farben = "", mv_min, mv_max, preis_max, seit_jahr, sortierung = "mv", max = 30 }) {
+  const tx = kidxMatcher(text), ty = kidxMatcher(typ), nm = norm(name || ""), fr = String(farben || "").toUpperCase();
+  const colorless = fr.replace(/[^WUBRGC]/g, "") === "C", allow = fr.replace(/[^WUBRG]/g, "");
+  const hits = [];
+  for (const r of kidx) {
+    if (nm && !norm(r[0]).includes(nm)) continue;
+    if (fr && (colorless ? r[4] !== "" : ![...r[4]].every(c => allow.includes(c)))) continue;
+    if (mv_min != null && r[5] < +mv_min) continue; if (mv_max != null && r[5] > +mv_max) continue;
+    if (preis_max != null && (r[8] == null || r[8] > +preis_max)) continue;
+    if (seit_jahr && r[7] < +seit_jahr) continue;
+    if (!ty.every(m => m.test(r[2]))) continue;
+    if (!tx.every(m => m.test(r[3]))) continue;
+    hits.push(r);
+  }
+  const by = { neu: (a, b) => b[7] - a[7] || a[5] - b[5], preis: (a, b) => (a[8] ?? 999) - (b[8] ?? 999), mv: (a, b) => a[5] - b[5] || a[0].localeCompare(b[0]) }[sortierung] || ((a, b) => a[5] - b[5]);
+  hits.sort(by);
+  const n = Math.max(1, Math.min(40, +max || 30));
+  return { treffer_gesamt: hits.length, gezeigt: Math.min(n, hits.length), hinweis: hits.length > n ? "Mehr Treffer als gezeigt – Suche enger fassen oder anders sortieren." : undefined,
+    karten: hits.slice(0, n).map(r => ({ ...kidxRow(r, 180), frei: freeOrig(r[0]) || undefined })) };
 }
 function freeSearch({ suche = "", funktion = "", typ = "", farben = "", max = 30 }) {
   const fr = (farben || "").toUpperCase().replace(/[^WUBRG]/g, ""), seen = new Set(), out = [];
@@ -1958,7 +2016,7 @@ function aiPrompt(d, withTools) {
   return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App. Mach konkrete Vorschläge für dieses Deck: 4–12 neue Includes. Liegt der Ziel-Build unter der Zielgröße, füllen Includes zuerst die freien Plätze ohne Cut; Cuts (höchstens so viele wie Includes darüber hinaus) nur, wenn die Zielgröße erreicht oder überschritten ist.
 ${RULES}
 Wichtig: Strategie und Ziele des Decks respektieren, Power-Level-Ziel beachten (nicht darüber hinaus), bei Commander die Farbidentität und Singleton beachten. Keine Karten vorschlagen, die schon in der Liste stehen. Cuts nur aus der Hauptliste (nicht Commander).
-${ai.collFirst ? "Bevorzuge Karten, die frei in Simons Sammlung liegen" + (withTools ? " (Werkzeug freie_karten nutzen – mehrere gezielte Suchen nach Funktion/Farben)" : "") + "; ergänze passende Kaufkarten, wo die Sammlung nichts Gutes hat." : "Karten aus der Sammlung sind willkommen, aber nicht Pflicht."}
+${ai.collFirst ? "Bevorzuge Karten, die frei in Simons Sammlung liegen" + (withTools ? " (Werkzeug freie_karten nutzen – mehrere gezielte Suchen nach Funktion/Farben)" : "") + "; ergänze passende Kaufkarten, wo die Sammlung nichts Gutes hat." : "Karten aus der Sammlung sind willkommen, aber nicht Pflicht."}${withTools ? " Suche breit mit dem Werkzeug kartensuche (mehrere Suchen nach Funktion, Kreaturentyp, Farbe und Preis, auch neue Sets ab 2025), statt nur bekannte Standardkarten aus dem Gedächtnis zu nehmen; dein eigenes Kartenwissen endet vor den neuesten Sets. Schlage keine Karten erneut vor, die Simon schon abgelehnt hat oder die schon im Deck stehen." : ""}
 Suche auch Kombos/Synergien mit Karten, die schon im Deck sind (aus deinem Wissen, z. B. Commander-Spellbook-Kombos), und nenne sie unter combos.
 ${ai.focus ? "Simons Wunsch für diese Runde: " + ai.focus : ""}
 
@@ -2029,10 +2087,10 @@ ${RULES}
 Simons Idee: ${idea.name}${idea.statt ? `\nStatt (von Simon gewünscht): ${idea.statt}` : ""}${idea.why ? `\nSimons Begründung: ${idea.why}` : ""}
 
 So gehst du vor:
-- Ermittle den korrekten englischen Kartennamen, auch wenn Simon einen deutschen oder ungenauen Namen nennt. Prüfe den Kartentext genau${withTools ? " (Werkzeug karteninfo)" : ""} und erfinde keine Regeltexte.
+- Ermittle den korrekten englischen Kartennamen, auch wenn Simon einen deutschen oder ungenauen Namen nennt. Prüfe den Kartentext genau${withTools ? " (Werkzeug karteninfo; es kennt den kompletten Kartenbestand inklusive der neuesten Sets – kennst du die Karte selbst nicht, schlag sie dort nach, bei unsicherer Schreibweise mit kartensuche nach Namensteilen)" : ""} und erfinde keine Regeltexte.
 - Bewerte: Passung zur Strategie und zu Simons Deckregeln, Rolle im Deck, Manakurve, Synergien mit Karten, die schon im Deck sind, Power-Level-Ziel und Game Changer, Farbidentität und Singleton (bei Commander), Budget, und ob Simon die Karte frei in der Sammlung hat.
 - Nennt Simon keinen Tausch und ist der Ziel-Build schon auf Zielgröße, schlag eine passende Karte aus der Hauptliste vor, die dafür rausgehen könnte. Liegt der Ziel-Build darunter, füllt die Karte einen freien Platz.
-- Nenne bis zu zwei Alternativen, falls es bessere oder günstigere Karten mit derselben Rolle gibt – bevorzugt freie Karten aus Simons Sammlung${withTools ? " (Werkzeug freie_karten)" : ""}.
+- Nenne bis zu zwei Alternativen, falls es bessere oder günstigere Karten mit derselben Rolle gibt – bevorzugt freie Karten aus Simons Sammlung${withTools ? " (Werkzeug freie_karten), sonst aus dem kompletten Kartenbestand (Werkzeug kartensuche)" : ""}.
 
 ${deckBrief(d)}
 
@@ -2111,10 +2169,11 @@ function deepPrompt(d, id) {
 
 1. Lies CLAUDE.md und notizen/projektnotizen.md im Repo – das sind Simons Regeln und Deck-Konzepte.
 2. Lies im Deckkasten (${APP_URL}) mit ArtifactData das Dokument decks/${id} (Deck „${d.name}“) sowie die Collection collection (Sammlung). Freie Karten = Sammlung minus alles, was in anderen Decks (decks) außerhalb von MAYBEBOARD nicht als Proxy steht.
-3. Recherchiere im Internet:
-   - EDHREC (edhrec.com bzw. json.edhrec.com) – bei Commander die Seite des Commanders UND die Themen-Unterseite, die zur Strategie des Decks passt (nicht einfach die Top-Karten nehmen; Strategie muss übereinstimmen). Budget-Unterseiten berücksichtigen.
-   - Commander Spellbook (commanderspellbook.com, z. B. backend.commanderspellbook.com/find-my-combos) – Kombos mit Karten, die bereits im Deck sind, und Kombos, denen nur 1 Karte fehlt.
-   - weitere gute Quellen nach Bedarf (Scryfall für Kartentexte und Regeln).
+3. Recherchiere breit – Ziel sind passende, auch überraschende Karten, nicht immer dieselben Top-Karten:
+   - Scryfall-Suche als Hauptquelle (api.scryfall.com/cards/search mit Scryfall-Syntax, z. B. „id<=g t:dinosaur kw:reach“, „otag:removal id<=w mv<=3“, „date>=2025“): mehrere Suchen nach jeder Rolle, die das Deck braucht (Funktion, Kreaturentyp, Farbe, Preis), ausdrücklich inklusive der neuesten Sets. Alternativ die Scryfall-Bulk-Daten (oracle_cards) lokal durchsuchen.
+   - Gatherer (gatherer.wizards.com) für Regeltexte und Rulings bei Unsicherheit.
+   - Nur bei Commander-Decks: EDHREC (edhrec.com bzw. json.edhrec.com) – die Seite des Commanders UND die Themen-Unterseite, die zur Strategie passt (nicht einfach die Top-Karten nehmen), Budget-Unterseiten berücksichtigen; Commander Spellbook (backend.commanderspellbook.com/find-my-combos) – Kombos mit Karten im Deck und Kombos, denen nur 1 Karte fehlt.
+   - Nichts erneut vorschlagen, was in den Regeln als „Nicht vorschlagen“/„Nicht cutten“ steht oder in ai/${id} schon als erledigt (handled) markiert ist.
 4. Simons deck-spezifische Regeln (siehe Kurzfassung unten) haben Vorrang. Erstelle Vorschläge: 4–15 Includes (freie Sammlungskarten bevorzugt, sonst Kauf) und Cuts nur, soweit der Ziel-Build die Zielgröße erreicht oder überschreitet (sonst füllen Includes zuerst freie Plätze), Kombos, Power-Level-Schätzung (1–10) und Bracket (offizielles System inkl. Game Changers). Deckziel, Power-Level-Ziel und Simons Regeln beachten. Kartentexte prüfen.
 5. Schreibe das Ergebnis mit ArtifactData in das Dokument ai/${id} als Feld "deep" (vorher get; existiert es, "update" mit if_version, sonst "set"). Format von deep:
    {"at":"ISO-Zeit","analyse":"…","powerlevel":{"schaetzung":6,"bracket":3,"begruendung":"…"},"cuts":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","bild":"Scryfall-Bild-URL","grund":"…"}],"includes":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","text":"Oracle-Text gekürzt (max. 220 Zeichen)","bild":"Scryfall-Bild-URL (image_uris.normal, bei doppelseitigen Karten card_faces[0].image_uris.normal)","grund":"…","quelle":"Sammlung|Kauf","ersetzt":"optional"}],"combos":[{"karten":["…"],"ergebnis":"…","fehlt":["…"]}],"quellen":["URLs"]}
@@ -2297,7 +2356,7 @@ function chatContext(d, withTools) {
   const q = ai.res || ai.saved?.quick || {}, listed = [...(q.includes || []).map(x => x.name), ...(q.cuts || []).map(x => "Cut: " + x.name)];
   return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App und sprichst frei mit ihm über das Deck „${d.name}“. Antworte auf Deutsch (Kartennamen englisch), im Gesprächston, konkret und ehrlich – so lang wie nötig, meist kurz. Keine Tabellen, kein JSON im Fließtext.
 Wenn Simon nach Karten fragt (z. B. Removal, Kartenvorteil, Ramp, Schutz) oder du Karten empfiehlst, nenne konkrete Karten mit kurzer Begründung und lege JEDE davon in seine Vorschlagsliste (art "include"). Karten, die rausgehen könnten, ebenso (art "cut", nur Karten aus der Hauptliste, nie den Commander). Bringt Simon selbst eine Karte ins Gespräch, schätze sie ehrlich ein und lege sie mit quelle "Simons Idee" und deinem Urteil in die Liste. Geht es nur ums Besprechen (Strategie, Regeln, Kurve, Spielweise), lege nichts an.
-${withTools ? "Für die Liste nutzt du das Werkzeug „vorschlag“ (einmal pro Karte). Freie Karten aus Simons Sammlung findest du mit „freie_karten“, Kartentexte mit „karteninfo“ – bevorzuge freie Sammlungskarten und prüfe Kartentexte, statt sie zu erfinden." : `Für die Liste hängst du ganz am Ende deiner Antwort einen Block an (Simon sieht ihn nicht, die App liest ihn aus):
+${withTools ? "Für die Liste nutzt du das Werkzeug „vorschlag“ (einmal pro Karte). Freie Karten aus Simons Sammlung findest du mit „freie_karten“, Kartentexte mit „karteninfo“, den kompletten Kartenbestand (auch neueste Sets) mit „kartensuche“ – bevorzuge freie Sammlungskarten, suche breit statt immer dieselben Standardkarten zu nennen, und prüfe Kartentexte, statt sie zu erfinden. Kennst du eine Karte nicht, die Simon nennt, schlage sie mit karteninfo nach, statt zu sagen, du kennst sie nicht." : `Für die Liste hängst du ganz am Ende deiner Antwort einen Block an (Simon sieht ihn nicht, die App liest ihn aus):
 \`\`\`vorschlaege
 [{"art":"include","name":"englischer Kartenname","grund":"1–2 Sätze","ersetzt":"optional","quelle":"KI","urteil":"nur bei Simons Ideen"}]
 \`\`\`
@@ -2430,7 +2489,7 @@ function talkHtml(kind, name) {
 function talkContext(d, kind, x) {
   const ci = aiCardInfo(x), k = front(x.name), inDeck = d.sections.some(s => s.name !== "MAYBEBOARD" && s.cards.some(c => front(c.n) === k));
   return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App. ${x.own ? `Ihr besprecht EINE Kartenidee von Simon, die du vorher eingeschätzt hast (dein Urteil: ${x.urteil || "?"}${x.note ? ", " + x.note + "/10" : ""}).` : "Ihr besprecht EINEN Vorschlag, den du vorher gemacht hast."} Antworte auf Deutsch (Kartennamen englisch), im Gesprächston, kurz und konkret – meist 3 bis 8 Sätze, kein JSON, keine Überschriften.
-Sei ehrlich und lernbereit: Ist Simons Einwand berechtigt oder hast du etwas übersehen (Synergie, Schutzfunktion, Regelinteraktion, Thema, Budget, Spielgruppe), sag das klar und zieh den Vorschlag zurück. Bleibst du dabei, begründe es mit konkreten Spielsituationen, Interaktionen und Zahlen aus dem Deck (Kurve, Anzahl Ramp/Removal/Kartenvorteil) und nenne eine Alternative. Prüfe Kartentexte genau (Werkzeug karteninfo, falls vorhanden) und erfinde keine Regeltexte. Beende jede Antwort mit einer eigenen Zeile „Fazit: …“ (z. B. behalten, doch cutten, aufnehmen, nicht aufnehmen, offen – mit einem Halbsatz Grund).
+Sei ehrlich und lernbereit: Ist Simons Einwand berechtigt oder hast du etwas übersehen (Synergie, Schutzfunktion, Regelinteraktion, Thema, Budget, Spielgruppe), sag das klar und zieh den Vorschlag zurück. Bleibst du dabei, begründe es mit konkreten Spielsituationen, Interaktionen und Zahlen aus dem Deck (Kurve, Anzahl Ramp/Removal/Kartenvorteil) und nenne eine Alternative. Prüfe Kartentexte genau (Werkzeug karteninfo, falls vorhanden; Alternativen findest du mit kartensuche) und erfinde keine Regeltexte. Beende jede Antwort mit einer eigenen Zeile „Fazit: …“ (z. B. behalten, doch cutten, aufnehmen, nicht aufnehmen, offen – mit einem Halbsatz Grund).
 ${RULES}
 
 Vorschlag: ${kind === "cut" ? "CUT – aus dem Deck nehmen" : "INCLUDE – neu ins Deck aufnehmen"}: ${x.name}
