@@ -2,11 +2,15 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 02.12.2026, Version 42 „Partien-Tagebuch, Probehand, Radar“, Artifact-Version 1796203561-4d1c).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 09.12.2026, Version 43 „Want-/Druckliste: Decks filtern“, Artifact-Version 1796780829-617a).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Want- und Druckliste: Decks ein- und ausschalten (Version 43)
+
+Wantliste und Proxy-Druckliste haben einen Bereich „Decks“: je Kategorie ein Häkchen (ganze Kategorie an/aus, halb = einige Decks aus) mit „nur diese“ und darunter je Deck ein Chip mit der Zahl seiner Karten auf der Liste (antippen = Deck ein-/ausblenden); oben „alle“ und „keine“. Gezeigt werden Decks mit Karten auf der Liste. Zählen, Kopieren (Cardmarket, Druckliste) und „Alle als gedruckt markieren“ gelten nur für die eingeschalteten Decks; die Zähler im Regal bleiben ungefiltert. Gespeichert pro Gerät in `localStorage` `dk-flt` (`off` = Kategorien, `doff` = Deck-IDs).
 
 ## Umbauliste: Karte groß ansehen (Version 41)
 

@@ -464,7 +464,7 @@ let syncInfo = { at: "", priceDate: "" }, printsReq = false;
 let sel = null, view = "list", pendingDelete = false, searchTerm = "", addSection = null;
 let modalRef = null;   // {kind:"deck", id, si, ci} | {kind:"coll", ch, ri} | {kind:"export"}
 let mode = "img", pendingBulk = false, cLimit = 240, addBinder = null;
-let flt = { st: "all", off: [] };
+let flt = { st: "all", off: [], doff: [] };
 let cf = { q: "", txt: false, b: "", tag: "", type: "", col: [], free: false, sort: "name", scope: "all" };
 let dv = { by: "sec", tags: [], incIn: false, cutIn: false }, dfocus = "", shelfOrder = [];   // Deckansicht: ordnen nach Sektion | Typ | Manakosten | Farbe; Filter nach Funktions-Tags (oder-verknüpft)
 
@@ -478,7 +478,7 @@ const eur = v => v == null ? "–" : v.toLocaleString("de-DE", { minimumFraction
 const clone = d => JSON.parse(JSON.stringify(d));
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-mode = lsGet("dk-mode", "img"); flt = { ...flt, ...lsGet("dk-flt", {}) }; if (!Array.isArray(flt.off)) flt.off = []; cf = { ...cf, ...lsGet("dk-cf", {}), q: "" }; dv = { ...dv, ...lsGet("dk-dv", {}) };
+mode = lsGet("dk-mode", "img"); flt = { ...flt, ...lsGet("dk-flt", {}) }; if (!Array.isArray(flt.off)) flt.off = []; if (!Array.isArray(flt.doff)) flt.doff = []; cf = { ...cf, ...lsGet("dk-cf", {}), q: "" }; dv = { ...dv, ...lsGet("dk-dv", {}) };
 
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2600); }
 function setState(msg, err) { const s = $("#savestate"); s.textContent = msg; s.classList.toggle("err", !!err); }
@@ -687,10 +687,11 @@ function addToCollection(cards, binder) {
 }
 
 /* ---------- Regal ---------- */
-function wantRows(statusFilter = flt.st, off = flt.off) {
+const fltSkip = (id, d, off = flt.off, doff = flt.doff) => off.includes(d.category) || doff.includes(id);
+function wantRows(statusFilter = flt.st, off = flt.off, doff = flt.doff) {
   const m = new Map();
   for (const [id, d] of Object.entries(decks)) {
-    if (off.includes(d.category)) continue;
+    if (fltSkip(id, d, off, doff)) continue;
     d.sections.forEach((s, si) => { if (s.name === "MAYBEBOARD") return; s.cards.forEach((c, ci) => {
       const st = stOf(c, s.name); if (st === "o" || isBasic(c.n)) return;
       const k = front(c.n); if (!m.has(k)) m.set(k, { name: c.n, card: c, miss: 0, prox: 0, uses: [] });
@@ -726,7 +727,7 @@ function renderShelf() {
     h += `</div>`;
   }
   const uN = umbauSteps().filter(ubDoable).length, kN = conflictRows().filter(r => r.own > 0).length;
-  const wN = wantRows("all", []).reduce((a, r) => a + r.miss + r.prox, 0), pN = printRows([]).reduce((a, r) => a + r.need, 0);
+  const wN = wantRows("all", [], []).reduce((a, r) => a + r.miss + r.prox, 0), pN = printRows([], []).reduce((a, r) => a + r.need, 0);
   const cN = collRows().reduce((a, r) => a + r.q, 0), fN = binderRows(collRows()).reduce((a, r) => a + r.q, 0);
   h += `<div class="grp"><h3><span>Listen</span></h3>
     <button class="deckbtn" data-act="coll" aria-current="${view === "coll"}"><span>Sammlung</span><span class="cnt">${cN}</span></button>
@@ -1079,9 +1080,22 @@ function renderExport() {
 
 /* ---------- Wantliste & Druckliste ---------- */
 function filterBar(showSt) {
-  return `<div class="filters">${showSt ? `<label>Zeigen <select id="fst"><option value="all" ${flt.st === "all" ? "selected" : ""}>alle Wants</option><option value="m" ${flt.st === "m" ? "selected" : ""}>nur ohne Proxy</option><option value="p" ${flt.st === "p" ? "selected" : ""}>nur schon als Proxy</option></select></label>` : ""}
-    ${CATS.map(([k, l]) => `<label><input type="checkbox" class="fcat" value="${k}" ${flt.off.includes(k) ? "" : "checked"}> ${esc(l)}</label>`).join("")}</div>`;
+  // Decks ein- und ausschalten: Kategorie-Häkchen schaltet alle Decks der Kategorie, Deck-Chip ein einzelnes Deck. Zahl = Karten des Decks auf dieser Liste.
+  const per = new Map();
+  if (view === "print") for (const r of printRows([], [])) for (const u of r.printUses) per.set(u.id, (per.get(u.id) || 0) + u.q);
+  else for (const r of wantRows(flt.st, [], [])) for (const u of r.uses) per.set(u.id, (per.get(u.id) || 0) + u.q);
+  const groups = CATS.map(([k, l]) => {
+    const ids = Object.keys(decks).filter(i => decks[i].category === k && (per.get(i) || flt.doff.includes(i))).sort(shelfCmp);
+    if (!ids.length) return "";
+    const catOff = flt.off.includes(k), offN = ids.filter(i => flt.doff.includes(i)).length;
+    const on = !catOff && offN < ids.length, ind = on && offN > 0;
+    return `<div style="display:grid;gap:4px"><div class="line"><label style="font-weight:600"><input type="checkbox" class="fcat" value="${esc(k)}" ${on ? "checked" : ""} ${ind ? "data-ind=\"1\"" : ""}> ${esc(l)}</label><button class="link" data-fonly="${esc(k)}" style="font-size:12px">nur diese</button></div>
+      <div class="tchips">${ids.map(i => `<button type="button" class="tchip" data-fdeck="${esc(i)}" aria-pressed="${!catOff && !flt.doff.includes(i)}">${esc(decks[i].name)}<span class="n">${per.get(i) || 0}</span></button>`).join("")}</div></div>`;
+  }).join("");
+  return `${showSt ? `<div class="filters"><label>Zeigen <select id="fst"><option value="all" ${flt.st === "all" ? "selected" : ""}>alle Wants</option><option value="m" ${flt.st === "m" ? "selected" : ""}>nur ohne Proxy</option><option value="p" ${flt.st === "p" ? "selected" : ""}>nur schon als Proxy</option></select></label></div>` : ""}
+    <div class="dview"><div class="line"><span class="lbl">Decks</span><button type="button" class="tchip" data-fall="1">alle</button><button type="button" class="tchip" data-fall="0">keine</button><span class="hint" style="margin:0">Deck antippen: ein- oder ausblenden. Häkchen: ganze Kategorie.</span></div>${groups || `<p class="hint">Keine Decks mit Karten auf dieser Liste.</p>`}</div>`;
 }
+function fltInd() { document.querySelectorAll(".fcat[data-ind]").forEach(x => { x.indeterminate = true; }); }
 /* Kartenkacheln für Want- und Druckliste (wie in der Sammlung); Klick öffnet das Kartenblatt mit allen Decks. */
 function wantTile(name, card, q, ctx, badge, price) {
   const c = { ...card, q };
@@ -1109,13 +1123,13 @@ function renderWants() {
     ${!rows.length ? `<p class="empty">Keine Wants mit diesen Filtern.</p>` : mode === "img"
       ? `<div class="grid" style="margin-top:16px">${rows.map(r => wantTile(r.name, r.card, r.miss + r.prox, r.uses[0]?.id, wantBadge(r.miss, r.prox), minPrice(r.card))).join("")}</div><p class="hint" style="margin-top:10px">Karte antippen: Kartenblatt mit allen Decks, Status und Sammlung.</p>`
       : `<div class="tablewrap"><table class="res"><thead><tr><th class="num">Anz.</th><th>Karte</th><th>Für Deck</th><th class="num">ab</th><th class="num">Summe</th><th>Cardmarket</th></tr></thead><tbody>${body}</tbody></table></div>`}</div>`;
-  lazyImages();
+  fltInd(); lazyImages();
 }
-function printRows(off = flt.off) {
+function printRows(off = flt.off, doff = flt.doff) {
   // Originale, die in der Sammlung liegen und in keiner Liste als Original verbaut sind (Cuts zählen als frei), decken fehlende Karten ab.
   const origUsed = new Map();
   for (const d of Object.values(decks)) for (const s of d.sections) { if (s.name === "MAYBEBOARD") continue; for (const c of s.cards) if (stOf(c, s.name) === "o") origUsed.set(front(c.n), (origUsed.get(front(c.n)) || 0) + c.q); }
-  return wantRows("m", off).map(r => {
+  return wantRows("m", off, doff).map(r => {
     const avail = Math.max(0, owned(r.name) - (origUsed.get(front(r.name)) || 0));
     const cover = Math.min(avail, r.miss), need = r.miss - cover;
     const mu = r.uses.filter(u => u.st === "m"); let left = cover; const binderUses = [], printUses = [];
@@ -1157,13 +1171,13 @@ function renderPrint() {
     ${inBinder.length ? `<h2 class="t" style="font-size:18px;margin-top:24px">Liegt im Binder – Original einsetzen</h2><p class="hint">Diese Karten fehlen im Deck, du hast aber ein freies Original. Sie stehen deshalb nicht auf der Druckliste.</p>${mode === "img"
       ? `<div class="grid" style="margin-top:12px">${inBinder.map(r => wantTile(r.name, r.card, r.cover, r.binderUses[0]?.id, `<span class="sb" style="background:var(--plus);color:#fff">Im Binder</span>`, minPrice(r.card))).join("")}</div>`
       : `<div class="tablewrap"><table class="res"><thead><tr><th class="num">Anz.</th><th>Karte</th><th>Für Deck</th><th></th></tr></thead><tbody>${bbody}</tbody></table></div>`}` : ""}</div>`;
-  lazyImages();
+  fltInd(); lazyImages();
 }
 function usesToByDeck(uses) { const byDeck = {}; for (const u of uses) (byDeck[u.id] ||= []).push([u.si, u.ci]); return byDeck; }
 async function markAll(name, st, onlyFrom) {
   const k = front(name), byDeck = {};
   for (const [id, d] of Object.entries(decks)) {
-    if (flt.off.includes(d.category)) continue;
+    if (fltSkip(id, d)) continue;
     d.sections.forEach((s, si) => { if (s.name === "MAYBEBOARD") return; s.cards.forEach((c, ci) => {
       if (front(c.n) !== k) return; const cur = stOf(c, s.name); if (cur === "o" || (onlyFrom && cur !== onlyFrom)) return;
       (byDeck[id] ||= []).push([si, ci]);
@@ -2753,6 +2767,20 @@ document.addEventListener("click", e => {
   lsSet("dk-ub", ub); renderUmbau();
 });
 
+/* Want- und Druckliste: Decks ein- und ausschalten */
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-fdeck],[data-fonly],[data-fall]"); if (!b || !["wants", "print"].includes(view)) return;
+  const catIds = k => Object.keys(decks).filter(i => decks[i].category === k);
+  if (b.dataset.fall != null) { flt.doff = []; flt.off = b.dataset.fall === "1" ? [] : CATS.map(([k]) => k); }
+  else if (b.dataset.fonly) { const k = b.dataset.fonly; flt.off = CATS.map(([x]) => x).filter(x => x !== k); flt.doff = flt.doff.filter(i => !catIds(k).includes(i)); }
+  else {
+    const i = b.dataset.fdeck, k = decks[i]?.category;
+    if (flt.off.includes(k)) { flt.off = flt.off.filter(x => x !== k); flt.doff = [...flt.doff.filter(x => !catIds(k).includes(x)), ...catIds(k).filter(x => x !== i)]; }
+    else flt.doff = flt.doff.includes(i) ? flt.doff.filter(x => x !== i) : [...flt.doff, i];
+  }
+  lsSet("dk-flt", flt); render();
+});
+
 /* ---------- Konflikte: Originale öfter eingeplant als vorhanden ---------- */
 function conflictRows() {
   const m = new Map();
@@ -3055,7 +3083,12 @@ document.addEventListener("change", e => {
   }
   if (t.id === "dprint" && t.value) { const [s, n] = t.value.split("|"); $("#ds").value = s.toUpperCase(); $("#dc").value = n; }
   if (t.id === "fst") { flt.st = t.value; lsSet("dk-flt", flt); render(); }
-  if (t.classList.contains("fcat")) { flt.off = [...document.querySelectorAll(".fcat:not(:checked)")].map(x => x.value); lsSet("dk-flt", flt); render(); }
+  if (t.classList.contains("fcat")) {
+    const k = t.value, ids = Object.keys(decks).filter(i => decks[i].category === k);
+    if (t.checked) { flt.off = flt.off.filter(x => x !== k); flt.doff = flt.doff.filter(i => !ids.includes(i)); }
+    else if (!flt.off.includes(k)) flt.off = [...flt.off, k];
+    lsSet("dk-flt", flt); render();
+  }
   if (["cftxt", "cftag", "cftype", "cffree", "cfsort", "cfscope"].includes(t.id)) { readFilters(); cLimit = 240; render(); }
 });
 document.addEventListener("input", e => {
