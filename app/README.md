@@ -2,11 +2,15 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 09.12.2026, Version 44 „KI: kompletter Kartenbestand“).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 09.12.2026, Version 45 „Abgelehnte Karten: erneut mit Hinweis“).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`, `cards`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Abgelehnte Karten dürfen wiederkommen (Version 45)
+
+Abgelehnte Vorschläge („• Nicht vorschlagen/Nicht cutten: Karte – Grund“ in den Deckregeln) sind nicht mehr für immer gesperrt. Die KI darf eine solche Karte erneut vorschlagen, wenn Simons damaliger Grund nicht mehr greift. Dann setzt sie `wieder: true` und gibt immer `alternative: {name, grund}` mit (alle Formate: schnelle Vorschläge, Chat-Werkzeug `vorschlag`, Tiefenrecherche). Die Werkstatt zeigt solche Karten mit rotem Hinweis „Früher abgelehnt – dein Grund: …“ und der Alternative (Liste und Kartenblatt). Alte Vorschläge ohne `wieder` bleiben verborgen wie bisher. Lehnt Simon erneut ab, wird die Regelzeile ersetzt (nicht verdoppelt) und `wieder` am Vorschlag gelöscht.
 
 ## KI: kompletter Kartenbestand (Version 44)
 

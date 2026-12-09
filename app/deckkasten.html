@@ -339,6 +339,7 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .qctl b { font: 600 14px/1 var(--f-mono); font-variant-numeric: tabular-nums; padding: 5px 0 }
 .qctl .qm { margin-top: 6px }
 /* KI-Werkstatt: erledigte und abgelehnte Vorschläge */
+.rejnote { margin: 4px 0 2px; padding: 3px 8px; border-radius: 6px; background: var(--miss-soft); color: var(--miss-text); font-size: 12.5px; display: inline-block }
 .aidone { margin-top: 12px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px }
 .aidone summary { cursor: pointer; font-size: 13px; color: var(--muted) }
 .aidone ul { list-style: none; padding: 0; margin: 8px 0 2px; display: grid; gap: 6px }
@@ -1917,7 +1918,7 @@ function deckBrief(d) {
 Format: ${FMT[fmtOf(d)].label} (Zielgröße ${targetOf(d)})${cmd.length ? `\nCommander: ${cmd.join(" + ")} – Farbidentität: ${ci || "farblos"}` : ""}
 Strategie: ${d.goal || "(nicht eingetragen – aus Liste und Notizen ableiten)"}
 Simons Regeln speziell für dieses Deck (haben Vorrang vor allem anderen): ${d.aiRules || "keine"}
-(Zeilen „Nicht cutten: Karte – Grund“ und „Nicht vorschlagen: Karte – Grund“ sind verbindlich: diese Karten nie mehr vorschlagen. Die Begründung gilt sinngemäß auch für andere Karten mit derselben Rolle, z. B. keine anderen Karten mit derselben Schutzfunktion cutten.)
+(Zeilen „Nicht cutten: Karte – Grund“ und „Nicht vorschlagen: Karte – Grund“ sind frühere Ablehnungen Simons. Die Begründung gilt sinngemäß auch für andere Karten mit derselben Rolle, z. B. keine anderen Karten mit derselben Schutzfunktion cutten. Früher abgelehnte Karten (Zeilen „Nicht vorschlagen: Karte – Grund“ bzw. „Nicht cutten: Karte – Grund“) sind nicht für immer gesperrt: Du darfst eine davon erneut vorschlagen, wenn sie inzwischen gut passt (Deck oder Strategie haben sich geändert, neue Synergie) und Simons damaliger Grund nicht mehr greift. Dann setzt du "wieder": true, sagst im Grund ausdrücklich, dass Simon sie früher abgelehnt hat und was sich geändert hat, und nennst IMMER eine Alternative ("alternative": {"name": "…", "grund": "…"}) – eine andere Karte für dieselbe Rolle. Ohne neuen Grund schlägst du abgelehnte Karten nicht vor.)
 Notizen: ${d.notes || "–"}
 Power-Level: Ziel ${d.plWant || "nicht angegeben"}, aktuell eingeschätzt ${d.plNow || "nicht angegeben"}${b ? `\nBracket (berechnet): ${b.b} – Game Changers: ${b.gcs.join(", ") || "keine"}` : ""}
 Stand: ${st.inDeck} Karten im Deck, ${st.sb} Includes, ${st.mb} Cuts. Ziel-Build (Hauptliste + Includes, ohne Cuts): ${st.ziel} von ${targetOf(d)} Karten. Manakurve (ohne Länder): ${curve}
@@ -2010,13 +2011,13 @@ function freeSearch({ suche = "", funktion = "", typ = "", farben = "", max = 30
 const AI_SCHEMA = `Antworte ausschließlich mit JSON in diesem Format (keine Erklärung außerhalb):
 {"analyse":"3-6 Sätze: Stärken, Schwächen, Kurve, Interaktion","powerlevel":{"schaetzung":6,"bracket":3,"begruendung":"…"},
 "cuts":[{"name":"Englischer Kartenname aus der Liste","typ":"Typzeile englisch, z. B. Creature — Elf Druid","mana":"{1}{G}","grund":"…"}],
-"includes":[{"name":"Englischer Kartenname","typ":"Typzeile englisch","mana":"Manakosten, z. B. {2}{U}","text":"Oracle-Text, gekürzt auf höchstens 220 Zeichen","grund":"Synergie / Rolle","quelle":"Sammlung" oder "Kauf","ersetzt":"optional: Name eines Cuts"}],
+"includes":[{"name":"Englischer Kartenname","typ":"Typzeile englisch","mana":"Manakosten, z. B. {2}{U}","text":"Oracle-Text, gekürzt auf höchstens 220 Zeichen","grund":"Synergie / Rolle","quelle":"Sammlung" oder "Kauf","ersetzt":"optional: Name eines Cuts","wieder":"nur bei früher abgelehnten Karten: true","alternative":{"name":"nur bei wieder: andere Karte für dieselbe Rolle","grund":"…"}}],
 "combos":[{"karten":["A","B"],"ergebnis":"was passiert","fehlt":["Karten, die noch nicht im Deck sind"]}]}`;
 function aiPrompt(d, withTools) {
   return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App. Mach konkrete Vorschläge für dieses Deck: 4–12 neue Includes. Liegt der Ziel-Build unter der Zielgröße, füllen Includes zuerst die freien Plätze ohne Cut; Cuts (höchstens so viele wie Includes darüber hinaus) nur, wenn die Zielgröße erreicht oder überschritten ist.
 ${RULES}
 Wichtig: Strategie und Ziele des Decks respektieren, Power-Level-Ziel beachten (nicht darüber hinaus), bei Commander die Farbidentität und Singleton beachten. Keine Karten vorschlagen, die schon in der Liste stehen. Cuts nur aus der Hauptliste (nicht Commander).
-${ai.collFirst ? "Bevorzuge Karten, die frei in Simons Sammlung liegen" + (withTools ? " (Werkzeug freie_karten nutzen – mehrere gezielte Suchen nach Funktion/Farben)" : "") + "; ergänze passende Kaufkarten, wo die Sammlung nichts Gutes hat." : "Karten aus der Sammlung sind willkommen, aber nicht Pflicht."}${withTools ? " Suche breit mit dem Werkzeug kartensuche (mehrere Suchen nach Funktion, Kreaturentyp, Farbe und Preis, auch neue Sets ab 2025), statt nur bekannte Standardkarten aus dem Gedächtnis zu nehmen; dein eigenes Kartenwissen endet vor den neuesten Sets. Schlage keine Karten erneut vor, die Simon schon abgelehnt hat oder die schon im Deck stehen." : ""}
+${ai.collFirst ? "Bevorzuge Karten, die frei in Simons Sammlung liegen" + (withTools ? " (Werkzeug freie_karten nutzen – mehrere gezielte Suchen nach Funktion/Farben)" : "") + "; ergänze passende Kaufkarten, wo die Sammlung nichts Gutes hat." : "Karten aus der Sammlung sind willkommen, aber nicht Pflicht."}${withTools ? " Suche breit mit dem Werkzeug kartensuche (mehrere Suchen nach Funktion, Kreaturentyp, Farbe und Preis, auch neue Sets ab 2025), statt nur bekannte Standardkarten aus dem Gedächtnis zu nehmen; dein eigenes Kartenwissen endet vor den neuesten Sets. Schlage keine Karten vor, die schon im Deck stehen; früher abgelehnte nur mit wieder: true und Alternative (siehe oben)." : ""}
 Suche auch Kombos/Synergien mit Karten, die schon im Deck sind (aus deinem Wissen, z. B. Commander-Spellbook-Kombos), und nenne sie unter combos.
 ${ai.focus ? "Simons Wunsch für diese Runde: " + ai.focus : ""}
 
@@ -2033,6 +2034,13 @@ function aiReadDrafts() {
   const iN = $("#ideaname"), iS = $("#ideastatt"), iW = $("#ideawhy"); if (iN) ai.idea = { name: iN.value, statt: iS?.value || "", why: iW?.value || "" };
 }
 // Abgelehnte Vorschläge stehen als Zeilen in den Deck-Regeln: „• Nicht cutten: Karte – Grund“ / „• Nicht vorschlagen: Karte – Grund“.
+function aiRejOf(d, kind, n) { const k = front(n); return aiRejList(d).find(z => z.kind === kind && front(z.name) === k) || null; }
+// Frühere Ablehnung: bleibt verborgen, außer die KI schlägt die Karte bewusst erneut vor (wieder: true).
+function rejNote(d, kind, x) {
+  const z = aiRejOf(d, kind, x.name); if (!z) return "";
+  const alt = x.alternative?.name ? `<div class="muted">Alternative: <b>${esc(x.alternative.name)}</b>${x.alternative.grund ? " – " + esc(x.alternative.grund) : ""}</div>` : `<div class="muted">Alternative: keine genannt</div>`;
+  return `<div class="rejnote"><b>Früher abgelehnt</b>${z.why ? " – dein Grund: " + esc(z.why) : ""}</div>${alt}`;
+}
 function aiNoSet(d) {
   const out = { cut: new Set(), inc: new Set() };
   for (const l of String((ai.rules ?? d?.aiRules) || "").split("\n")) {
@@ -2045,8 +2053,11 @@ async function aiReject() {
   aiReadDrafts(); const r = ai.rej, id = ai.id, d = decks[id]; if (!r || !d) return;
   const why = (ai.rejWhy || "").trim().replace(/\s*\n\s*/g, " "); if (why) ai.lastWhy = why;
   const line = `• ${r.kind === "cut" ? "Nicht cutten" : "Nicht vorschlagen"}: ${r.name}${why ? " – " + why : ""}`;
-  const base = (ai.rules ?? d.aiRules ?? "").trim(), goal = (ai.goal ?? d.goal ?? "").trim();
+  const kre = new RegExp("^\\s*[•\\-*]?\\s*Nicht " + (r.kind === "cut" ? "cutten" : "vorschlagen") + "\\s*:\\s*(.+?)(?:\\s+[–-]\\s+.*)?$", "i");
+  const base = String(ai.rules ?? d.aiRules ?? "").split("\n").filter(l => { const m = l.match(kre); return !(m && front(m[1].trim()) === front(r.name)); }).join("\n").trim(), goal = (ai.goal ?? d.goal ?? "").trim();
   const rules = base ? base + "\n" + line : line;
+  const sx = r.src && r.src !== "own" ? aiFind(r.src, r.kind, r.name) : null;
+  if (sx?.wieder) { delete sx.wieder; delete sx.alternative; write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}) })); }
   ai.rej = null; ai.rejWhy = ""; ai.rules = rules; ai.goal = goal;
   const ta = $("#airules"); if (ta) ta.value = rules;   // sonst liest das Neuzeichnen den alten Feldinhalt zurück
   await saveDeck(id, { ...d, goal, aiRules: rules }, `KI-Vorschlag abgelehnt: ${r.name}`, `${r.name} abgelehnt – für ${d.name} gemerkt`, true);
@@ -2173,7 +2184,7 @@ function deepPrompt(d, id) {
    - Scryfall-Suche als Hauptquelle (api.scryfall.com/cards/search mit Scryfall-Syntax, z. B. „id<=g t:dinosaur kw:reach“, „otag:removal id<=w mv<=3“, „date>=2025“): mehrere Suchen nach jeder Rolle, die das Deck braucht (Funktion, Kreaturentyp, Farbe, Preis), ausdrücklich inklusive der neuesten Sets. Alternativ die Scryfall-Bulk-Daten (oracle_cards) lokal durchsuchen.
    - Gatherer (gatherer.wizards.com) für Regeltexte und Rulings bei Unsicherheit.
    - Nur bei Commander-Decks: EDHREC (edhrec.com bzw. json.edhrec.com) – die Seite des Commanders UND die Themen-Unterseite, die zur Strategie passt (nicht einfach die Top-Karten nehmen), Budget-Unterseiten berücksichtigen; Commander Spellbook (backend.commanderspellbook.com/find-my-combos) – Kombos mit Karten im Deck und Kombos, denen nur 1 Karte fehlt.
-   - Nichts erneut vorschlagen, was in den Regeln als „Nicht vorschlagen“/„Nicht cutten“ steht oder in ai/${id} schon als erledigt (handled) markiert ist.
+   - Nichts erneut vorschlagen, was in ai/${id} schon als erledigt (handled) markiert ist. Karten, die in den Regeln als „Nicht vorschlagen“/„Nicht cutten“ stehen, nur dann, wenn Simons damaliger Grund nicht mehr greift – dann mit "wieder": true, Hinweis im Grund und immer mit "alternative": {"name","grund","bild"} (andere Karte für dieselbe Rolle).
 4. Simons deck-spezifische Regeln (siehe Kurzfassung unten) haben Vorrang. Erstelle Vorschläge: 4–15 Includes (freie Sammlungskarten bevorzugt, sonst Kauf) und Cuts nur, soweit der Ziel-Build die Zielgröße erreicht oder überschreitet (sonst füllen Includes zuerst freie Plätze), Kombos, Power-Level-Schätzung (1–10) und Bracket (offizielles System inkl. Game Changers). Deckziel, Power-Level-Ziel und Simons Regeln beachten. Kartentexte prüfen.
 5. Schreibe das Ergebnis mit ArtifactData in das Dokument ai/${id} als Feld "deep" (vorher get; existiert es, "update" mit if_version, sonst "set"). Format von deep:
    {"at":"ISO-Zeit","analyse":"…","powerlevel":{"schaetzung":6,"bracket":3,"begruendung":"…"},"cuts":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","bild":"Scryfall-Bild-URL","grund":"…"}],"includes":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","text":"Oracle-Text gekürzt (max. 220 Zeichen)","bild":"Scryfall-Bild-URL (image_uris.normal, bei doppelseitigen Karten card_faces[0].image_uris.normal)","grund":"…","quelle":"Sammlung|Kauf","ersetzt":"optional"}],"combos":[{"karten":["…"],"ergebnis":"…","fehlt":["…"]}],"quellen":["URLs"]}
@@ -2239,11 +2250,11 @@ function aiResultHtml(r, src) {
   const rej = (kind, n) => !canWrite || done(kind, n) ? "" : `<button class="btn small" data-aiadd="rej" data-kind="${kind}" data-name="${esc(n)}" data-src="${esc(src)}" title="Ablehnen und Begründung für dieses Deck merken">Ablehnen</button>`;
   const form = (kind, n) => ai.rej && ai.rej.src === src && ai.rej.kind === kind && ai.rej.name === n ? `<div class="rejform"><label class="ailabel">Warum nicht? Die KI merkt sich das für dieses Deck. ${taMic("airej", ai.rejWhy, 2, kind === "cut" ? "z. B. bleibt drin: schützt meinen Friedhof gegen Graveyard-Hate (Bojuka Bog)" : "z. B. passt nicht zum Thema / zu teuer")}</label><div class="line"><button class="btn small primary" data-act="airejok">Ablehnen & merken</button><button class="btn small" data-act="airejno">Abbrechen</button></div></div>` : "";
   const taken = (kind, n) => done(kind, n) || !!ai.saved?.handled?.[src + ":" + kind + ":" + n];
-  const cuts = (r.cuts || []).filter(x => !no.cut.has(front(x.name)) && !taken("cut", x.name)), incs = (r.includes || []).filter(x => !no.inc.has(front(x.name)) && !taken("inc", x.name));
-  const rejList = aiRejList(d).filter(z => ((z.kind === "cut" ? r.cuts : r.includes) || []).some(x => front(x.name) === front(z.name)));
+  const cuts = (r.cuts || []).filter(x => (x.wieder || !no.cut.has(front(x.name))) && !taken("cut", x.name)), incs = (r.includes || []).filter(x => (x.wieder || !no.inc.has(front(x.name))) && !taken("inc", x.name));
+  const rejList = aiRejList(d).filter(z => ((z.kind === "cut" ? r.cuts : r.includes) || []).some(x => !x.wieder && front(x.name) === front(z.name)));
   const takenList = [...(r.cuts || []).filter(x => taken("cut", x.name)).map(x => ["cut", x.name]), ...(r.includes || []).filter(x => taken("inc", x.name)).map(x => ["inc", x.name])];
   const sug = (kind, x, extra, acts) => { const key = `${src}|${kind}|${x.name}`, ci = aiCardInfo(x);
-    return `<li class="aisug">${aiThumb(x, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${srcBadge(x)}${extra}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div></div><span class="aibtns">${acts}${talkBtn(key, kind, x.name)}${rej(kind, x.name)}</span>${form(kind, x.name)}</li>`; };
+    return `<li class="aisug">${aiThumb(x, key)}<div style="min-width:0"><button type="button" class="ainame" data-aicard="${esc(key)}" title="Als Karte ansehen">${esc(x.name)}</button> ${srcBadge(x)}${extra}<div class="aityp">${esc(ci.typ || "Kartentyp unbekannt")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div>${x.wieder ? rejNote(d, kind, x) : ""}</div><span class="aibtns">${acts}${talkBtn(key, kind, x.name)}${rej(kind, x.name)}</span>${form(kind, x.name)}</li>`; };
   if (cuts.length) h += `<h3>Vorgeschlagene Cuts</h3><ul class="ailist">${cuts.map(x => sug("cut", x, "", inDeck(x.name) ? btn("cut", x.name, "→ Cut") : `<span class="muted">nicht im Deck</span>`)).join("")}</ul>`;
   if (incs.length) h += `<h3>Vorgeschlagene Includes</h3><ul class="ailist">${incs.map(x => sug("inc", x, ownBadge(x.name) + (x.ersetzt ? `<span class="muted"> · für ${esc(x.ersetzt)}</span>` : ""), inDeck(x.name) ? btn("inc", x.name, "+1 Kopie") + `<span class="muted"> schon ${deckCount(d, x.name)}× im Deck</span>` : btn("inc", x.name, "→ Include"))).join("")}</ul>`;
   if (cuts.length || incs.length) h += `<p class="hint">Bild oder Name antippen: Karte groß ansehen, mit Kartentext – dort kannst du übernehmen, ablehnen und mit den Pfeilen durch alle Vorschläge blättern. Übernommene und abgelehnte Vorschläge verschwinden aus der Liste; unten findest du sie wieder. „Diskutieren“: mit der KI über genau diese Karte sprechen, z. B. wenn du einen Grund siehst, sie zu behalten.</p>`;
@@ -2356,9 +2367,9 @@ function chatContext(d, withTools) {
   const q = ai.res || ai.saved?.quick || {}, listed = [...(q.includes || []).map(x => x.name), ...(q.cuts || []).map(x => "Cut: " + x.name)];
   return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App und sprichst frei mit ihm über das Deck „${d.name}“. Antworte auf Deutsch (Kartennamen englisch), im Gesprächston, konkret und ehrlich – so lang wie nötig, meist kurz. Keine Tabellen, kein JSON im Fließtext.
 Wenn Simon nach Karten fragt (z. B. Removal, Kartenvorteil, Ramp, Schutz) oder du Karten empfiehlst, nenne konkrete Karten mit kurzer Begründung und lege JEDE davon in seine Vorschlagsliste (art "include"). Karten, die rausgehen könnten, ebenso (art "cut", nur Karten aus der Hauptliste, nie den Commander). Bringt Simon selbst eine Karte ins Gespräch, schätze sie ehrlich ein und lege sie mit quelle "Simons Idee" und deinem Urteil in die Liste. Geht es nur ums Besprechen (Strategie, Regeln, Kurve, Spielweise), lege nichts an.
-${withTools ? "Für die Liste nutzt du das Werkzeug „vorschlag“ (einmal pro Karte). Freie Karten aus Simons Sammlung findest du mit „freie_karten“, Kartentexte mit „karteninfo“, den kompletten Kartenbestand (auch neueste Sets) mit „kartensuche“ – bevorzuge freie Sammlungskarten, suche breit statt immer dieselben Standardkarten zu nennen, und prüfe Kartentexte, statt sie zu erfinden. Kennst du eine Karte nicht, die Simon nennt, schlage sie mit karteninfo nach, statt zu sagen, du kennst sie nicht." : `Für die Liste hängst du ganz am Ende deiner Antwort einen Block an (Simon sieht ihn nicht, die App liest ihn aus):
+${withTools ? "Für die Liste nutzt du das Werkzeug „vorschlag“ (einmal pro Karte). Freie Karten aus Simons Sammlung findest du mit „freie_karten“, Kartentexte mit „karteninfo“, den kompletten Kartenbestand (auch neueste Sets) mit „kartensuche“ – bevorzuge freie Sammlungskarten, suche breit statt immer dieselben Standardkarten zu nennen, und prüfe Kartentexte, statt sie zu erfinden. Kennst du eine Karte nicht, die Simon nennt, schlage sie mit karteninfo nach, statt zu sagen, du kennst sie nicht. Schlägst du eine früher abgelehnte Karte erneut vor, setze wieder: true und gib immer eine alternative mit." : `Für die Liste hängst du ganz am Ende deiner Antwort einen Block an (Simon sieht ihn nicht, die App liest ihn aus):
 \`\`\`vorschlaege
-[{"art":"include","name":"englischer Kartenname","grund":"1–2 Sätze","ersetzt":"optional","quelle":"KI","urteil":"nur bei Simons Ideen"}]
+[{"art":"include","name":"englischer Kartenname","grund":"1–2 Sätze","ersetzt":"optional","quelle":"KI","urteil":"nur bei Simons Ideen","wieder":"nur bei früher abgelehnten Karten: true","alternative":{"name":"nur bei wieder","grund":"…"}}]
 \`\`\`
 Ohne konkrete Karten keinen Block. Bevorzuge Karten, die Simon frei in der Sammlung hat, und erfinde keine Kartentexte.`}
 Cuts nur vorschlagen, wenn der Ziel-Build die Zielgröße erreicht oder überschreitet; sonst füllen Includes freie Plätze. Karten, die schon in der Liste stehen, nicht erneut anlegen.
@@ -2373,6 +2384,7 @@ function chatAddSuggestion(x, added) {
   const q = clone(ai.res || ai.saved?.quick || { at: now }); q.includes ||= []; q.cuts ||= [];
   const o = oracle(name), item = { name: o?.n || name, grund: String(x.grund || ""), quelle: x.quelle === "Simons Idee" ? "Simons Idee" : "Gespräch", chat: true, at: now };
   if (x.ersetzt) item.ersetzt = String(x.ersetzt); if (x.urteil) item.urteil = String(x.urteil); if (o) { item.typ = o.t; item.mana = o.mc; }
+  if (x.wieder === true || x.wieder === "true" || aiRejOf(ai.id ? decks[ai.id] : null, cut ? "cut" : "inc", name)) { item.wieder = true; if (x.alternative?.name) item.alternative = { name: String(x.alternative.name), grund: String(x.alternative.grund || "") }; }
   q[kind] = [item, ...q[kind].filter(y => front(y.name) !== front(item.name))];
   const hk = "quick:" + (cut ? "cut" : "inc") + ":" + item.name, handled = { ...(ai.saved?.handled || {}) }; delete handled[hk]; ai.done.delete(hk);
   ai.res = null; ai.saved = { ...(ai.saved || {}), quick: q, handled };
@@ -2389,7 +2401,7 @@ async function aiChatSend() {
   ai.chatBusy = true; ai.chatLive = ""; ai.chatErr = ""; ai.chatScroll = true; renderAi();
   const lim = await sampleFn.limits?.().catch(() => null), withTools = !!lim?.tools, added = [];
   const tools = withTools ? [...aiTools(), { name: "vorschlag", description: "Legt eine Karte in Simons Vorschlagsliste direkt unter dem Gespräch; dort übernimmt er sie mit einem Tipp (rein/raus). Einmal pro Karte aufrufen.",
-    inputSchema: { type: "object", properties: { art: { type: "string", enum: ["include", "cut"] }, name: { type: "string", description: "exakter englischer Kartenname" }, grund: { type: "string", description: "1–2 Sätze auf Deutsch" }, ersetzt: { type: "string", description: "optional: Karte aus der Hauptliste, die dafür rausgehen könnte" }, quelle: { type: "string", enum: ["KI", "Simons Idee"] }, urteil: { type: "string", description: "nur bei Simons Ideen: aufnehmen, eher ja, offen, eher nein oder nicht aufnehmen" } }, required: ["art", "name", "grund"] },
+    inputSchema: { type: "object", properties: { art: { type: "string", enum: ["include", "cut"] }, name: { type: "string", description: "exakter englischer Kartenname" }, grund: { type: "string", description: "1–2 Sätze auf Deutsch" }, ersetzt: { type: "string", description: "optional: Karte aus der Hauptliste, die dafür rausgehen könnte" }, wieder: { type: "boolean", description: "true, wenn Simon diese Karte früher abgelehnt hat (Regelzeile Nicht vorschlagen/Nicht cutten) und du sie trotzdem erneut vorschlägst – dann ist alternative Pflicht" }, alternative: { type: "object", properties: { name: { type: "string" }, grund: { type: "string" } }, description: "Pflicht bei wieder: eine andere Karte für dieselbe Rolle" }, quelle: { type: "string", enum: ["KI", "Simons Idee"] }, urteil: { type: "string", description: "nur bei Simons Ideen: aufnehmen, eher ja, offen, eher nein oder nicht aufnehmen" } }, required: ["art", "name", "grund"] },
     execute: input => { const r = chatAddSuggestion(input || {}, added); renderAi(); return r; } }] : null;
   let win = thread.slice(-20); while (win.length && win[0].role !== "user") win = win.slice(1);
   const ctx = chatContext(d, withTools), msgs = win.map((m, i) => ({ role: m.role, content: i === 0 ? ctx + "\n\nSimon: " + m.content : m.content }));
@@ -2458,7 +2470,7 @@ function renderAiCard() {
   const scry = `https://scryfall.com/search?q=${encodeURIComponent('!"' + name.split(" // ")[0] + '"')}`;
   const ownD = x.own ? `${x.frage?.why ? `<div class="muted">Deine Begründung: ${esc(x.frage.why)}</div>` : ""}${x.staerken?.length ? `<div><b>Stärken</b><ul class="pc">${x.staerken.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}${x.schwaechen?.length ? `<div><b>Schwächen</b><ul class="pc">${x.schwaechen.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}${x.alternativen?.length ? `<div class="muted">Alternativen: ${x.alternativen.map(a => `<b>${esc(a.name)}</b>${a.grund ? " (" + esc(a.grund) + ")" : ""}`).join(" · ")}</div>` : ""}` : "";
   const status = `<div class="blk"><span class="lbl">${x.own ? "Deine Idee · Einschätzung der KI" : `KI-Vorschlag · ${kind === "cut" ? "Cut" : "Include"}${x.quelle ? " · " + esc(x.quelle) : ""}${src === "deep" ? " · Tiefenrecherche" : src === "radar" ? " · Neuerscheinung" : ""}`}</span>
-    ${x.own ? `<div>${verdictHtml(x)}</div>` : ""}<div>${esc(x.grund || "")}</div>${x.ersetzt ? `<div class="muted">${x.own ? "dafür raus" : "ersetzt"}: ${esc(x.ersetzt)}</div>` : ""}${ownD}
+    ${x.own ? `<div>${verdictHtml(x)}</div>` : ""}<div>${esc(x.grund || "")}</div>${x.wieder && !x.own ? rejNote(d, kind, x) : ""}${x.ersetzt ? `<div class="muted">${x.own ? "dafür raus" : "ersetzt"}: ${esc(x.ersetzt)}</div>` : ""}${ownD}
     ${!o && (ci.typ || ci.text) ? `<div class="oracle">${esc([ci.typ, ci.mana].filter(Boolean).join(" · "))}${ci.text ? "\n\n" + esc(ci.text) : ""}</div><span class="hint">Kartentext laut KI – die Karte ist noch nicht in deinen Kartendaten. Bild, Preis und Kartentext kommen mit dem nächsten Abgleich.</span>` : ""}
     <div class="line">${acts}${rejB}<a class="btn small" href="${scry}" target="_blank" rel="noopener">Auf Scryfall ansehen</a></div></div>`;
   $("#modal").innerHTML = sheetHtml(card, ai.id, name, `Vorschlag für ${d?.name || "das Deck"}`, status + talkHtml(kind, name), "", aiImg(x));
