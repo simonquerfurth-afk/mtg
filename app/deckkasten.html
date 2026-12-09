@@ -339,6 +339,7 @@ body.shelfdrag { -webkit-user-select: none; user-select: none; cursor: grabbing 
 .qctl b { font: 600 14px/1 var(--f-mono); font-variant-numeric: tabular-nums; padding: 5px 0 }
 .qctl .qm { margin-top: 6px }
 /* KI-Werkstatt: erledigte und abgelehnte Vorschläge */
+.keyline { margin-top: 6px } .keyflag { font-weight: 700; color: var(--accent) }
 .rejnote { margin: 4px 0 2px; padding: 3px 8px; border-radius: 6px; background: var(--miss-soft); color: var(--miss-text); font-size: 12.5px; display: inline-block }
 .aidone { margin-top: 12px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px }
 .aidone summary { cursor: pointer; font-size: 13px; color: var(--muted) }
@@ -1025,6 +1026,7 @@ function renderModal() {
     const status = `<div class="blk"><span class="lbl">Status</span>${qsel}
         <div class="seg stseg" role="group" aria-label="Status">${["o", "p", "m"].map(k => `<button data-act="setst" data-st="${k}" aria-pressed="${st === k}" ${ed ? "" : "disabled"}>${STLABEL[k]}</button>`).join("")}</div>
         ${quick ? `<div class="line">${quick}</div>` : ""}
+        ${keyHtml(d, c.n, ed)}
         <span class="hint">${free > 0 ? `${free}× frei in der Sammlung. ` : owned(c.n) ? "Alle Originale aus der Sammlung sind schon verbaut. " : ""}Proxy = spielbar, bleibt auf der Wantliste. Fehlt = steht auf der Druckliste.${c.q > 1 ? " Status, Verschieben und Entfernen gelten für die gewählte Anzahl." : ""}</span></div>`;
     const edit = ed ? `<div class="blk"><span class="lbl">Bearbeiten</span>
         <label class="line">Edition <select id="dprint" style="flex:1 1 240px">${printOptions(c)}</select></label>
@@ -1918,7 +1920,7 @@ function deckBrief(d) {
 Format: ${FMT[fmtOf(d)].label} (Zielgröße ${targetOf(d)})${cmd.length ? `\nCommander: ${cmd.join(" + ")} – Farbidentität: ${ci || "farblos"}` : ""}
 Strategie: ${d.goal || "(nicht eingetragen – aus Liste und Notizen ableiten)"}
 Simons Regeln speziell für dieses Deck (haben Vorrang vor allem anderen): ${d.aiRules || "keine"}
-(Zeilen „Nicht cutten: Karte – Grund“ und „Nicht vorschlagen: Karte – Grund“ sind frühere Ablehnungen Simons. Die Begründung gilt sinngemäß auch für andere Karten mit derselben Rolle, z. B. keine anderen Karten mit derselben Schutzfunktion cutten. Früher abgelehnte Karten (Zeilen „Nicht vorschlagen: Karte – Grund“ bzw. „Nicht cutten: Karte – Grund“) sind nicht für immer gesperrt: Du darfst eine davon erneut vorschlagen, wenn sie inzwischen gut passt (Deck oder Strategie haben sich geändert, neue Synergie) und Simons damaliger Grund nicht mehr greift. Dann setzt du "wieder": true, sagst im Grund ausdrücklich, dass Simon sie früher abgelehnt hat und was sich geändert hat, und nennst IMMER eine Alternative ("alternative": {"name": "…", "grund": "…"}) – eine andere Karte für dieselbe Rolle. Ohne neuen Grund schlägst du abgelehnte Karten nicht vor.)
+(Zeilen „Nicht cutten: Karte – Grund“ und „Nicht vorschlagen: Karte – Grund“ sind frühere Ablehnungen Simons. Die Begründung gilt sinngemäß auch für andere Karten mit derselben Rolle, z. B. keine anderen Karten mit derselben Schutzfunktion cutten. Früher abgelehnte Karten (Zeilen „Nicht vorschlagen: Karte – Grund“ bzw. „Nicht cutten: Karte – Grund“) sind nicht für immer gesperrt: Du darfst eine davon erneut vorschlagen, wenn sie inzwischen gut passt (Deck oder Strategie haben sich geändert, neue Synergie) und Simons damaliger Grund nicht mehr greift. Dann setzt du "wieder": true, sagst im Grund ausdrücklich, dass Simon sie früher abgelehnt hat und was sich geändert hat, und nennst IMMER eine Alternative ("alternative": {"name": "…", "grund": "…"}) – eine andere Karte für dieselbe Rolle, die selbst keine solche Regelzeile hat. „Nicht cutten“-Karten sind Simons Schlüsselkarten: als Cut nur nachrangig, wenn wirklich nichts Besseres da ist. Ohne neuen Grund schlägst du abgelehnte Karten nicht vor.)
 Notizen: ${d.notes || "–"}
 Power-Level: Ziel ${d.plWant || "nicht angegeben"}, aktuell eingeschätzt ${d.plNow || "nicht angegeben"}${b ? `\nBracket (berechnet): ${b.b} – Game Changers: ${b.gcs.join(", ") || "keine"}` : ""}
 Stand: ${st.inDeck} Karten im Deck, ${st.sb} Includes, ${st.mb} Cuts. Ziel-Build (Hauptliste + Includes, ohne Cuts): ${st.ziel} von ${targetOf(d)} Karten. Manakurve (ohne Länder): ${curve}
@@ -2040,6 +2042,23 @@ function rejNote(d, kind, x) {
   const z = aiRejOf(d, kind, x.name); if (!z) return "";
   const alt = x.alternative?.name ? `<div class="muted">Alternative: <b>${esc(x.alternative.name)}</b>${x.alternative.grund ? " – " + esc(x.alternative.grund) : ""}</div>` : `<div class="muted">Alternative: keine genannt</div>`;
   return `<div class="rejnote"><b>Früher abgelehnt</b>${z.why ? " – dein Grund: " + esc(z.why) : ""}</div>${alt}`;
+}
+// Schlüsselkarte = Regelzeile „• Nicht cutten: Karte – Grund“: die KI schlägt sie nur nachrangig und mit Alternative als Cut vor.
+function keyHtml(d, n, ed) {
+  if (isBasic(n)) return "";
+  const z = aiRejOf(d, "cut", n);
+  return `<div class="line keyline">${z ? `<span class="keyflag">★ Schlüsselkarte</span><span class="muted">${esc(z.why || "")}</span>` : ""}${ed ? `<button class="btn small" data-act="keycard" title="${z ? "Schutz aufheben" : "Die KI soll diese Karte nicht als Cut vorschlagen – höchstens mit Hinweis und Alternative"}">${z ? "Kein Schlüssel mehr" : "★ Als Schlüsselkarte markieren"}</button>` : ""}</div>`;
+}
+async function toggleKeyCard(id, n) {
+  const d = decks[id]; if (!d) return;
+  const cur = String((ai.id === id ? ai.rules : null) ?? d.aiRules ?? "");
+  const re = /^\s*[•\-*]?\s*Nicht cutten\s*:\s*(.+?)(?:\s+[–-]\s+.*)?$/i, k = front(n);
+  const had = cur.split("\n").some(l => { const m = l.match(re); return m && front(m[1].trim()) === k; });
+  const rules = had ? cur.split("\n").filter(l => { const m = l.match(re); return !(m && front(m[1].trim()) === k); }).join("\n").trim()
+    : (cur.trim() ? cur.trim() + "\n" : "") + `• Nicht cutten: ${n} – Schlüsselkarte`;
+  if (ai.id === id) { ai.rules = rules; const ta = $("#airules"); if (ta) ta.value = rules; }
+  await saveDeck(id, { ...d, aiRules: rules }, had ? `Schlüsselkarte aufgehoben: ${n}` : `Schlüsselkarte: ${n}`, had ? `${n} ist keine Schlüsselkarte mehr` : `${n} ist Schlüsselkarte – die KI schlägt sie nur noch mit Hinweis und Alternative als Cut vor`, true);
+  renderModal(); render();
 }
 function aiNoSet(d) {
   const out = { cut: new Set(), inc: new Set() };
@@ -3097,6 +3116,7 @@ document.addEventListener("click", async e => {
     const st = b.dataset.st, piece = splitOff(sec, ci, k); setSt(piece, st, sec.name); mergeSec(sec);
     await saveDeck(id, n, `${c.n}: ${STLABEL[st]}`, `${q0 > 1 ? k + "× " : ""}${c.n}: ${STLABEL[st]}`); return;
   }
+  if (a === "keycard" && modalRef?.kind === "deck") { const c = decks[modalRef.id]?.sections[modalRef.si]?.cards[modalRef.ci]; if (c) toggleKeyCard(modalRef.id, c.n); return; }
   if (a === "quickorig" || a === "tomain" || a === "tocut") {
     const want = a === "quickorig" ? "o" : b.dataset.st;
     if (a === "quickorig" && sec.name !== "SIDEBOARD") { const piece = splitOff(sec, ci, k); setSt(piece, "o", sec.name); mergeSec(sec); closeModal(); await saveDeck(id, n, `${c.n}: Original`, `${k}× ${c.n} als Original eingesetzt`); return; }

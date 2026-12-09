@@ -2,11 +2,15 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 09.12.2026, Version 45 „Abgelehnte Karten: erneut mit Hinweis“).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 10.12.2026, Version 46 „Schlüsselkarten“).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`, `cards`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Schlüsselkarten (Version 46)
+
+Im Kartenblatt einer Deckkarte gibt es „★ Als Schlüsselkarte markieren“. Das schreibt die Regelzeile „• Nicht cutten: Karte – Schlüsselkarte“ in die Deckregeln (Begründung dort anpassbar); „Kein Schlüssel mehr“ nimmt sie wieder heraus. Die KI schlägt Schlüsselkarten nur nachrangig als Cut vor, dann mit „Früher abgelehnt“-Hinweis und einer Alternative, die selbst keine solche Regel hat (gleiche Logik wie Version 45).
 
 ## Abgelehnte Karten dürfen wiederkommen (Version 45)
 

@@ -81,6 +81,7 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 
 - Pflicht: Lurrus ist Companion – jede bleibende Karte (Kreatur, Artefakt, Verzauberung, Planeswalker) hat MV ≤ 2. Länder, Spontanzauber und Hexereien sind frei.
 - Kein Token-Deck: keine Token-Verdoppler, Token nur als Nebeneffekt (Abgrenzung zu Prossh).
+- Nicht cutten: Kami of False Hope – Schlüsselkarte: mit Lurrus jede Runde ein Nebel.
 
 ### Iname
 
@@ -317,7 +318,10 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 - Farben kommen nur von den Myr: keine Farbländer und nichts, was Länder farbiges Mana erzeugen lässt (z. B. Chromatic Lantern). Farblose Länder (Wastes, Urza-Länder, Darksteel Citadel) sind okay.
 - Bedarf: 3-Drops und vor allem 4- und 5-Drops; Rückholung für Urtet und gestorbene Myr; früher Kartennachzug; etwas farbloses Removal.
 - Sammlung ist kein Maßstab mehr: Die passenden freien Karten sind ausgeschöpft. Vorschläge nach Stärke und Synergie, Zukauf ist normal.
-- Regelbruch erlaubt: Ist eine Karte wirklich stark und die Synergie klar, darf sie vorgeschlagen werden, auch wenn sie einer Regel widerspricht (z. B. ein Tutor, der Myr sucht). Mit Begründung.
+- Regelbruch erlaubt: Ist eine Karte wirklich stark und die Synergie klar, darf sie vorgeschlagen werden, auch wenn sie einer Regel widerspricht. Mit Begründung.
+- Möglichst keine Bibliothekssuche und keine Tutoren: Die Optionen sollen auf der Hand und auf dem Spielfeld liegen, Einsteiger sollen das Deck nicht kennen müssen.
+- Farblose Identität ist wichtig: Farben gibt es nur über die Myr für Urtets WUBRG-Finale, keine farbigen Karten.
+- Gewünscht: mehr Myr, die jede Farbe machen, damit das Urtet-Finale sicher kommt.
 - Power-Level: Der Aufbau bleibt fair und auf Burn-Niveau. Steht die Maschine, darf es hart abgehen (auch zwei Myr Galvanizer), aber die anderen Decks müssen sie mit ihren Antworten noch stoppen können.
 - Eine legendäre Kreatur als Mittelpunkt (Urtet) und eine große Bombe als Finale (Myr Battlesphere).
 - Karten sollen sich weitgehend selbst erklären.
@@ -327,6 +331,9 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 - Nicht vorschlagen: Sol Ring – zu stark.
 - Nicht vorschlagen: Mind's Eye – zu teuer für Kartennachzug, der soll früher kommen.
 - Nicht cutten: Howling Mine – Carddraw
+- Nicht cutten: Endless Atlas – Kartenvorteil, das Deck hat sonst wenig Kartennachzug.
+- Nicht cutten: Symmetry Matrix – Kartenvorteil, das Deck hat sonst wenig Kartennachzug.
+- Nicht vorschlagen: Pyre of Heroes – Tutor, zu viel Suchen in der Bibliothek für Einsteiger.
 
 ### Mono black Zombies
 
