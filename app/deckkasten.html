@@ -1886,7 +1886,7 @@ function radarLine(id) {
 
 /* ---------- KI-Werkstatt ---------- */
 const AI_ENV = "env_01AsoVXzzy19mCkM895RQdhY", AI_REPO = "https://github.com/simonquerfurth-afk/mtg", APP_URL = "https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C";
-let ai = { open: false, id: null, busy: false, err: "", text: "", prog: "", idea: { name: "", statt: "", why: "" }, ideaBusy: false, ideaErr: "", res: null, saved: null, unsub: null, focus: "", collFirst: true, done: new Set(), deepMsg: "", goal: null, rules: null, talkLocal: {}, drafts: {}, talkBusy: false, talkKey: "", talkLive: "", talkErr: "" };
+let ai = { open: false, id: null, busy: false, err: "", text: "", prog: "", idea: { name: "", statt: "", why: "" }, ideaBusy: false, ideaErr: "", res: null, saved: null, unsub: null, focus: "", collFirst: false, done: new Set(), deepMsg: "", goal: null, rules: null, talkLocal: {}, drafts: {}, talkBusy: false, talkKey: "", talkLive: "", talkErr: "" };
 let sampleFn, mcpNs;
 function closeAi() { ai.open = false; try { ai.unsub?.(); } catch (e) {} ai.unsub = null; ai.id = null; const el = $("#aipanel"); if (el) el.innerHTML = ""; document.body.classList.remove("aiopen"); }
 function openAi() {
@@ -1897,12 +1897,12 @@ function openAi() {
 const RULES = `Simons Deckbau-Regeln (unbedingt beachten):
 - Strategie und deckeigene Regeln haben Vorrang vor diesen allgemeinen Regeln.
 - Cuts nur vorschlagen, wenn der Ziel-Build (Hauptliste + Includes, ohne Cuts) die Zielgröße bereits erreicht oder überschreitet; sonst füllen Includes zuerst die freien Plätze. Jeder Vorschlag mit Begründung.
-- Zuerst freie Originale aus Simons Sammlung, danach Kaufkarten (mit grobem Preis).
+- Die beste Karte für das Deck zählt, auch wenn sie gekauft werden muss (grober Preis angeben). Freie Originale aus der Sammlung werden nicht bevorzugt – außer die Deckregeln sagen es ausdrücklich (z. B. Binder-Decks).
 - Power-Level-Ziel des Decks einhalten; keine Game Changer über das Ziel hinaus.
 - Ungewöhnliche, interaktive Konzepte mit relevanten Entscheidungen bevorzugen, keine monotonen Strategien. Jedes Deck braucht eine eigene Identität.
-- Vorhandene Karten sinnvoll nutzen, Budget ist wichtig, darf aber für ein besseres Konzept flexibel sein. Teure Einzelkarten können als Proxy laufen.
+- Budget ist flexibel; teure Einzelkarten können als Proxy laufen.
 - Land Destruction nur gezielt und strategisch begründet.
-- Reiner Ramp muss mit 2 Mana in Runde 2 kommen (Ausnahme: Ramp-Decks und 2-Mana-Commander). Keine reinen 3-Mana-Manasteine; 3-Mana-Artefakte nur mit eigenem starkem Effekt.
+- Ramp für 2 Mana (in Runde 2) ist klar bevorzugt; teurerer Ramp nur mit guter Synergie oder eigenem starkem Effekt (Ramp-Decks dürfen mehr). Bei 2- und 3-Mana-Commandern ist 1-Mana-Ramp noch besser, damit der Commander eine Runde früher kommt.
 - Sol Ring nicht vorschlagen (in der Spielgruppe entfernt); in Precons und Geschenken (Disa, Ms. Bumbleflower, Talrand) bleibt er drin.
 - Nicht zu viel Bibliothek-Durchsuchen; Tutoren sind ok, aber nicht in Einsteigerdecks.
 - Universes-Beyond-Karten eher nicht, verschiedene Fremdwelten nicht mischen.
@@ -2120,7 +2120,7 @@ So gehst du vor:
 - Ermittle den korrekten englischen Kartennamen, auch wenn Simon einen deutschen oder ungenauen Namen nennt. Prüfe den Kartentext genau${withTools ? " (Werkzeug karteninfo; es kennt den kompletten Kartenbestand inklusive der neuesten Sets – kennst du die Karte selbst nicht, schlag sie dort nach, bei unsicherer Schreibweise mit kartensuche nach Namensteilen)" : ""} und erfinde keine Regeltexte.
 - Bewerte: Passung zur Strategie und zu Simons Deckregeln, Rolle im Deck, Manakurve, Synergien mit Karten, die schon im Deck sind, Power-Level-Ziel und Game Changer, Farbidentität und Singleton (bei Commander), Budget, und ob Simon die Karte frei in der Sammlung hat.
 - Nennt Simon keinen Tausch und ist der Ziel-Build schon auf Zielgröße, schlag eine passende Karte aus der Hauptliste vor, die dafür rausgehen könnte. Liegt der Ziel-Build darunter, füllt die Karte einen freien Platz.
-- Nenne bis zu zwei Alternativen, falls es bessere oder günstigere Karten mit derselben Rolle gibt – bevorzugt freie Karten aus Simons Sammlung${withTools ? " (Werkzeug freie_karten), sonst aus dem kompletten Kartenbestand (Werkzeug kartensuche)" : ""}.
+- Nenne bis zu zwei Alternativen, falls es bessere oder günstigere Karten mit derselben Rolle gibt – die beste Karte zählt, freie Karten aus Simons Sammlung sind nur ein Bonus${withTools ? " (Werkzeug freie_karten), sonst aus dem kompletten Kartenbestand (Werkzeug kartensuche)" : ""}.
 
 ${deckBrief(d)}
 
@@ -2204,7 +2204,7 @@ function deepPrompt(d, id) {
    - Gatherer (gatherer.wizards.com) für Regeltexte und Rulings bei Unsicherheit.
    - Nur bei Commander-Decks: EDHREC (edhrec.com bzw. json.edhrec.com) – die Seite des Commanders UND die Themen-Unterseite, die zur Strategie passt (nicht einfach die Top-Karten nehmen), Budget-Unterseiten berücksichtigen; Commander Spellbook (backend.commanderspellbook.com/find-my-combos) – Kombos mit Karten im Deck und Kombos, denen nur 1 Karte fehlt.
    - Nichts erneut vorschlagen, was in ai/${id} schon als erledigt (handled) markiert ist. Karten, die in den Regeln als „Nicht vorschlagen“/„Nicht cutten“ stehen, nur dann, wenn Simons damaliger Grund nicht mehr greift – dann mit "wieder": true, Hinweis im Grund und immer mit "alternative": {"name","grund","bild"} (andere Karte für dieselbe Rolle).
-4. Simons deck-spezifische Regeln (siehe Kurzfassung unten) haben Vorrang. Erstelle Vorschläge: 4–15 Includes (freie Sammlungskarten bevorzugt, sonst Kauf) und Cuts nur, soweit der Ziel-Build die Zielgröße erreicht oder überschreitet (sonst füllen Includes zuerst freie Plätze), Kombos, Power-Level-Schätzung (1–10) und Bracket (offizielles System inkl. Game Changers). Deckziel, Power-Level-Ziel und Simons Regeln beachten. Kartentexte prüfen.
+4. Simons deck-spezifische Regeln (siehe Kurzfassung unten) haben Vorrang. Erstelle Vorschläge: 4–15 Includes (die beste Karte zählt, Zukauf ist normal; Sammlung nur, wo die Deckregeln es verlangen) und Cuts nur, soweit der Ziel-Build die Zielgröße erreicht oder überschreitet (sonst füllen Includes zuerst freie Plätze), Kombos, Power-Level-Schätzung (1–10) und Bracket (offizielles System inkl. Game Changers). Deckziel, Power-Level-Ziel und Simons Regeln beachten. Kartentexte prüfen.
 5. Schreibe das Ergebnis mit ArtifactData in das Dokument ai/${id} als Feld "deep" (vorher get; existiert es, "update" mit if_version, sonst "set"). Format von deep:
    {"at":"ISO-Zeit","analyse":"…","powerlevel":{"schaetzung":6,"bracket":3,"begruendung":"…"},"cuts":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","bild":"Scryfall-Bild-URL","grund":"…"}],"includes":[{"name":"…","typ":"Typzeile englisch","mana":"{…}","text":"Oracle-Text gekürzt (max. 220 Zeichen)","bild":"Scryfall-Bild-URL (image_uris.normal, bei doppelseitigen Karten card_faces[0].image_uris.normal)","grund":"…","quelle":"Sammlung|Kauf","ersetzt":"optional"}],"combos":[{"karten":["…"],"ergebnis":"…","fehlt":["…"]}],"quellen":["URLs"]}
    Jeder Include und jeder Cut bekommt das Feld "bild" (Scryfall-API /cards/named?exact=…, Bild-URL von cards.scryfall.io), damit die App das Kartenbild direkt zeigt.
@@ -2259,6 +2259,33 @@ async function aiManage() {
   if (st !== "denied") { ai.err = ""; ai.deepHelp = ""; renderAi(); toast("Freigabe geändert – jetzt nochmal „Tiefenrecherche“ antippen."); }
 }
 function ownBadge(n) { const f = freeOrig(n), o = owned(n); return f ? `<span class="flag o">${f}× frei</span>` : o ? `<span class="flag foil">besessen, verbaut</span>` : `<span class="flag foil">Kauf</span>`; }
+// Schlüsselkarten-Vorschläge (Version 47): ai/<deck-id>.keys = { at, cards: [{ name, grund, bild }] }.
+// Bestätigen schreibt „• Nicht cutten: Karte – Grund“ in die Deckregeln (wie ★ im Kartenblatt), Ablehnen merkt handled["keys:no:<Name>"].
+function keysHtml(d, r) {
+  const isKey = n => !!aiRejOf(d, "cut", n), no = n => !!ai.saved?.handled?.["keys:no:" + n] || ai.done.has("keys:no:" + n);
+  const inDeck = n => d.sections.some(s => s.name !== "MAYBEBOARD" && s.cards.some(c => front(c.n) === front(n)));
+  const open = r.cards.filter(x => !isKey(x.name) && !no(x.name)), ok = r.cards.filter(x => isKey(x.name)), rej = r.cards.filter(x => !isKey(x.name) && no(x.name));
+  const thumb = x => { const style = spriteStyle({ n: x.name, q: 1 }, ai.id), web = style ? "" : aiImg(x); return `<span class="aith ${style || web ? "" : "noimg"}" ${style ? `style="${style}"` : ""}>${style ? "" : web ? webImgTag(web, x.name) : "Karte"}</span>`; };
+  const li = (x, acts) => { const ci = aiCardInfo(x); return `<li class="aisug">${thumb(x)}<div style="min-width:0"><b>${esc(x.name)}</b>${inDeck(x.name) ? "" : `<span class="muted"> · noch nicht im Deck</span>`}<div class="aityp">${esc(ci.typ || "")}${ci.mana ? " · " + esc(ci.mana.split(" // ")[0]) : ""}</div><div class="muted">${esc(x.grund || "")}</div></div><span class="aibtns">${acts}</span></li>`; };
+  let h = r.analyse ? `<p class="aitext">${esc(r.analyse)}</p>` : "";
+  if (open.length) h += `${canWrite && open.length > 1 ? `<div class="line"><button class="btn small primary" data-aiadd="keyall" data-name="*">★ Alle ${open.length} bestätigen</button></div>` : ""}<ul class="ailist">${open.map(x => li(x, canWrite ? `<button class="btn small primary" data-aiadd="keyok" data-name="${esc(x.name)}">★ Bestätigen</button><button class="btn small" data-aiadd="keyno" data-name="${esc(x.name)}">Ablehnen</button>` : "")).join("")}</ul>`;
+  else h += `<p class="hint">Alle vorgeschlagenen Schlüsselkarten sind entschieden.</p>`;
+  h += `<p class="hint">Bestätigte Schlüsselkarten stehen als „Nicht cutten“ in den Regeln dieses Decks; die KI schlägt sie dann nur noch nachrangig mit Hinweis und Alternative als Cut vor. Aufheben geht im Kartenblatt („Kein Schlüssel mehr“).</p>`;
+  if (ok.length) h += `<details class="aidone"><summary>Bestätigt (${ok.length})</summary><ul>${ok.map(x => `<li><span><b>★ ${esc(x.name)}</b></span></li>`).join("")}</ul></details>`;
+  if (rej.length) h += `<details class="aidone"><summary>Abgelehnt (${rej.length})</summary><ul>${rej.map(x => `<li><span><b>${esc(x.name)}</b></span>${canWrite ? `<button class="btn small" data-aiadd="keyundo" data-name="${esc(x.name)}">Wieder in die Liste</button>` : ""}</li>`).join("")}</ul></details>`;
+  return h;
+}
+async function keysApply(kind, name) {
+  aiReadDrafts(); const id = ai.id, d = decks[id], r = ai.saved?.keys; if (!d || !r) return;
+  if (kind === "keyno" || kind === "keyundo") { const on = kind === "keyno"; if (on) ai.done.add("keys:no:" + name); else ai.done.delete("keys:no:" + name); await aiMark("keys", "no", name, on); return renderAi(); }
+  const list = (kind === "keyall" ? r.cards : r.cards.filter(x => x.name === name)).filter(x => !aiRejOf(d, "cut", x.name) && !ai.saved?.handled?.["keys:no:" + x.name]);
+  if (!list.length) return;
+  const cur = String((ai.rules ?? d.aiRules) || "").trim(), add = list.map(x => `• Nicht cutten: ${x.name} – ${String(x.grund || "Schlüsselkarte").replace(/\s+/g, " ").trim()}`);
+  const rules = (cur ? cur + "\n" : "") + add.join("\n");
+  ai.rules = rules; const ta = $("#airules"); if (ta) ta.value = rules;
+  await saveDeck(id, { ...d, goal: (ai.goal ?? d.goal ?? "").trim(), aiRules: rules }, list.length > 1 ? `Schlüsselkarten bestätigt (${list.length})` : `Schlüsselkarte: ${list[0].name}`, list.length > 1 ? `${list.length} Schlüsselkarten bestätigt` : `${list[0].name} ist Schlüsselkarte`, true);
+  render(); renderAi();
+}
 function aiResultHtml(r, src) {
   if (!r) return "";
   const d = decks[ai.id], inDeck = n => d && d.sections.some(s => s.cards.some(c => front(c.n) === front(n)));
@@ -2310,6 +2337,7 @@ async function aiUnreject(kind, name) {
 async function aiApply(b) {
   const kind = b.dataset.aiadd, name = b.dataset.name, id = ai.id, d = decks[id]; if (!d) return;
   if (kind === "unrej") return aiUnreject(b.dataset.kind, name);
+  if (/^key(ok|no|all|undo)$/.test(kind)) return keysApply(kind, name);
   if (kind === "owndel") { const own = (ai.saved?.own || []).filter(x => x.name !== name); ai.saved = { ...(ai.saved || {}), own }; renderAi(); return write(() => db.doc("ai/" + id).set({ ...(ai.saved || {}), own })); }
   if (kind === "unhandle") { ai.done.delete(b.dataset.src + ":" + b.dataset.kind + ":" + name); await aiMark(b.dataset.src, b.dataset.kind, name, false); return renderAi(); }
   if (kind === "rej") { aiReadDrafts(); ai.rej = { kind: b.dataset.kind, name, src: b.dataset.src }; ai.rejWhy = ai.lastWhy || ""; renderAi(); setTimeout(() => { const w = $("#airej"); if (w) { w.focus(); w.select(); } }, 0); return; }
@@ -2351,6 +2379,7 @@ function renderAi() {
         ${ai.deepHelp === "copy" ? `<div class="aibox"><b>So geht es trotzdem</b><span class="muted">Auftrag kopieren, auf claude.ai/code eine neue Sitzung mit dem Repo <b>mtg</b> starten und den Text einfügen. Das Ergebnis erscheint danach automatisch hier.</span><div class="line"><button class="btn small primary" data-act="aicopydeep">Auftrag kopieren</button><a class="btn small" href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code öffnen</a></div></div>` : ""}
         ${ai.deepMsg ? `<p class="hint">${esc(ai.deepMsg)}</p>` : ""}
       </section>
+      ${sv.keys?.cards?.length ? `<section class="aires"><h2>Schlüsselkarten <span class="muted">${esc(when(sv.keys.at))}</span></h2>${keysHtml(d, sv.keys)}</section>` : ""}
       ${quick ? `<section class="aires"><h2>Vorschläge <span class="muted">${(quick.includes?.length || quick.cuts?.length) ? "schnell & aus dem Gespräch · " : ""}${esc(when(quick.at) || "gerade eben")}</span></h2>${aiResultHtml(quick, "quick")}</section>` : ""}
       ${sv.radar ? `<section class="aires"><h2>Neuerscheinungen <span class="muted">${(sv.radar.sets || []).slice(0, 3).map(esc).join(", ")}${sv.radar.sets?.length ? " · " : ""}${esc(when(sv.radar.at))}</span></h2>${aiResultHtml(sv.radar, "radar")}</section>` : ""}
       ${deep ? `<section class="aires"><h2>Tiefenrecherche <span class="muted">${esc(when(deep.at))}</span></h2>${aiResultHtml(deep, "deep")}</section>` : ds?.status === "läuft" ? `<p class="hint">Tiefenrecherche läuft seit ${esc(when(ds.at))}${ds.session ? ` · <a href="https://claude.ai/code/${esc(ds.session)}" target="_blank" rel="noopener">Sitzung ansehen</a>` : ""}</p>` : ""}
@@ -2386,11 +2415,11 @@ function chatContext(d, withTools) {
   const q = ai.res || ai.saved?.quick || {}, listed = [...(q.includes || []).map(x => x.name), ...(q.cuts || []).map(x => "Cut: " + x.name)];
   return `Du bist Simons MtG-Deckbau-Berater in seiner Deckkasten-App und sprichst frei mit ihm über das Deck „${d.name}“. Antworte auf Deutsch (Kartennamen englisch), im Gesprächston, konkret und ehrlich – so lang wie nötig, meist kurz. Keine Tabellen, kein JSON im Fließtext.
 Wenn Simon nach Karten fragt (z. B. Removal, Kartenvorteil, Ramp, Schutz) oder du Karten empfiehlst, nenne konkrete Karten mit kurzer Begründung und lege JEDE davon in seine Vorschlagsliste (art "include"). Karten, die rausgehen könnten, ebenso (art "cut", nur Karten aus der Hauptliste, nie den Commander). Bringt Simon selbst eine Karte ins Gespräch, schätze sie ehrlich ein und lege sie mit quelle "Simons Idee" und deinem Urteil in die Liste. Geht es nur ums Besprechen (Strategie, Regeln, Kurve, Spielweise), lege nichts an.
-${withTools ? "Für die Liste nutzt du das Werkzeug „vorschlag“ (einmal pro Karte). Freie Karten aus Simons Sammlung findest du mit „freie_karten“, Kartentexte mit „karteninfo“, den kompletten Kartenbestand (auch neueste Sets) mit „kartensuche“ – bevorzuge freie Sammlungskarten, suche breit statt immer dieselben Standardkarten zu nennen, und prüfe Kartentexte, statt sie zu erfinden. Kennst du eine Karte nicht, die Simon nennt, schlage sie mit karteninfo nach, statt zu sagen, du kennst sie nicht. Schlägst du eine früher abgelehnte Karte erneut vor, setze wieder: true und gib immer eine alternative mit." : `Für die Liste hängst du ganz am Ende deiner Antwort einen Block an (Simon sieht ihn nicht, die App liest ihn aus):
+${withTools ? "Für die Liste nutzt du das Werkzeug „vorschlag“ (einmal pro Karte). Freie Karten aus Simons Sammlung findest du mit „freie_karten“, Kartentexte mit „karteninfo“, den kompletten Kartenbestand (auch neueste Sets) mit „kartensuche“ – die beste Karte zählt (Zukauf ist normal), suche breit statt immer dieselben Standardkarten zu nennen, und prüfe Kartentexte, statt sie zu erfinden. Kennst du eine Karte nicht, die Simon nennt, schlage sie mit karteninfo nach, statt zu sagen, du kennst sie nicht. Schlägst du eine früher abgelehnte Karte erneut vor, setze wieder: true und gib immer eine alternative mit." : `Für die Liste hängst du ganz am Ende deiner Antwort einen Block an (Simon sieht ihn nicht, die App liest ihn aus):
 \`\`\`vorschlaege
 [{"art":"include","name":"englischer Kartenname","grund":"1–2 Sätze","ersetzt":"optional","quelle":"KI","urteil":"nur bei Simons Ideen","wieder":"nur bei früher abgelehnten Karten: true","alternative":{"name":"nur bei wieder","grund":"…"}}]
 \`\`\`
-Ohne konkrete Karten keinen Block. Bevorzuge Karten, die Simon frei in der Sammlung hat, und erfinde keine Kartentexte.`}
+Ohne konkrete Karten keinen Block. Die beste Karte zählt (Zukauf ist normal), und erfinde keine Kartentexte.`}
 Cuts nur vorschlagen, wenn der Ziel-Build die Zielgröße erreicht oder überschreitet; sonst füllen Includes freie Plätze. Karten, die schon in der Liste stehen, nicht erneut anlegen.
 ${RULES}
 Steht schon in der Vorschlagsliste: ${listed.join(", ") || "nichts"}

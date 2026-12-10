@@ -2,11 +2,17 @@
 
 App: https://claude.ai/artifact/MrbWgis5GfkcJ3NL5xM86C (Hauptquelle; diese Dateien sind nur Sicherungen).
 
-- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 10.12.2026, Version 46 „Schlüsselkarten“).
+- `deckkasten.html` – vollständiges HTML der veröffentlichten Seite (Stand 10.12.2026, Version 47 „Schlüsselkarten in der Werkstatt“).
 - `tools/anleitung.md` – Anleitung für den Abgleich (liegt auch im Artifact unter `tools/anleitung.md`).
 - `tools/sync.py` – Abgleich-Skript (im Artifact als `tools/sync.py.txt`): Bilder, Cardmarket-Preise, Editionen (`prints`), Kartentexte (`oracle`), Funktions-Tags; außerdem `backup` für die Repo-Sicherung.
 
 Die Datenbank (Collections `decks`, `collection`, `cardinfo`, `oracle`, `prints`, `images`, `imports`, `ai`, `cards`) liegt nicht hier, sondern im Artifact (`ArtifactData`).
+
+## Schlüsselkarten in der Werkstatt (Version 47)
+
+Neuer Abschnitt „Schlüsselkarten“ oben in der KI-Werkstatt. Quelle: `ai/<deck-id>.keys` = `{ at, analyse?, cards: [{ name, grund, bild }] }` (bis 10 Karten je Deck, `bild` wie bei `deep`). „★ Bestätigen“ (oder „Alle bestätigen“) schreibt je Karte „• Nicht cutten: Karte – Grund“ in die Deckregeln, genau wie ★ im Kartenblatt; „Ablehnen“ merkt `handled["keys:no:<Name>"]` („Wieder in die Liste“ nimmt das zurück). Bereits markierte Karten erscheinen unter „Bestätigt“.
+
+Allgemeine KI-Regeln ab 10.12.2026: Die beste Karte zählt, Zukauf ist normal; freie Sammlungskarten werden nicht mehr bevorzugt (Häkchen „Sammlung bevorzugen“ standardmäßig aus), außer die Deckregeln verlangen es (Kykar, Tinybones). Ramp: 2 Mana klar bevorzugt, teurer nur mit Synergie oder starkem Eigeneffekt; bei 2- und 3-Mana-Commandern ist 1-Mana-Ramp noch besser.
 
 ## Schlüsselkarten (Version 46)
 

@@ -10,19 +10,19 @@ Sprache: Deutsch. Karten immer auf Englisch (Name, Regeltext, Sprache), auch wen
 
 ## Änderungen
 - Beschlossene Deckänderungen direkt in der App eintragen (vorher lesen, mit `if_version` schreiben), dann Repo-Sicherung aktualisieren und direkt auf `main` committen.
-- Kartenvorschläge kommen in die KI-Werkstatt (`ai/<deck-id>`, Feld `deep`, `deepState` = fertig), nicht nur in den Chat; jeder mit Feld `bild` (Scryfall `image_uris.normal`, doppelseitig `card_faces[0]`). Import-Stapel immer mit vollständigen `cands` inkl. Bild-URL (`sync.py enrich`). Danach immer den Abgleich laufen lassen (`app/tools/anleitung.md`), sonst fehlen die Bilder.
+- Kartenvorschläge kommen in die KI-Werkstatt (`ai/<deck-id>`, Feld `deep`, `deepState` = fertig; Schlüsselkarten im Feld `keys`, siehe `app/README.md`), nicht nur in den Chat; jeder mit Feld `bild` (Scryfall `image_uris.normal`, doppelseitig `card_faces[0]`). Import-Stapel immer mit vollständigen `cands` inkl. Bild-URL (`sync.py enrich`). Danach immer den Abgleich laufen lassen (`app/tools/anleitung.md`), sonst fehlen die Bilder.
 
 ## Vorschläge
 - Deckeigene Strategie und Regeln stehen in der App je Deck (Sicherung `notizen/deck-strategien.md`) und haben Vorrang.
 - Partien-Tagebuch (`games/<deck-id>`) einbeziehen: oft tote Karten sind Cut-Kandidaten.
 - Cuts nur, wenn das Deck seine Sollzahl erreicht hat; sonst freie Plätze füllen. Jeder Vorschlag mit Begründung.
-- Erst freie Originale aus der Sammlung, dann Zukauf mit groben Preisen.
+- Die beste Karte zählt, auch als Zukauf (mit groben Preisen). Freie Originale aus der Sammlung werden nicht bevorzugt – Ausnahme: Decks, deren Regeln das verlangen (Kykar/Erzfeind, Tinybones).
 - Power-Level-Ziel einhalten, keine Game Changer darüber hinaus.
 - Precons und Geschenke (Disa, Ms. Bumbleflower, Talrand) behalten Sol Ring und ihre DNA.
 
 ## Deckbau
 - Ungewöhnliche, interaktive Konzepte mit echten Entscheidungen; keine monotonen Strategien, jedes Deck mit eigener Identität.
-- Vorhandene Karten nutzen, aber kein Deck nur deshalb bauen. Budget zählt, ist aber für ein besseres Konzept flexibel.
+- Budget zählt, ist aber für ein besseres Konzept flexibel; vorhandene Karten sind kein Grund für eine Karte.
 - Land Destruction nur gezielt und begründet.
-- Reiner Ramp muss in Runde 2 kommen (2 Mana); Ausnahmen: Ramp-Decks (z. B. Arixmethes), 2-Mana-Commander, 3-Mana-Artefakte mit eigenem starkem Effekt (Cursed Mirror, Midnight Clock).
+- Ramp für 2 Mana (Runde 2) ist klar bevorzugt; teurer nur mit guter Synergie oder eigenem starkem Effekt (Cursed Mirror, Midnight Clock), Ramp-Decks (Arixmethes) dürfen mehr. Bei 2- und 3-Mana-Commandern (z. B. Kibo) ist 1-Mana-Ramp noch besser, damit der Commander eine Runde früher kommt.
 - Kartentexte und Interaktionen prüfen; bei Unsicherheit recherchieren statt annehmen.
