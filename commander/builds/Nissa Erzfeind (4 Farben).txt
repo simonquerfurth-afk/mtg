@@ -3,6 +3,7 @@
 // Ulamog, Emrakul und Kozilek lösen ihre Wirken-Effekte über Nissa nicht aus; Emrakul, the Aeons Torn ist gebannt.
 // Bracket 4 (Massenlandzerstörung).
 // Runde 2 (10.12.): Archon of Cruelty (schon in Disa) und Darksteel Colossus raus, Avacyn, Angel of Horror und Darksteel Angel rein; Tsabo's Web → Shark Typhoon. Grand Arbiter und Drannith bleiben bewusst draußen.
+// Runde 3 (10.12.): Noetic Scales (schickt eigene Bomben zurück), Opposition (zu wenige Kreaturen zum Tappen), Head Games, Decree of Silence und Vanquish the Horde raus; Jin-Gitaxias, Core Augur, Sheoldred, Whispering One (Original steckt in K'rrik), Valgavoth, Terror Eater, Absolute Virtue und Gisela, Blade of Goldnight rein. Gandalf, Shadow's Foe nur als Option (zieht viele Karten, bringt aber keine zweite Kreatur pro Zug).
 
 [COMMANDER]
 1 Nissa, Leyline Tamer #fehlt
@@ -38,13 +39,13 @@
 1 Talisman of Dominance
 1 Talisman of Creativity
 1 Talisman of Progress
-1 Opposition (DMR) 62 #original
+1 Sheoldred, Whispering One
 1 Back to Basics (USG) 62 #original
 1 Blood Moon
 1 Static Orb
 1 Tangle Wire (NEM) 139 #original
 1 Damping Matrix (MRD) 161 #original
-1 Decree of Silence (SCG) 32 #original
+1 Absolute Virtue
 1 Manabarbs (6ED) 194 #original
 1 Oppression (USG) 143 #original
 1 Bottomless Pit (STH) 51 #original
@@ -63,7 +64,7 @@
 1 Smallpox
 1 Hymn to Tourach
 1 Mind Twist
-1 Head Games (ONS) 155 #original
+1 Valgavoth, Terror Eater
 1 Jester's Cap (DMR) 227 #original
 1 Liliana's Caress
 1 Megrim
@@ -74,7 +75,7 @@
 1 Underworld Dreams (8ED) 168 #original
 1 Avacyn, Angel of Hope
 1 It That Betrays #original
-1 Noetic Scales (USG) 304 #original
+1 Jin-Gitaxias, Core Augur
 1 Ulamog, the Infinite Gyre
 1 Avacyn, Angel of Horror
 1 Brainstorm (2XM) 44 #original
@@ -89,7 +90,7 @@
 1 Darksteel Angel
 1 Final Judgment (BOK) 4 #original
 1 Austere Command (LCC) 126 #original
-1 Vanquish the Horde (INR) 302 #original
+1 Gisela, Blade of Goldnight #original
 1 Forbid (EXO) 35 #original
 1 Hinder (2XM) 54 #original
 1 Rewind (M13) 65 #original
