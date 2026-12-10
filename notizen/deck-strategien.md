@@ -239,6 +239,20 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 - Rest in Peace darf rein, ist aber kein Muss.
 - Abgrenzung zu Zur (Pillow-Fort ohne harten Lock) und Tinybones (Hand-Lock).
 
+### Ramos Erzfeind (5 Farben)
+
+*Commander: Ramos, Dragon Engine · Power-Level-Ziel 7 · STATUS: BUILD – Vorschlag 10.12.2026 (Variante A zum Vergleich mit Kykar + Tinybones)*
+
+**Strategie:** Erzfeind in fünf Farben (Variante A: Kykar- und Tinybones-Idee in einem Deck). Ramos, Dragon Engine ist ein farbloser Drache, der mit jedem bunten Zauber wächst und einmal pro Zug WWUUBBRRGG liefert – auch nach Armageddon, Ruination oder Wildfire. Stax (Static Orb, Tangle Wire, Back to Basics, Blood Moon, Opposition) und Discard (Hymn, Mind Twist, Smallpox, Necrogen Mists, Bottomless Pit) leeren Tisch und Hände; The Rack, Megrim, Liliana's Caress, Waste Not, Painful Quandary und Underworld Dreams bestrafen das. Die Mana kommt bewusst aus Artefakten (Signets, Talismane, Ramos-Steine) und Standardländern, damit die eigene Landzerstörung und Blood Moon weniger wehtun.
+
+**Regeln für Vorschläge:**
+• Darf hart sperren (Erzfeind-Deck): Massenlandzerstörung, Stax, Discard und Tutoren sind erlaubt.
+• Zweck: Stax-, Discard- und Landzerstörungskarten aus der Sammlung verwenden – freie Originale zuerst, Kaufkarten nur für die Lücken.
+• Mana vor allem aus Artefakten und Standardländern; möglichst wenige Nicht-Standardländer (Blood Moon, Back to Basics, eigene Landzerstörung).
+• Mehrfarbige Zauber sind willkommen: Sie laden Ramos schneller auf.
+• Keine Karten, die Ramos selbst abschalten (z. B. Cursed Totem sperrt auch seine Mana-Fähigkeit).
+• Alternative zu Kykar (Variante B) und Tinybones – Simon entscheidet zwischen den Varianten.
+
 ### K’rrik fair
 
 **Power-Level:** Ziel 6

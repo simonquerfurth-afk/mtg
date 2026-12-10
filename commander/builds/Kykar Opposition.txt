@@ -3,9 +3,10 @@
 // Jeder Nichtkreatur-Zauber macht einen Flieger, jeder Flieger tappt mit Opposition ein Permanent
 // Harte Version: Massenlandzerstörung erlaubt, Tutoren erlaubt
 // Hauptliste = vorhanden (Binder); SIDEBOARD = kaufen; Kykar, Wind's Fury muss ebenfalls gekauft werden
+// Vorschlag 10.12.2026 (Variante B: getrennte Decks): 8 Kaufkarten gegen freie Originale getauscht – Render Silent→Hinder, Absorb→Rewind, Intangible Virtue→Tangle Wire, Rest in Peace→Dream Trawler, Swiftfoot Boots→Dungeon Geists, Coldsteel Heart→Cathar Commando, Icy Manipulator→Izzet Charm, 1 Island→Jwari Disruption; Swords to Plowshares ist ein freies Original. Alte Liste: commander/builds/Kykar Opposition.txt im Repo.
 
 [GEPLANTE INCLUDES]
-1 Absorb
+1 Rewind (M13) 65 #original
 1 Alms Collector (CMM) 10 #original
 1 Arcane Denial
 1 Arcane Signet (LCC) 299 #original
@@ -21,7 +22,7 @@
 1 Cast Out
 1 Castle Ardenvale
 1 Castle Vantress
-1 Coldsteel Heart
+1 Cathar Commando (FDN) 139 #original
 1 Council's Judgment
 1 Counterspell
 1 Cryptic Command
@@ -36,11 +37,11 @@
 1 Generous Gift
 1 Grand Arbiter Augustin IV
 1 Hokori, Dust Drinker
-1 Icy Manipulator
+1 Izzet Charm (2XM) 202 #original
 1 Idyllic Tutor
 1 Impending Disaster (ULG) 82 #original
-1 Intangible Virtue
-13 Island #original
+1 Tangle Wire (NEM) 139 #original
+12 Island #original
 1 Kismet
 1 Kykar, Wind's Fury
 1 Lavinia, Azorius Renegade
@@ -58,8 +59,8 @@
 11 Plains #original
 1 Ravages of War
 1 Read the Runes (ONS) 104 #original
-1 Render Silent
-1 Rest in Peace
+1 Hinder (2XM) 54 #original
+1 Dream Trawler (THB) 214 #original
 1 Rising Waters
 1 Ruination (STH) 95 #original
 1 Secure the Wastes
@@ -67,11 +68,12 @@
 1 Squelch (CHK) 92 #original
 1 Static Orb
 1 Supreme Verdict
-1 Swiftfoot Boots
-1 Swords to Plowshares
+1 Dungeon Geists (CMA) 39 #original
+1 Swords to Plowshares (40K) 190 #original
 1 Talisman of Conviction (WHO) 247 #original
 1 Talisman of Progress
 1 Teferi, Time Raveler
 1 Thirst for Discovery
 1 Wildfire (USG) 228 #original
 1 Windborn Muse (LGN) 28 #original
+1 Jwari Disruption // Jwari Ruins

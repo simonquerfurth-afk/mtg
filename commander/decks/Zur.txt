@@ -2,6 +2,7 @@
 1 Zur, Eternal Schemer (DMU) 228
 
 [DECK]
+1 Adarkar Wastes (EOC) 147
 1 Alseid of Life's Bounty (PLST) THB-1
 1 Arcane Denial (PLST) OTC-89 #proxy
 1 Arcane Sanctum (C18) 232
@@ -11,6 +12,7 @@
 1 Banishing Light (KHC) 19
 1 Banishment (CLB) 8
 1 Bojuka Bog (ONC) 145 #proxy
+1 Caves of Koilos (DMU) 244
 1 Choked Estuary (MKC) 254
 1 Cleansing Meditation (TOR) 3
 1 Command Tower (CMA) 245
@@ -21,6 +23,7 @@
 1 Dimir Signet (LCC) 302
 1 Doomwake Giant (CMM) 865
 1 Dovin's Veto (WAR) 193
+1 Estrid's Invocation (MH3) 269
 1 Exotic Orchard (MOC) 398
 1 Extinguish All Hope (CMM) 157
 1 Extravagant Replication (FDN) 154
@@ -72,15 +75,12 @@
 1 Zur the Enchanter (DMR) 206
 
 [GEPLANTE INCLUDES]
-1 Adarkar Wastes (DRC) 144
 1 Archon of Sun's Grace (SOC) 137
-1 Caves of Koilos (DMU) 244
 1 Clever Impersonator (C19) 82
 1 Court of Vantress (WOC) 22
 1 Enduring Curiosity (DSK) 388 *F*
 1 Enduring Tenacity (DSK) 390 *F*
 1 Entity Tracker (DSK) 53
-1 Estrid's Invocation (MH3) 269
 1 Hallowed Haunting (SPG) 64
 1 Mirror Room // Fractured Realm (DSK) 337
 1 Ondu Spiritdancer (DSC) 101

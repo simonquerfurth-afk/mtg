@@ -65,7 +65,7 @@
 1 Figure of Destiny (2X2) 213
 1 Filigree Familiar (CMR) 308
 1 Fireblade Charger (ZNR) 139
-1 Fleshbag Marauder (CM2) 64
+1 Fleshbag Marauder (ALA) 76
 1 Fleshtaker (INR) 235
 1 Forgotten Ancient (SOC) 267
 1 Foundry Inspector (CMM) 385
@@ -257,7 +257,7 @@
 1 Experimental Augury (EOC) 73
 1 Fact or Fiction (WOC) 90
 1 Fault Line (USG) 185
-1 Frantic Search (TDC) 153
+1 Frantic Search (PLST) UMA-57
 1 Go for the Throat (2X2) 76
 1 Growth Spiral (RNA) 178
 1 Inspiring Call (FDN) 226
@@ -270,7 +270,7 @@
 1 Minor Misstep (ONE) 64
 1 Negate (ORI) 65
 1 Oblation (C21) 97
-1 Path to Exile (SOC) 159
+1 Path to Exile (PLST) E02-3
 1 Prismari Command (SOC) 323
 1 Prizefight (SNC) 154
 1 Quandrix Command (SOC) 325

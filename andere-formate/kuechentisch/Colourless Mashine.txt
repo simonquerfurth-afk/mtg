@@ -9,38 +9,42 @@
 2 Leaden Myr (MRD) 191
 1 Lodestone Myr
 1 Myr Battlesphere (MOC) 366
-1 Myr Enforcer (MM2) 224
 1 Myr Galvanizer (SOM) 181
 1 Myr Matrix (DST) 132
-2 Myr Retriever (2XM) 277
+1 Myr retriever (CM2) 203
+1 Myr Retriever (2XM) 277
 1 Silver Myr (NEC) 158
 2 Spatial Contortion (CMM) 809
 1 Symmetry Matrix (BRO) 252
-7 Wastes (OGW) 184
-6 Wastes (OGW) 183
-4 Wastes (EOC) 191
+6 Wastes (OGW) 184
+5 Wastes (OGW) 183
+3 Wastes (EOC) 191
+1 Wastes (CMM) 1055
+1 Wastes (FIN) 309
 
 [GEPLANTE INCLUDES]
-2 Alloy Myr
+3 Alloy Myr
+1 Brittle Effigy
+1 Buried Ruin
+1 Door of Destinies
+1 Gathering Stone
 1 Gold Myr
+1 Heirloom Epic
+1 Herald's Horn
 1 Iron Myr
 2 Meteor Golem
 1 Myr Galvanizer
 1 Myr Propagator
+1 Myr Reservoir
 2 Myr Superion
+1 Myr Turbine
+1 Myr Welder
 2 Perilous Myr
 1 Silver Myr
+1 Transmogrifying Wand
 2 Urtet, Remnant of Memnarch
-1 Myr Reservoir
-1 Herald's Horn
-1 Myr Kinsmith
 1 Vanquisher's Banner
-1 Myr Turbine
-1 Urza's Mine
-1 Urza's Power Plant
-1 Urza's Tower
 
 [MAYBEBOARD]
-3 Palladium Myr (CMM) 967
-1 Lodestone Myr
-3 Wastes
+1 Myr Enforcer (MM2) 224
+1 Wastes (OGW) 184

@@ -1,0 +1,98 @@
+// STATUS: BUILD – Vorschlag 10.12.2026 zum Vergleich (Variante A). Nutzt dieselben Originale wie Kykar und Tinybones; die Umbauliste zeigt deshalb Konflikte, solange alle drei Decks bestehen. Löschen, wenn Variante B gewinnt.
+// Golos, Tireless Pilgrim wäre ebenfalls passend, ist aber im Commander gebannt.
+// Bracket 4 (Massenlandzerstörung).
+
+[COMMANDER]
+1 Ramos, Dragon Engine #fehlt
+
+[GEPLANTE INCLUDES]
+1 Command Tower
+1 Exotic Orchard
+1 Path of Ancestry (CLB) 907 #original
+1 Myriad Landscape (C19) 261 #original
+1 Terramorphic Expanse (40K) 301 #original
+1 Evolving Wilds (BLC) 302 #original
+1 Vesuva (V12) 14 #original
+1 Wizards' School (HML) 115 #original
+1 Urza's Mine (5ED) 427 #original
+1 Urza's Power Plant (5ED) 428 #original
+1 Urza's Tower (5ED) 429 #original
+1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263 #original
+1 Tainted Field (LCC) 356 #original
+4 Plains #original
+4 Island #original
+5 Swamp #original
+2 Mountain #original
+1 Forest #original
+1 Arcane Signet (BLC) 127 #original
+1 Azorius Signet (C18) 196 #original
+1 Orzhov Signet (C18) 213 #original
+1 Rakdos Signet (LCC) 311 #original
+1 Talisman of Conviction (CMM) 978 #original
+1 Talisman of Hierarchy (LCC) 315 #original
+1 Mind Stone
+1 Fellwar Stone
+1 Chromatic Lantern
+1 Eye of Ramos (MMQ) 294 #original
+1 Heart of Ramos (MMQ) 296 #original
+1 Tooth of Ramos (MMQ) 313 #original
+1 Opposition (DMR) 62 #original
+1 Back to Basics (USG) 62 #original
+1 Blood Moon
+1 Static Orb
+1 Tangle Wire (NEM) 139 #original
+1 Damping Matrix (MRD) 161 #original
+1 Decree of Silence (SCG) 32 #original
+1 Manabarbs (6ED) 194 #original
+1 Oppression (USG) 143 #original
+1 Bottomless Pit (STH) 51 #original
+1 Necrogen Mists (MRD) 69 #original
+1 Tsabo's Web (INV) 317 #original
+1 Portcullis (STH) 139 #original
+1 Uba Mask (CHK) 272 #original
+1 Grand Arbiter Augustin IV
+1 Drannith Magistrate
+1 Kismet
+1 Armageddon
+1 Ravages of War
+1 Ruination (STH) 95 #original
+1 Wildfire (USG) 228 #original
+1 Impending Disaster (ULG) 82 #original
+1 Smallpox
+1 Hymn to Tourach
+1 Mind Twist
+1 Head Games (ONS) 155 #original
+1 Jester's Cap (DMR) 227 #original
+1 Liliana's Caress
+1 Megrim
+1 Waste Not
+1 The Rack
+1 Painful Quandary
+1 Platinum Angel (MRD) 228 #original
+1 Underworld Dreams (8ED) 168 #original
+1 Dream Trawler (THB) 214 #original
+1 Tetravus (REN) 161 #original
+1 Noetic Scales (USG) 304 #original
+1 Windborn Muse (LGN) 28 #original
+1 Alms Collector (CMM) 10 #original
+1 Brainstorm (2XM) 44 #original
+1 Read the Runes (ONS) 104 #original
+1 Geth's Grimoire (DST) 123 #original
+1 Underworld Connections (RTR) 83 #original
+1 Arcanis the Omnipotent (C17) 80 #original
+1 Swords to Plowshares (40K) 190 #original
+1 Lightning Bolt (4ED) 208 #original
+1 Utter End (C21) 232 #original
+1 Terminate (ARB) 46 #original
+1 Putrefy (KHC) 91 #original
+1 Final Judgment (BOK) 4 #original
+1 Austere Command (LCC) 126 #original
+1 Vanquish the Horde (INR) 302 #original
+1 Forbid (EXO) 35 #original
+1 Hinder (2XM) 54 #original
+1 Rewind (M13) 65 #original
+1 Counterspell
+1 Diabolic Tutor (CMA) 54 #original
+1 Enlightened Tutor
+
+[MAYBEBOARD]

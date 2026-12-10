@@ -3,13 +3,13 @@
 
 [DECK]
 1 Akuta, Born of Ash (SOK) 61
-1 Attrition
+1 Attrition (UDS) 52
 1 Ayara, First of Locthwain
 1 Beseech the Queen (V16) 1 *F*
 1 Black Market Connections (ACR) 87 #proxy
 1 Bloodghast (ZEN) 83
 1 Bubbling Muck (UDS) 54
-1 Butcher of Malakir
+1 Butcher of Malakir (CLB) 741
 1 Cabal Coffers (TOR) 139
 1 Cabal Stronghold (DOM) 238
 1 Changeling Outcast (MH1) 82

@@ -3,6 +3,7 @@
 
 [DECK]
 1 Ancient Den (PLST) MRD-278
+1 Anim Pakal, Thousandth Moon (LCI) 300
 1 Arcane Signet (LCC) 299
 1 Basalt Monolith (LTC) 274
 1 Blinkmoth Nexus (EOS) 3
@@ -91,6 +92,5 @@
 1 Windcrag Siege (TDM) 392 *F*
 
 [GEPLANTE INCLUDES]
-1 Anim Pakal, Thousandth Moon (LCI) 300
 
 [MAYBEBOARD]

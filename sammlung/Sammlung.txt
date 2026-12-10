@@ -58,6 +58,7 @@
 1 Anger (AFC) 113 | Simson | en
 1 Anger (M3C) 208 *F* | Simson | en
 1 Angrath, the Flame-Chained (RIX) 152 | Simson | en
+1 Anim Pakal, Thousandth Moon (LCI) 300 | Simson | en
 2 Animate Dead (3ED) 93 | Simson | en
 1 Another Round (OTJ) 1 | Simson | en
 1 Anticipate (M20) 45 | Simson | en
@@ -226,6 +227,7 @@
 1 Boros Charm (fdn) 721 *F* | Simson | en
 1 Boros Garrison (IMA) 233 | Simson | en
 1 Boros Garrison (ONC) 146 | Simson | en
+1 Boros Signet (C15) 247 | Simson | en
 1 Boros Signet (RVR) 251 | Simson | en
 3 Bottomless Pit (STH) 51 | Simson | en
 1 Brago, King Eternal (EMA) 198 | Simson | en
@@ -626,6 +628,7 @@
 1 Exotic Orchard (M3C) 341 *F* | Simson | en
 1 Exotic Orchard (MIC) 173 | Simson | en
 1 Exotic Orchard (MOC) 398 | Simson | en
+1 Experimental Augury (EOC) 73 | Simson | en
 2 Experimental Augury (ONE) 49 | Simson | en
 1 Explore (DMC) 131 | Simson | en
 2 Expressive Iteration (STX) 186 | Simson | en
@@ -690,7 +693,7 @@
 1 Fisher's Talent (BLC) 36 | Simson | en
 1 Fist of Suns (5DN) 123 | Simson | en
 1 Flesh Reaver (DMR) 86 *F* | Simson | en
-1 Fleshbag Marauder (ALA) 76 | Simson | en
+2 Fleshbag Marauder (ALA) 76 | Simson | en
 1 Fleshbag Marauder (CM2) 64 | Simson | en
 1 Fleshbag Marauder (CN2) 136 | Simson | en
 1 Fleshtaker (MID) 222 | Simson | en
@@ -721,7 +724,7 @@
 1 Foundry Inspector (CMM) 385 | Simson | en
 1 Foundry Inspector (KLD) 215 | Simson | en
 1 Fractured Identity (WHO) 236 | Simson | en
-1 Frantic Search (PLST) UMA-57 | Simson | en
+2 Frantic Search (PLST) UMA-57 | Simson | en
 1 Frantic Search (ULG) 32 | Simson | en
 1 Frantic Search (WOC) 93 | Simson | en
 1 Freed from the Real (SOK) 38 | Simson | en
@@ -1234,6 +1237,7 @@
 1 Mishra's Foundry (BRO) 372 | Simson | en
 1 Mission Briefing (GRN) 44 | Simson | en
 2 Mistvault Bridge (MH2) 249 | Simson | en
+1 Misty Rainforest (ZEN) 220 | Simson | en
 1 Mite Overseer (ONE) 404 | Simson | en
 1 Mitotic Slime (NCC) 302 | Simson | en
 1 Modify Memory (CLB) 83 | Simson | en
@@ -1298,6 +1302,7 @@
 1 Myr Retriever (2XM) 277 *F* | Simson | en
 1 Myr Retriever (2XM) 277 | Simson | en
 1 Myr Retriever (CM2) 203 | Simson | en
+1 Myr Retriever (MRD) 215 | Simson | en
 1 Myr Turbine (MBS) 117 | Simson | en
 1 Myriad Landscape (C19) 261 | Simson | en
 2 Myriad Landscape (C21) 304 | Simson | en
@@ -1433,6 +1438,7 @@
 1 Path of Ancestry (M3C) 363 *F* | Simson | en
 1 Path to Exile (CMM) 49 | Simson | en
 1 Path to Exile (E02) 3 | Simson | en
+1 Path to Exile (MKC) 78 | Simson | en
 1 Path to Exile (ONC) 84 | Simson | en
 1 Patriar's Seal (CLB) 332 | Simson | en
 2 Pattern of Rebirth (UMA) 176 | Simson | en

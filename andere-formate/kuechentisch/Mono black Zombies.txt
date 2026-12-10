@@ -5,13 +5,13 @@
 1 Cemetery Recruitment (FDN) 517
 1 Corrupted Conviction
 1 Cryptbreaker (EMN) 86
-2 Fleshbag Marauder (ALA) 76
+2 Fleshbag Marauder (GNT) 29
 1 Grave Titan (DRC) 42
 1 Gray Merchant of Asphodel (THS) 89
 2 Jadar, Ghoulcaller of Nephalia (SOC) 217
 1 Nether Traitor (TSR) 127
 1 Oversold Cemetery (DMR) 428
-1 Phyrexian Plaguelord
+1 Phyrexian Plaguelord (J22) 123
 2 Putrid Goblin (MH1) 101
 1 Reassembling Skeleton (PLST) M19-116
 4 Shambling Ghast (AFR) 119
@@ -25,6 +25,7 @@
 2 Victimize (C14) 169
 
 [GEPLANTE INCLUDES]
+1 Gravecrawler
 
 [MAYBEBOARD]
 1 Cover of Darkness (ONS) 133
