@@ -239,19 +239,20 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 - Rest in Peace darf rein, ist aber kein Muss.
 - Abgrenzung zu Zur (Pillow-Fort ohne harten Lock) und Tinybones (Hand-Lock).
 
-### Ramos Erzfeind (5 Farben)
+### Jace Erzfeind (4 Farben)
 
-*Commander: Ramos, Dragon Engine · Power-Level-Ziel 7 · STATUS: BUILD – Vorschlag 10.12.2026 (Variante A zum Vergleich mit Kykar + Tinybones)*
+*Commander: Jace, Multiverse Architect · Power-Level-Ziel 7 · STATUS: BUILD – Vorschlag 10.12.2026 (Alternative zu Kykar, aus der Ramos-Variante umgebaut)*
 
-**Strategie:** Erzfeind in fünf Farben (Variante A: Kykar- und Tinybones-Idee in einem Deck). Ramos, Dragon Engine ist ein farbloser Drache, der mit jedem bunten Zauber wächst und einmal pro Zug WWUUBBRRGG liefert – auch nach Armageddon, Ruination oder Wildfire. Stax (Static Orb, Tangle Wire, Back to Basics, Blood Moon, Opposition) und Discard (Hymn, Mind Twist, Smallpox, Necrogen Mists, Bottomless Pit) leeren Tisch und Hände; The Rack, Megrim, Liliana's Caress, Waste Not, Painful Quandary und Underworld Dreams bestrafen das. Die Mana kommt bewusst aus Artefakten (Signets, Talismane, Ramos-Steine) und Standardländern, damit die eigene Landzerstörung und Blood Moon weniger wehtun.
+**Strategie:** Erzfeind in Breyas Farben (WUBR) mit Jace, Multiverse Architect als Commander. Jace ist die Karten-Engine: +1 zieht jede Runde zwei Karten und legt eine zurück, Oath of Teferi erlaubt das zweimal pro Zug. Gegner müssen 2 Mana zahlen, um ihn anzugreifen; Ghostly Prison, Propaganda und Windborn Muse schützen ihn zusätzlich. Stax (Static Orb, Tangle Wire, Back to Basics, Blood Moon, Opposition), Massenlandzerstörung (Armageddon, Ravages of War, Ruination, Wildfire) und Discard (Hymn, Mind Twist, Smallpox, Necrogen Mists) leeren Tisch und Hände, während Jace weiter Karten zieht. WinCon: Strafen für leere Hände und gezogene Karten (The Rack, Megrim, Liliana's Caress, Painful Quandary, Underworld Dreams) plus Torment of Hailfire als Finisher und Dream Trawler bzw. Platinum Angel als Angreifer.
 
-**Regeln für Vorschläge:**
+**Regeln:**
 • Darf hart sperren (Erzfeind-Deck): Massenlandzerstörung, Stax, Discard und Tutoren sind erlaubt.
 • Zweck: Stax-, Discard- und Landzerstörungskarten aus der Sammlung verwenden – freie Originale zuerst, Kaufkarten nur für die Lücken.
-• Mana vor allem aus Artefakten und Standardländern; möglichst wenige Nicht-Standardländer (Blood Moon, Back to Basics, eigene Landzerstörung).
-• Mehrfarbige Zauber sind willkommen: Sie laden Ramos schneller auf.
-• Keine Karten, die Ramos selbst abschalten (z. B. Cursed Totem sperrt auch seine Mana-Fähigkeit).
-• Alternative zu Kykar (Variante B) und Tinybones – Simon entscheidet zwischen den Varianten.
+• Mana vor allem aus Artefakten (2-Mana-Steine bevorzugt) und Standardländern; möglichst wenige Nicht-Standardländer.
+• Kein Grün: Farbidentität WUBR.
+• Jace ist die Karten-Engine und muss überleben: Schutz vor Angriffen (Pillow Fort) ist erwünscht, Karten für doppelte Loyalitätsaktivierung ebenso.
+• WinCon über Strafen für leere Hände und gezogene Karten plus Torment of Hailfire, Dream Trawler und Platinum Angel; klare Finisher sind willkommen.
+• Alternative zu Kykar – Simon entscheidet zwischen den Varianten.
 
 ### K’rrik fair
 
@@ -317,7 +318,7 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 
 ## Küchentischdecks (Einsteiger)
 
-**Gemeinsame Regeln (09.12.2026):** Maßstab ist Mono red Burn in seiner fertigen Fassung. Kein Deck sticht hervor, jede Paarung soll Spaß machen. Keine Karten, die die Strategie eines anderen Küchentischdecks komplett aushebeln. Jedes Deck hat eine Exit-Strategie, also Antworten auf die großen Bomben der anderen. Die Regeln stehen in jedem Deck in der App.
+**Gemeinsame Regeln (09.12.2026):** Maßstab ist Mono red Burn in seiner fertigen Fassung. Kein Deck sticht hervor, jede Paarung soll Spaß machen. Keine Karten, die die Strategie eines anderen Küchentischdecks komplett aushebeln. Jedes Deck hat eine Exit-Strategie, also Antworten auf die großen Bomben der anderen. Keine Adventure-Karten (nicht einsteigerfreundlich). Die Regeln stehen in jedem Deck in der App.
 
 ### Colourless Mashine
 

@@ -54,7 +54,6 @@
 1 Nature's Lore (5ED) 316
 1 Ohran Frostfang (CMM) 309
 1 Path of Ancestry (CLB) 907
-1 Patriar's Seal (CLB) 332
 1 Primal Vigor (WOT) 59
 1 Quest for Renewal (WWK) 110
 1 Ragavan, Nimble Pilferer (MH2) 138
@@ -75,7 +74,6 @@
 1 Sting, the Glinting Dagger (LTR) 409 *F*
 1 Structural Assault (SNC) 126 *F*
 1 Surrak and Goreclaw (MOM) 337
-1 Titania's Song (4ED) 276
 1 Towering Gibbon (J22) 46
 1 Tree Monkey (9ED) 275
 1 Treetop Village (GVL) 27
@@ -91,3 +89,11 @@
 1 Yavimaya Steelcrusher (DMU) 152 *F*
 1 Yavimaya, Cradle of Growth (MH2) 261
 1 Zodiac Monkey (9ED) 285
+
+[GEPLANTE INCLUDES]
+1 Arbor Elf
+1 Birds of Paradise
+
+[MAYBEBOARD]
+1 Patriar's Seal (CLB) 332
+1 Titania's Song (4ED) 276

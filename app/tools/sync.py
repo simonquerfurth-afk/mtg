@@ -384,7 +384,7 @@ def enrich(a):
     print("\n".join(done)); print(f"{len(done)} ergänzt, nicht gefunden: {missing}")
     print(f"Zurückschreiben (nur nach Freigabe): ArtifactData set, collection imports, doc_id {a.id or '<id>'}, file_path {out}, if_version {ver or '<version>'}")
 
-FOLDER = {"commander": "commander/decks", "build": "commander/builds", "andere": "andere-formate", "andere-build": "andere-formate", "cube": "cube"}
+FOLDER = {"commander": "commander/decks", "build": "commander/builds", "andere": "andere-formate", "andere-build": "andere-formate", "cube": "cube", "kuchentischdecks": "andere-formate/kuechentisch"}
 SECTEXT = {"SIDEBOARD": "GEPLANTE INCLUDES"}
 def deck_text(d):
     def dst(sec): return "m" if sec == "SIDEBOARD" else "o"

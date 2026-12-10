@@ -92,6 +92,7 @@
 1 Parapet Thrasher (TDC) 36
 1 Raise the Palisade (LTC) 23
 1 Rejuvenating Springs (CMM) 424
+1 Savage Ventmaw
 1 Shivan Reef (SOC) 404
 1 Spire Garden (TMC) 75
 1 Starfield Vocalist (EOE) 78
