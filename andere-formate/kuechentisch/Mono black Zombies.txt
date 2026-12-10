@@ -1,3 +1,5 @@
+// Festering Goblin läuft als Platzhalter, bis Gravecrawler da ist (dann raus). Cover of Darkness ist raus.
+
 [DECK]
 2 Blood Artist (VOC) 119
 3 Carrion Feeder (SCG) 59
@@ -28,4 +30,4 @@
 1 Gravecrawler
 
 [MAYBEBOARD]
-1 Cover of Darkness (ONS) 133
+1 Festering Goblin

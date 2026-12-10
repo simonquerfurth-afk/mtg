@@ -1,3 +1,5 @@
+// Winds of Qal Sisma läuft als Platzhalter, bis Ghalta gekauft ist (dann raus).
+
 [DECK]
 3 Colossal Dreadmaw (M21) 176
 2 Curious Altisaur (LCC) 90
@@ -21,9 +23,10 @@
 1 Snapping Sailback (XLN) 208
 1 Territorial Allosaurus (DOM) 184
 2 Thrashing Brontodon (FDN) 560
+1 Colossal Majesty
 
 [GEPLANTE INCLUDES]
-1 Colossal Majesty
 1 Ghalta, Primal Hunger
 
 [MAYBEBOARD]
+1 Winds of Qal Sisma

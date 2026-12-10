@@ -1,0 +1,37 @@
+// STATUS: BUILD – Vorschlag 10.12.2026 als zweites Artefaktdeck neben den Myr. Ersetzt die Myr nicht.
+
+[DECK]
+2 Karn, Legacy Reforged #fehlt
+1 Wurmcoil Engine #fehlt
+1 Mechanized Production
+2 Steel Overseer
+2 Chief of the Foundry
+2 Patchwork Automaton #fehlt
+2 Academy Manufactor #fehlt
+1 Hangarback Walker
+2 Frogmite
+1 Scrap Trawler #fehlt
+1 Gemini Engine #fehlt
+1 Panther Robot #fehlt
+1 Duplicant #fehlt
+1 Steel Hellkite #fehlt
+2 Gold Pan #fehlt
+1 Goldvein Pick #fehlt
+2 Prized Statue #fehlt
+2 Collector's Vault #fehlt
+1 Noble's Purse #fehlt
+2 Reckoner Bankbuster #fehlt
+1 Coin of Mastery #fehlt
+2 Nimblewright Schematic #fehlt
+1 Adaptive Omnitool #fehlt
+1 Golem Foundry #fehlt
+2 Spatial Contortion #fehlt
+1 Introduction to Annihilation #fehlt
+2 Mind Stone #fehlt
+2 Treasure Vault #fehlt
+3 Wastes
+15 Wastes #fehlt
+
+[GEPLANTE INCLUDES]
+
+[MAYBEBOARD]

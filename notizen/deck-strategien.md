@@ -239,6 +239,21 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 - Rest in Peace darf rein, ist aber kein Muss.
 - Abgrenzung zu Zur (Pillow-Fort ohne harten Lock) und Tinybones (Hand-Lock).
 
+### Nissa Erzfeind (4 Farben)
+
+*Commander: Nissa, Leyline Tamer · Power-Level-Ziel 7 · STATUS: BUILD – Vorschlag 10.12.2026 (Alternative zu Kykar und Jace)*
+
+**Strategie:** Erzfeind in Breyas Farben (WUBR) mit Nissa, Leyline Tamer als Commander. Jedes Land, das ins Spiel kommt, zieht eine Karte, und beim ersten Mal pro Zug deckt Nissa Karten auf, bis eine Kreatur kommt, und bringt sie direkt ins Spiel. Deshalb sind die einzigen Kreaturen im Deck Bomben, die im Alleingang das Spiel entscheiden: It That Betrays, Blightsteel Colossus, Darksteel Colossus, Ulamog, the Infinite Gyre, Void Winnower, Avacyn, Angel of Hope, Archon of Cruelty und Platinum Angel. Bis dahin sperren Stax (Static Orb, Tangle Wire, Back to Basics, Blood Moon, Opposition, Kismet), Massenlandzerstörung (Armageddon, Ravages of War, Ruination, Wildfire) und Discard (Hymn, Mind Twist, Smallpox, Necrogen Mists) den Tisch. Crucible of Worlds und Fetchländer sorgen auch nach der eigenen Landzerstörung für Landfall; Avacyn macht Armageddon und Wildfire einseitig. Die Colossi, die abgeworfen werden, mischen sich zurück in die Bibliothek und kommen über Nissa wieder. Strafen für leere Hände (The Rack, Megrim, Liliana's Caress, Painful Quandary, Underworld Dreams) laufen nebenbei.
+
+**Regeln:**
+• Darf hart sperren (Erzfeind-Deck): Massenlandzerstörung, Stax, Discard und Tutoren sind erlaubt.
+• Zweck: Stax-, Discard- und Landzerstörungskarten aus der Sammlung verwenden; die Bomben dürfen teure Zukäufe oder Proxies sein.
+• Kreaturen nur als Bomben, die im Alleingang gewinnen: Nissa bringt die erste aufgedeckte Kreatur ins Spiel, jede kleine Kreatur verwässert das. Keine Bomben, deren Effekt nur beim Wirken auslöst.
+• Landfall erwünscht: Fetchländer, Crucible-Effekte, Länder aus dem Friedhof.
+• Mana vor allem aus Artefakten (2-Mana-Steine bevorzugt) und Standardländern.
+• Kein Grün: Farbidentität WUBR.
+• Alternative zu Kykar und Jace – Simon entscheidet zwischen den Varianten.
+
 ### Jace Erzfeind (4 Farben)
 
 *Commander: Jace, Multiverse Architect · Power-Level-Ziel 7 · STATUS: BUILD – Vorschlag 10.12.2026 (Alternative zu Kykar, aus der Ramos-Variante umgebaut)*
@@ -467,3 +482,22 @@ Mana-Fixing ist wichtig: Myr, Signets und Talismane in den Farben, mehr Ramp-Zau
 - Teamtauglich: Bei negativen Effekten „each opponent“ statt „each other player“ bevorzugen. Positive Effekte für alle anderen Spieler sind im Teamspiel sogar gut und nicht ausgeschlossen.
 - Größe 450: Cuts nur vorschlagen, wenn 450 erreicht sind; jeder Vorschlag mit Begründung (Tausch 1:1).
 - Beschaffung: zuerst freie Originale aus der Sammlung prüfen – aber nur, wenn sie wirklich passen. Budget ist nicht die oberste Prämisse; 10–20 € für eine perfekt passende Karte sind okay, deutlich Teureres eher als Proxy. Gesamtrahmen für Zukäufe grob 100–500 €.
+
+### Colourless Schatzmaschine
+
+*STATUS: BUILD – Vorschlag 10.12.2026, zweites Artefaktdeck neben den Myr*
+
+**Strategie:** Artefakt-Maschine ohne Myr: Schätze (Treasure), Clues und Konstrukte füllen das Feld mit Artefakten. Farbiges Mana gibt es nur über Schätze, die Länder sind farblos. Steel Overseer, Chief of the Foundry und Patchwork Automaton machen die Artefakt-Armee groß; Academy Manufactor verdreifacht jeden Schatz (Schatz, Clue und Food). Karn, Legacy Reforged ist der Mittelpunkt: Er wird so groß wie das teuerste Artefakt und liefert im Upkeep Mana für jedes Artefakt. Wurmcoil Engine ist die Bombe. Alternativer Sieg: Mechanized Production auf einem Schatz kopiert ihn jede Runde, bei acht Schätzen gewinnst du.
+
+**Regeln:**
+• Maßstab ist Mono red Burn in der fertigen Fassung (09.12.2026): Kein Küchentischdeck darf stärker oder schwächer hervorstechen. Jede Paarung soll offen sein und Spaß machen.
+• Keine Karten, die die Strategie eines anderen Küchentischdecks komplett aushebeln: keine Hoser und Locks wie dauerhafter Schutz vor einer Farbe (z. B. Fiendslayer Paladin gegen Rot und Schwarz), Friedhof dauerhaft leeren gegen die Zombies, Artefakt-Massenvernichtung gegen die Myr oder Karten, die Kreaturenangriffe ganz verhindern.
+• Exit-Strategie: Jedes Deck hat Antworten auf die großen Bomben der anderen (Grave Titan, Ghalta, Lyra Dawnbringer, Sun Titan, Drakuseth, Myr Battlesphere, die großen Seeungeheuer), damit keine Bombe das Spiel allein entscheidet. Die Antworten sind gezielt und fair (Removal, Bounce, Counter, Kampf, Blocker), nicht pauschal.
+• Keine Adventure-Karten: Die Funktionsweise steht nicht vollständig auf der Karte (Umweg über das Exil), deshalb nicht einsteigerfreundlich.
+• Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
+• Keine Bibliothekssuche und keine Tutoren.
+• Eine legendäre Kreatur als Mittelpunkt (Karn, Legacy Reforged) und eine große Bombe als Finale (Wurmcoil Engine).
+• Kein Myr-Deck: keine Myr, Urtet bleibt im Myr-Deck (Colourless Mashine).
+• Farben nur über Schätze: farblose Länder, keine Farbländer. Farbige Karten nur, wenn sie sich über Schätze gut bezahlen lassen und klar zur Maschine passen (z. B. Mechanized Production).
+• Power-Level: Darf anfangs etwas stärker sein als Burn; danach wird gezielt gekürzt.
+
