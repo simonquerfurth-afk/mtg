@@ -243,7 +243,7 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 
 *Commander: Nissa, Leyline Tamer · Power-Level-Ziel 7 · STATUS: BUILD – Vorschlag 10.12.2026 (Alternative zu Kykar und Jace)*
 
-**Strategie:** Erzfeind in Breyas Farben (WUBR) mit Nissa, Leyline Tamer als Commander. Jedes Land, das ins Spiel kommt, zieht eine Karte, und beim ersten Mal pro Zug deckt Nissa Karten auf, bis eine Kreatur kommt, und bringt sie direkt ins Spiel. Deshalb sind die einzigen Kreaturen im Deck Bomben, die im Alleingang das Spiel entscheiden: It That Betrays, Blightsteel Colossus, Darksteel Colossus, Ulamog, the Infinite Gyre, Void Winnower, Avacyn, Angel of Hope, Archon of Cruelty und Platinum Angel. Bis dahin sperren Stax (Static Orb, Tangle Wire, Back to Basics, Blood Moon, Opposition, Kismet), Massenlandzerstörung (Armageddon, Ravages of War, Ruination, Wildfire) und Discard (Hymn, Mind Twist, Smallpox, Necrogen Mists) den Tisch. Crucible of Worlds und Fetchländer sorgen auch nach der eigenen Landzerstörung für Landfall; Avacyn macht Armageddon und Wildfire einseitig. Die Colossi, die abgeworfen werden, mischen sich zurück in die Bibliothek und kommen über Nissa wieder. Strafen für leere Hände (The Rack, Megrim, Liliana's Caress, Painful Quandary, Underworld Dreams) laufen nebenbei.
+**Strategie:** Erzfeind in Breyas Farben (WUBR) mit Nissa, Leyline Tamer als Commander. Jedes Land, das ins Spiel kommt, zieht eine Karte, und beim ersten Mal pro Zug deckt Nissa Karten auf, bis eine Kreatur kommt, und bringt sie direkt ins Spiel. Deshalb sind die einzigen Kreaturen im Deck Bomben, die im Alleingang das Spiel entscheiden: It That Betrays, Blightsteel Colossus, Ulamog, the Infinite Gyre, Void Winnower, Avacyn, Angel of Hope, Avacyn, Angel of Horror, Darksteel Angel und Platinum Angel. Bis dahin sperren Stax (Static Orb, Tangle Wire, Back to Basics, Blood Moon, Opposition, Kismet), Massenlandzerstörung (Armageddon, Ravages of War, Ruination, Wildfire) und Discard (Hymn, Mind Twist, Smallpox, Necrogen Mists) den Tisch. Crucible of Worlds und Fetchländer sorgen auch nach der eigenen Landzerstörung für Landfall; Avacyn macht Armageddon und Wildfire einseitig. Blightsteel Colossus mischt sich beim Abwerfen zurück in die Bibliothek; Avacyn, Angel of Horror holt gestorbene Bomben zurück. Shark Typhoon ist der flexible Finisher ohne Kreaturenkarte (verwässert Nissa nicht). Strafen für leere Hände (The Rack, Megrim, Liliana's Caress, Painful Quandary, Underworld Dreams) laufen nebenbei.
 
 **Regeln:**
 • Darf hart sperren (Erzfeind-Deck): Massenlandzerstörung, Stax, Discard und Tutoren sind erlaubt.
@@ -487,7 +487,7 @@ Mana-Fixing ist wichtig: Myr, Signets und Talismane in den Farben, mehr Ramp-Zau
 
 *STATUS: BUILD – Vorschlag 10.12.2026, zweites Artefaktdeck neben den Myr*
 
-**Strategie:** Artefakt-Maschine ohne Myr: Schätze (Treasure), Clues und Konstrukte füllen das Feld mit Artefakten. Farbiges Mana gibt es nur über Schätze, die Länder sind farblos. Steel Overseer, Chief of the Foundry und Patchwork Automaton machen die Artefakt-Armee groß; Academy Manufactor verdreifacht jeden Schatz (Schatz, Clue und Food). Karn, Legacy Reforged ist der Mittelpunkt: Er wird so groß wie das teuerste Artefakt und liefert im Upkeep Mana für jedes Artefakt. Wurmcoil Engine ist die Bombe. Alternativer Sieg: Mechanized Production auf einem Schatz kopiert ihn jede Runde, bei acht Schätzen gewinnst du.
+**Strategie:** Artefakt-Maschine ohne Myr: Schätze (Treasure), Clues und Konstrukte füllen das Feld mit Artefakten. Farbiges Mana gibt es nur über Schätze, die Länder sind farblos. Iron Spider, Stark Upgrade ist der Mittelpunkt: Er legt jede Runde einen +1/+1-Marker auf jede Artefakt-Kreatur und zieht mit den Markern Karten. Steel Overseer, Chief of the Foundry und Patchwork Automaton machen die Armee zusätzlich groß; Academy Manufactor verdreifacht jeden Schatz (Schatz, Clue und Food). Ancient Stone Idol ist die Bombe: Mit Flash, wird für jeden Angreifer billiger und hinterlässt beim Sterben ein 6/12-Konstrukt. Alternativer Sieg: Mechanized Production auf einem Schatz kopiert ihn jede Runde, bei acht Schätzen gewinnst du.
 
 **Regeln:**
 • Maßstab ist Mono red Burn in der fertigen Fassung (09.12.2026): Kein Küchentischdeck darf stärker oder schwächer hervorstechen. Jede Paarung soll offen sein und Spaß machen.
@@ -496,8 +496,9 @@ Mana-Fixing ist wichtig: Myr, Signets und Talismane in den Farben, mehr Ramp-Zau
 • Keine Adventure-Karten: Die Funktionsweise steht nicht vollständig auf der Karte (Umweg über das Exil), deshalb nicht einsteigerfreundlich.
 • Einsteigerdeck: einfach zu spielen, die Karten erklären sich selbst, ohne Vorkenntnisse verständlich.
 • Keine Bibliothekssuche und keine Tutoren.
-• Eine legendäre Kreatur als Mittelpunkt (Karn, Legacy Reforged) und eine große Bombe als Finale (Wurmcoil Engine).
+• Eine legendäre Kreatur als Mittelpunkt (Iron Spider, Stark Upgrade) und eine große Bombe als Finale (Ancient Stone Idol).
 • Kein Myr-Deck: keine Myr, Urtet bleibt im Myr-Deck (Colourless Mashine).
 • Farben nur über Schätze: farblose Länder, keine Farbländer. Farbige Karten nur, wenn sie sich über Schätze gut bezahlen lassen und klar zur Maschine passen (z. B. Mechanized Production).
 • Power-Level: Darf anfangs etwas stärker sein als Burn; danach wird gezielt gekürzt.
+• Budget: keine teuren Einzelkarten (z. B. Karn, Legacy Reforged oder Wurmcoil Engine).
 

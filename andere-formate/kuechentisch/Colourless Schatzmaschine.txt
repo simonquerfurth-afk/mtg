@@ -1,8 +1,8 @@
 // STATUS: BUILD – Vorschlag 10.12.2026 als zweites Artefaktdeck neben den Myr. Ersetzt die Myr nicht.
 
 [DECK]
-2 Karn, Legacy Reforged #fehlt
-1 Wurmcoil Engine #fehlt
+2 Iron Spider, Stark Upgrade #fehlt
+1 Ancient Stone Idol #fehlt
 1 Mechanized Production
 2 Steel Overseer
 2 Chief of the Foundry

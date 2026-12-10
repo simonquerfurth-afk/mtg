@@ -2,6 +2,7 @@
 // Gegenüber Jace: Oath of Teferi, Torment of Hailfire, Grand Arbiter Augustin IV, Windborn Muse, Alms Collector, Arcanis the Omnipotent, Dream Trawler, Drannith Magistrate und 1 Plains raus; It That Betrays, Darksteel Colossus, Blightsteel Colossus, Ulamog, the Infinite Gyre, Archon of Cruelty, Void Winnower, Avacyn, Angel of Hope, Crucible of Worlds und Fabled Passage rein.
 // Ulamog, Emrakul und Kozilek lösen ihre Wirken-Effekte über Nissa nicht aus; Emrakul, the Aeons Torn ist gebannt.
 // Bracket 4 (Massenlandzerstörung).
+// Runde 2 (10.12.): Archon of Cruelty (schon in Disa) und Darksteel Colossus raus, Avacyn, Angel of Horror und Darksteel Angel rein; Tsabo's Web → Shark Typhoon. Grand Arbiter und Drannith bleiben bewusst draußen.
 
 [COMMANDER]
 1 Nissa, Leyline Tamer #fehlt
@@ -48,7 +49,7 @@
 1 Oppression (USG) 143 #original
 1 Bottomless Pit (STH) 51 #original
 1 Necrogen Mists (MRD) 69 #original
-1 Tsabo's Web (INV) 317 #original
+1 Shark Typhoon
 1 Propaganda
 1 Ghostly Prison
 1 Blightsteel Colossus
@@ -75,7 +76,7 @@
 1 It That Betrays #original
 1 Noetic Scales (USG) 304 #original
 1 Ulamog, the Infinite Gyre
-1 Archon of Cruelty
+1 Avacyn, Angel of Horror
 1 Brainstorm (2XM) 44 #original
 1 Read the Runes (ONS) 104 #original
 1 Geth's Grimoire (DST) 123 #original
@@ -85,7 +86,7 @@
 1 Lightning Bolt (4ED) 208 #original
 1 Utter End (C21) 232 #original
 1 Terminate (ARB) 46 #original
-1 Darksteel Colossus
+1 Darksteel Angel
 1 Final Judgment (BOK) 4 #original
 1 Austere Command (LCC) 126 #original
 1 Vanquish the Horde (INR) 302 #original

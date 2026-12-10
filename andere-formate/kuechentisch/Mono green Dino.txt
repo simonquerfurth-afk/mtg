@@ -1,4 +1,4 @@
-// Winds of Qal Sisma läuft als Platzhalter, bis Ghalta gekauft ist (dann raus).
+// Winds of Qal Sisma ist fester Include. Sobald Ghalta kommt, sind es 61 Karten – ein Cut steht in der Werkstatt.
 
 [DECK]
 3 Colossal Dreadmaw (M21) 176
@@ -24,9 +24,9 @@
 1 Territorial Allosaurus (DOM) 184
 2 Thrashing Brontodon (FDN) 560
 1 Colossal Majesty
+1 Winds of Qal Sisma
 
 [GEPLANTE INCLUDES]
 1 Ghalta, Primal Hunger
 
 [MAYBEBOARD]
-1 Winds of Qal Sisma
