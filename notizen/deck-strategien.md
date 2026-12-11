@@ -455,7 +455,8 @@ Cube eingetragen am 26.11.2026 (eigene Sitzung).
 
 **Regeln:**
 
-- Die finale Liste ist bestätigt: keine Änderungen vorschlagen, nur Regelfragen beantworten.
+- Die Liste ist sorgfältig recherchiert. Vorschläge nur, wenn etwas aus der Balance ist (zu viel/zu wenig von einer Kartenart), mit Vergleich zu bekannten Listen begründet.
+- Geteilte Bibliothek: Jede Änderung trifft beide Spieler gleich.
 
 ## Cube
 
